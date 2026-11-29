@@ -1,0 +1,18 @@
+{
+  "appid": "1386970",
+  "parent": "990080",
+  "name": "",
+  "parent_depots": {
+    "1386970": {
+      "config": {
+        "language": ""
+      },
+      "dlcappid": "1386970"
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "990080/990080.json"
+  }
+}

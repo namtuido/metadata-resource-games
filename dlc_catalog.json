@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795862591,
+  "updated_at": 1795929580,
   "total_games": 65,
   "total_dlcs": 817,
   "games": {
@@ -2467,10 +2467,11 @@
     "1377040": {
       "appid": "1377040",
       "name": "AppID 1377040",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1377040/header.jpg",
+      "image": "",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "990080/DLCs/1377040.json",
+      "metadata_status": "parent_appinfo"
     },
     "1378950": {
       "appid": "1378950",
@@ -2523,10 +2524,11 @@
     "1386970": {
       "appid": "1386970",
       "name": "AppID 1386970",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1386970/header.jpg",
+      "image": "",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "990080/DLCs/1386970.json",
+      "metadata_status": "parent_appinfo"
     },
     "1408020": {
       "appid": "1408020",
@@ -3758,7 +3760,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1880830/header.jpg",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": "990080/DLCs/1880830.json"
+      "metadata_file": "990080/DLCs/1880830.json",
+      "metadata_status": "appinfo"
     },
     "1880831": {
       "appid": "1880831",
@@ -3766,7 +3769,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1880831/a2303f54446902e995b40044070994b432a8fdf1/header.jpg",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": "990080/DLCs/1880831.json"
+      "metadata_file": "990080/DLCs/1880831.json",
+      "metadata_status": "appinfo"
     },
     "1880832": {
       "appid": "1880832",
@@ -3774,7 +3778,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1880832/header.jpg",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": "990080/DLCs/1880832.json"
+      "metadata_file": "990080/DLCs/1880832.json",
+      "metadata_status": "appinfo"
     },
     "1880833": {
       "appid": "1880833",
@@ -3782,7 +3787,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1880833/header.jpg",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": "990080/DLCs/1880833.json"
+      "metadata_file": "990080/DLCs/1880833.json",
+      "metadata_status": "appinfo"
     },
     "1880837": {
       "appid": "1880837",
@@ -3790,7 +3796,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1880837/header.jpg",
       "parent": "990080",
       "store_visible": false,
-      "metadata_file": "990080/DLCs/1880837.json"
+      "metadata_file": "990080/DLCs/1880837.json",
+      "metadata_status": "appinfo"
     },
     "1890180": {
       "appid": "1890180",
@@ -7541,6 +7548,14 @@
       "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "990080": {
+      "discovered": 7,
+      "stored": 7,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }
