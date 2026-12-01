@@ -13228,6 +13228,95 @@
     "added_ts": 1793123216
   },
   {
+    "id": "game-460920",
+    "appid": 460920,
+    "name": "Steep",
+    "developer": "Ubisoft Annecy",
+    "publisher": "Ubisoft",
+    "installdir": "Steep",
+    "launch_exes": [
+      "steep.exe"
+    ],
+    "launch_exe": "steep.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26806519",
+    "has_metadata": true,
+    "depot_base": 460921,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/460920/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/460920/0e27cc9c517c046f3ce08e34253eca5d402b3177/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26806519",
+        "branch": "public",
+        "label": "Public - Build 26806519 (11/20/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228990",
+          "460921",
+          "1716751"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "11514888",
+        "branch": "public",
+        "label": "Public - Build 11514888 (06/20/2023)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228990",
+          "460921",
+          "1716751"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796141472
+  },
+  {
     "id": "game-4990940",
     "appid": 4990940,
     "name": "PC Store Together",

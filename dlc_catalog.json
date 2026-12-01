@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796128975,
-  "total_games": 69,
-  "total_dlcs": 862,
+  "updated_at": 1796141511,
+  "total_games": 70,
+  "total_dlcs": 893,
   "games": {
     "105600": [
       "4922500"
@@ -901,6 +901,39 @@
       "5041150",
       "5068070"
     ],
+    "460920": [
+      "556390",
+      "556391",
+      "556392",
+      "562850",
+      "564360",
+      "564410",
+      "564411",
+      "564412",
+      "564413",
+      "564414",
+      "564415",
+      "564416",
+      "623290",
+      "623291",
+      "686890",
+      "729770",
+      "729771",
+      "730470",
+      "732380",
+      "732381",
+      "744850",
+      "744851",
+      "951660",
+      "951661",
+      "951662",
+      "951663",
+      "951664",
+      "951665",
+      "951666",
+      "951667",
+      "951668"
+    ],
     "624090": [
       "711730"
     ],
@@ -1677,6 +1710,33 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "556390": {
+      "appid": "556390",
+      "name": "Steep - Welcome Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556390/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/556390.json",
+      "metadata_status": "appinfo"
+    },
+    "556391": {
+      "appid": "556391",
+      "name": "Steep - Winter Fest",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556391/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/556391.json",
+      "metadata_status": "appinfo"
+    },
+    "556392": {
+      "appid": "556392",
+      "name": "Steep - Extreme Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556392/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/556392.json",
+      "metadata_status": "appinfo"
+    },
     "562130": {
       "appid": "562130",
       "name": "AppID 562130",
@@ -1684,6 +1744,87 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "562850": {
+      "appid": "562850",
+      "name": "AppID 562850",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/562850.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564360": {
+      "appid": "564360",
+      "name": "Steep - Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564360/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564360.json",
+      "metadata_status": "appinfo"
+    },
+    "564410": {
+      "appid": "564410",
+      "name": "AppID 564410",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564410.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564411": {
+      "appid": "564411",
+      "name": "AppID 564411",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564411.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564412": {
+      "appid": "564412",
+      "name": "AppID 564412",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564412.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564413": {
+      "appid": "564413",
+      "name": "AppID 564413",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564413.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564414": {
+      "appid": "564414",
+      "name": "AppID 564414",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564414.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564415": {
+      "appid": "564415",
+      "name": "AppID 564415",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564415.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "564416": {
+      "appid": "564416",
+      "name": "AppID 564416",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/564416.json",
+      "metadata_status": "parent_appinfo"
     },
     "566500": {
       "appid": "566500",
@@ -1741,6 +1882,24 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "623290": {
+      "appid": "623290",
+      "name": "AppID 623290",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/623290.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "623291": {
+      "appid": "623291",
+      "name": "Steep - Extreme Pack Uplay Activation",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/623291.json",
+      "metadata_status": "appinfo"
+    },
     "627510": {
       "appid": "627510",
       "name": "Dead by Daylight - Charity Case",
@@ -1764,6 +1923,15 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": "381210/DLCs/661770.json"
+    },
+    "686890": {
+      "appid": "686890",
+      "name": "AppID 686890",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/686890.json",
+      "metadata_status": "parent_appinfo"
     },
     "700280": {
       "appid": "700280",
@@ -1796,6 +1964,69 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": "381210/DLCs/724650.json"
+    },
+    "729770": {
+      "appid": "729770",
+      "name": "AppID 729770",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/729770.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "729771": {
+      "appid": "729771",
+      "name": "AppID 729771",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/729771.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "730470": {
+      "appid": "730470",
+      "name": "AppID 730470",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/730470.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "732380": {
+      "appid": "732380",
+      "name": "AppID 732380",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/732380.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "732381": {
+      "appid": "732381",
+      "name": "AppID 732381",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/732381.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "744850": {
+      "appid": "744850",
+      "name": "AppID 744850",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/744850.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "744851": {
+      "appid": "744851",
+      "name": "AppID 744851",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/744851.json",
+      "metadata_status": "parent_appinfo"
     },
     "750380": {
       "appid": "750380",
@@ -2044,6 +2275,87 @@
       "parent": "817130",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "951660": {
+      "appid": "951660",
+      "name": "Steep - X-Games Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951660/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951660.json",
+      "metadata_status": "appinfo"
+    },
+    "951661": {
+      "appid": "951661",
+      "name": "Steep - X-Games Pass Uplay Activation",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951661.json",
+      "metadata_status": "appinfo"
+    },
+    "951662": {
+      "appid": "951662",
+      "name": "Steep - X-Games DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951662/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951662.json",
+      "metadata_status": "appinfo"
+    },
+    "951663": {
+      "appid": "951663",
+      "name": "AppID 951663",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951663.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "951664": {
+      "appid": "951664",
+      "name": "Steep - Rocket Wings DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951664/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951664.json",
+      "metadata_status": "appinfo"
+    },
+    "951665": {
+      "appid": "951665",
+      "name": "AppID 951665",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951665.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "951666": {
+      "appid": "951666",
+      "name": "Steep - 90's DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951666/header.jpg",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951666.json",
+      "metadata_status": "appinfo"
+    },
+    "951667": {
+      "appid": "951667",
+      "name": "AppID 951667",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951667.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "951668": {
+      "appid": "951668",
+      "name": "Steep - X-Games Gold Edition Uplay Activation",
+      "image": "",
+      "parent": "460920",
+      "store_visible": false,
+      "metadata_file": "460920/DLCs/951668.json",
+      "metadata_status": "appinfo"
     },
     "971790": {
       "appid": "971790",
@@ -8046,6 +8358,14 @@
       "full_appinfo": 36,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "460920": {
+      "discovered": 31,
+      "stored": 31,
+      "full_appinfo": 11,
+      "steam_store": 0,
+      "parent_appinfo": 20,
       "missing_files": []
     }
   }
