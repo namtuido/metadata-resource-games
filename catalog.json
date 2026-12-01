@@ -8837,6 +8837,77 @@
     "added_ts": 1791629710
   },
   {
+    "id": "game-3669870",
+    "appid": 3669870,
+    "name": "CONTROL Resonant",
+    "developer": "Remedy Entertainment",
+    "publisher": "Remedy Entertainment",
+    "installdir": "CONTROL Resonant",
+    "launch_exes": [
+      "profile/Game_x64_prof.exe",
+      "Game_x64_prof.exe",
+      "development/Game_x64_dev.exe",
+      "Game_x64_dev.exe",
+      "CONTROLResonant.exe"
+    ],
+    "launch_exe": "profile/Game_x64_prof.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "25767184",
+    "has_metadata": true,
+    "depot_base": 3669871,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3669870/7d4b4f430dc4d07e6562eb445456f9615cb52f77/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3669870/e2b94d8cc516181f3af228a56849843cc02e5082/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "25767184",
+        "branch": "public",
+        "label": "Public - Build 25767184 (10/07/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3669871"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796125298
+  },
+  {
     "id": "game-3717340",
     "appid": 3717340,
     "name": "Yakuza Kiwami 2",

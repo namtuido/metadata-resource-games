@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796092461,
-  "total_games": 66,
-  "total_dlcs": 818,
+  "updated_at": 1796125310,
+  "total_games": 67,
+  "total_dlcs": 823,
   "games": {
     "105600": [
       "4922500"
@@ -694,6 +694,13 @@
       "4637610",
       "4637620",
       "4637630"
+    ],
+    "3669870": [
+      "4403940",
+      "4760150",
+      "4760160",
+      "4760170",
+      "4760190"
     ],
     "3751950": [
       "4496490",
@@ -6628,6 +6635,15 @@
       "store_visible": false,
       "metadata_file": "1912410/DLCs/4340020.json"
     },
+    "4403940": {
+      "appid": "4403940",
+      "name": "CONTROL Resonant Digital Deluxe Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4403940/1425871711662295f1f2c9cbd61679548c4eb236/header.jpg",
+      "parent": "3669870",
+      "store_visible": false,
+      "metadata_file": "3669870/DLCs/4403940.json",
+      "metadata_status": "appinfo"
+    },
     "4439240": {
       "appid": "4439240",
       "name": "Forza Horizon 6 Expansion 1",
@@ -7251,6 +7267,42 @@
       "store_visible": false,
       "metadata_file": "2947440/DLCs/4733020.json"
     },
+    "4760150": {
+      "appid": "4760150",
+      "name": "CONTROL Resonant Digital Deluxe Edition - Original Soundtrack and Digital Artbook",
+      "image": "",
+      "parent": "3669870",
+      "store_visible": false,
+      "metadata_file": "3669870/DLCs/4760150.json",
+      "metadata_status": "appinfo"
+    },
+    "4760160": {
+      "appid": "4760160",
+      "name": "CONTROL Resonant Digital Deluxe Edition - Untapped Artifact (Wallet)",
+      "image": "",
+      "parent": "3669870",
+      "store_visible": false,
+      "metadata_file": "3669870/DLCs/4760160.json",
+      "metadata_status": "appinfo"
+    },
+    "4760170": {
+      "appid": "4760170",
+      "name": "CONTROL Resonant Digital Deluxe Edition - Starter Resource Bundle",
+      "image": "",
+      "parent": "3669870",
+      "store_visible": false,
+      "metadata_file": "3669870/DLCs/4760170.json",
+      "metadata_status": "appinfo"
+    },
+    "4760190": {
+      "appid": "4760190",
+      "name": "CONTROL Resonant Digital Deluxe Edition - AWE Mission Outfit",
+      "image": "",
+      "parent": "3669870",
+      "store_visible": false,
+      "metadata_file": "3669870/DLCs/4760190.json",
+      "metadata_status": "appinfo"
+    },
     "4783050": {
       "appid": "4783050",
       "name": "AppID 4783050",
@@ -7574,6 +7626,14 @@
       "discovered": 1,
       "stored": 1,
       "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3669870": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

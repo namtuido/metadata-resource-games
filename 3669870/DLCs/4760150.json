@@ -1,0 +1,19 @@
+{
+  "_change_number": 39827994,
+  "_missing_token": false,
+  "_sha": "bf2994056d4cac229bc6b011773d1cf076ac250a",
+  "_size": 342,
+  "appid": "4760150",
+  "common": {
+    "gameid": "4760150",
+    "name": "CONTROL Resonant Digital Deluxe Edition - Original Soundtrack and Digital Artbook",
+    "parent": "3669870",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3669870",
+    "mustownapptopurchase": "3669870"
+  }
+}

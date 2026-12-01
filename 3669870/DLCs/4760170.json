@@ -1,0 +1,19 @@
+{
+  "_change_number": 39827994,
+  "_missing_token": false,
+  "_sha": "049fde08c8f466011dba1573510830df779459d5",
+  "_size": 326,
+  "appid": "4760170",
+  "common": {
+    "gameid": "4760170",
+    "name": "CONTROL Resonant Digital Deluxe Edition - Starter Resource Bundle",
+    "parent": "3669870",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3669870",
+    "mustownapptopurchase": "3669870"
+  }
+}

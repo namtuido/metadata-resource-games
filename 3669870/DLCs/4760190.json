@@ -1,0 +1,19 @@
+{
+  "_change_number": 39827994,
+  "_missing_token": false,
+  "_sha": "8ff89a4be7ca6d98e96f5ec78b24e0bc83c46753",
+  "_size": 321,
+  "appid": "4760190",
+  "common": {
+    "gameid": "4760190",
+    "name": "CONTROL Resonant Digital Deluxe Edition - AWE Mission Outfit",
+    "parent": "3669870",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3669870",
+    "mustownapptopurchase": "3669870"
+  }
+}

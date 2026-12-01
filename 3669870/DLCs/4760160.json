@@ -1,0 +1,19 @@
+{
+  "_change_number": 39827994,
+  "_missing_token": false,
+  "_sha": "64301f3893ecc53c08b48933b5f3bab1f78adc5b",
+  "_size": 329,
+  "appid": "4760160",
+  "common": {
+    "gameid": "4760160",
+    "name": "CONTROL Resonant Digital Deluxe Edition - Untapped Artifact (Wallet)",
+    "parent": "3669870",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3669870",
+    "mustownapptopurchase": "3669870"
+  }
+}
