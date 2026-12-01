@@ -1,0 +1,140 @@
+{
+  "_change_number": 39172146,
+  "_missing_token": false,
+  "_sha": "351fcbbedf32d25f7c776eb915ed8653ddc5c91e",
+  "_size": 2691,
+  "appid": "3486700",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Paradox Development Studio",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Paradox Interactive",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "Crusader Kings",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_29": "1",
+      "category_30": "1",
+      "category_36": "1",
+      "category_42": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_62": "1"
+    },
+    "content_descriptors": {
+      "0": "1",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "1",
+      "1": "5"
+    },
+    "gameid": "3486700",
+    "genres": {
+      "0": "3",
+      "1": "28",
+      "2": "2"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "name": "Crusader Kings III: Chapter IV",
+    "osarch": "64",
+    "osextended": "macos64",
+    "oslist": "windows,macos,linux",
+    "parent": "1158310",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "review_percentage": "84",
+    "review_score": "8",
+    "season_pass": "1",
+    "small_capsule": {
+      "english": "e1519f72771068039c0bf930a306a66c6ea6d5ca/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1741787805",
+    "store_asset_mtime": "1762877716",
+    "store_screenshot": "ss_10717f12661dd666184de236639322bdb7b67b5b.jpg",
+    "store_tags": {
+      "0": "9",
+      "1": "4172",
+      "10": "1676",
+      "11": "6426",
+      "12": "1678",
+      "13": "4182",
+      "14": "4695",
+      "15": "1670",
+      "16": "1669",
+      "17": "3859",
+      "18": "7107",
+      "2": "4364",
+      "3": "599",
+      "4": "122",
+      "5": "3987",
+      "6": "12472",
+      "7": "4747",
+      "8": "10235",
+      "9": "3810"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Paradox Development Studio",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1158310",
+    "homepage": "https://www.paradoxinteractive.com/games/crusader-kings-iii/about",
+    "mustownapptopurchase": "1158310",
+    "publisher": "Paradox Interactive"
+  }
+}

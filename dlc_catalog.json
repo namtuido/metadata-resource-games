@@ -1,10 +1,49 @@
 {
-  "updated_at": 1796127566,
-  "total_games": 68,
-  "total_dlcs": 825,
+  "updated_at": 1796128975,
+  "total_games": 69,
+  "total_dlcs": 862,
   "games": {
     "105600": [
       "4922500"
+    ],
+    "1158310": [
+      "1296730",
+      "1296731",
+      "1303182",
+      "1303183",
+      "1303184",
+      "1359040",
+      "2114760",
+      "2311920",
+      "2311930",
+      "2313540",
+      "2313541",
+      "2671030",
+      "2671040",
+      "2671060",
+      "2671070",
+      "2671080",
+      "2812400",
+      "3077630",
+      "3275760",
+      "3315500",
+      "3315510",
+      "3315520",
+      "3315530",
+      "3315540",
+      "3315550",
+      "3315560",
+      "3315570",
+      "3315580",
+      "3315590",
+      "3486700",
+      "4208220",
+      "4232860",
+      "4232870",
+      "4232880",
+      "4232890",
+      "4232900",
+      "4232910"
     ],
     "1172710": [
       "3596810",
@@ -2350,6 +2389,24 @@
       "store_visible": false,
       "metadata_file": "851850/DLCs/1292130.json"
     },
+    "1296730": {
+      "appid": "1296730",
+      "name": "Crusader Kings III: Garments of the Holy Roman Empire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1296730/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1296730.json",
+      "metadata_status": "appinfo"
+    },
+    "1296731": {
+      "appid": "1296731",
+      "name": "Crusader Kings III: Fashion of the Abbasid Court",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1296731/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1296731.json",
+      "metadata_status": "appinfo"
+    },
     "1299590": {
       "appid": "1299590",
       "name": "Total War: THREE KINGDOMS – Shi Xie",
@@ -2365,6 +2422,33 @@
       "parent": "779340",
       "store_visible": false,
       "metadata_file": "779340/DLCs/1299591.json"
+    },
+    "1303182": {
+      "appid": "1303182",
+      "name": "Crusader Kings III: Royal Court",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1303182/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1303182.json",
+      "metadata_status": "appinfo"
+    },
+    "1303183": {
+      "appid": "1303183",
+      "name": "Crusader Kings III: Northern Lords",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1303183/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1303183.json",
+      "metadata_status": "appinfo"
+    },
+    "1303184": {
+      "appid": "1303184",
+      "name": "Crusader Kings III: Fate of Iberia",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1303184/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1303184.json",
+      "metadata_status": "appinfo"
     },
     "1324970": {
       "appid": "1324970",
@@ -2477,6 +2561,15 @@
       "parent": "1313860",
       "store_visible": false,
       "metadata_file": "1313860/DLCs/1342713.json"
+    },
+    "1359040": {
+      "appid": "1359040",
+      "name": "AppID 1359040",
+      "image": "",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/1359040.json",
+      "metadata_status": "parent_appinfo"
     },
     "1377040": {
       "appid": "1377040",
@@ -4269,6 +4362,15 @@
       "store_visible": false,
       "metadata_file": "1551360/DLCs/2111240.json"
     },
+    "2114760": {
+      "appid": "2114760",
+      "name": "Crusader Kings III: Friends & Foes",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114760/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2114760.json",
+      "metadata_status": "appinfo"
+    },
     "2122730": {
       "appid": "2122730",
       "name": "AppID 2122730",
@@ -4605,6 +4707,42 @@
       "store_visible": false,
       "metadata_file": "1985820/DLCs/2305250.json"
     },
+    "2311920": {
+      "appid": "2311920",
+      "name": "Crusader Kings III: Tours & Tournaments",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2311920/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2311920.json",
+      "metadata_status": "appinfo"
+    },
+    "2311930": {
+      "appid": "2311930",
+      "name": "Crusader Kings III: Elegance of the Empire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2311930/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2311930.json",
+      "metadata_status": "appinfo"
+    },
+    "2313540": {
+      "appid": "2313540",
+      "name": "Crusader Kings III: Legacy of Persia",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2313540/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2313540.json",
+      "metadata_status": "appinfo"
+    },
+    "2313541": {
+      "appid": "2313541",
+      "name": "Crusader Kings III: Wards & Wardens",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2313541/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2313541.json",
+      "metadata_status": "appinfo"
+    },
     "2322840": {
       "appid": "2322840",
       "name": "Persona 3 Reload - Persona 4 Golden Yasogami High Costume Set",
@@ -4893,6 +5031,51 @@
       "store_visible": false,
       "metadata_file": "1551360/DLCs/2638820.json"
     },
+    "2671030": {
+      "appid": "2671030",
+      "name": "Crusader Kings III Creator Pack: North African Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2671030/705f2499e70120e998407414e18c515563810277/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2671030.json",
+      "metadata_status": "appinfo"
+    },
+    "2671040": {
+      "appid": "2671040",
+      "name": "Crusader Kings III: Couture of the Capets",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2671040/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2671040.json",
+      "metadata_status": "appinfo"
+    },
+    "2671060": {
+      "appid": "2671060",
+      "name": "Crusader Kings III: Legends of the Dead",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2671060/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2671060.json",
+      "metadata_status": "appinfo"
+    },
+    "2671070": {
+      "appid": "2671070",
+      "name": "Crusader Kings III: Roads to Power",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2671070/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2671070.json",
+      "metadata_status": "appinfo"
+    },
+    "2671080": {
+      "appid": "2671080",
+      "name": "Crusader Kings III: Wandering Nobles",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2671080/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2671080.json",
+      "metadata_status": "appinfo"
+    },
     "2672610": {
       "appid": "2672610",
       "name": "Black Myth: Wukong Deluxe Edition Upgrade",
@@ -5077,6 +5260,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "2812400": {
+      "appid": "2812400",
+      "name": "Crusader Kings III: Chapter III",
+      "image": "",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/2812400.json",
+      "metadata_status": "appinfo"
+    },
     "2814020": {
       "appid": "2814020",
       "name": "Forza Horizon 5 European Automotive Car Pack",
@@ -5164,6 +5356,15 @@
       "parent": "1551360",
       "store_visible": false,
       "metadata_file": "1551360/DLCs/3051730.json"
+    },
+    "3077630": {
+      "appid": "3077630",
+      "name": "Crusader Kings III: Many Roads to Power - Comic Book",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3077630/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3077630.json",
+      "metadata_status": "appinfo"
     },
     "3097490": {
       "appid": "3097490",
@@ -5269,6 +5470,15 @@
       "store_visible": false,
       "metadata_file": "2499860/DLCs/3257600.json"
     },
+    "3275760": {
+      "appid": "3275760",
+      "name": "Crusader Kings III Creator Pack: West Slavic Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3275760/0ed2a31e7eba38730061ac2a9054dc2e0986dffb/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3275760.json",
+      "metadata_status": "appinfo"
+    },
     "3279930": {
       "appid": "3279930",
       "name": "DRAGON BALL Z: KAKAROT - DAIMA - Adventure Through The Demon Realm PART 1",
@@ -5348,6 +5558,96 @@
       "parent": "2947440",
       "store_visible": false,
       "metadata_file": "2947440/DLCs/3282720.json"
+    },
+    "3315500": {
+      "appid": "3315500",
+      "name": "Crusader Kings III: Crowns of the World",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315500/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315500.json",
+      "metadata_status": "appinfo"
+    },
+    "3315510": {
+      "appid": "3315510",
+      "name": "Crusader Kings III: Khans of the Steppe",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315510/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315510.json",
+      "metadata_status": "appinfo"
+    },
+    "3315520": {
+      "appid": "3315520",
+      "name": "Crusader Kings III: Coronations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315520/f591924567d4c9cdbe15d3ca5282638a3ea42a88/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315520.json",
+      "metadata_status": "appinfo"
+    },
+    "3315530": {
+      "appid": "3315530",
+      "name": "Crusader Kings III: All Under Heaven",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315530/e64322e3ee5b9221a7e15b2667098f7f93077b04/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315530.json",
+      "metadata_status": "appinfo"
+    },
+    "3315540": {
+      "appid": "3315540",
+      "name": "Crusader Kings III Creator Pack: Medieval Monuments",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315540/ad3226bc8d95399aec7b4236f9011e189fae5c2e/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315540.json",
+      "metadata_status": "appinfo"
+    },
+    "3315550": {
+      "appid": "3315550",
+      "name": "Crusader Kings III Creator Pack: Arctic Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315550/d701e4f2a91252c82550057c7d970985153a43f0/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315550.json",
+      "metadata_status": "appinfo"
+    },
+    "3315560": {
+      "appid": "3315560",
+      "name": "Crusader Kings III Creator Pack: High Medieval Warfare Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315560/840ebd72ec07e806cd4baaf5c5472d802d685d0c/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315560.json",
+      "metadata_status": "appinfo"
+    },
+    "3315570": {
+      "appid": "3315570",
+      "name": "Crusader Kings III Creator Pack: Holy Buildings",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315570/913198f73517e83e97e934e99506bb4b634caed5/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315570.json",
+      "metadata_status": "appinfo"
+    },
+    "3315580": {
+      "appid": "3315580",
+      "name": "Crusader Kings III Creator Pack: North Pacific Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315580/924bdc2c5b97ad84f2f079dd8caf7fdb9616bcac/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315580.json",
+      "metadata_status": "appinfo"
+    },
+    "3315590": {
+      "appid": "3315590",
+      "name": "Crusader Kings III: Songs of the Realm",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3315590/100b473445e0caf60b728c35c426a64b97f7bacb/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3315590.json",
+      "metadata_status": "appinfo"
     },
     "3319490": {
       "appid": "3319490",
@@ -5548,6 +5848,15 @@
       "parent": "3405690",
       "store_visible": false,
       "metadata_file": "3405690/DLCs/3484530.json"
+    },
+    "3486700": {
+      "appid": "3486700",
+      "name": "Crusader Kings III: Chapter IV",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3486700/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/3486700.json",
+      "metadata_status": "appinfo"
     },
     "3515600": {
       "appid": "3515600",
@@ -6533,6 +6842,69 @@
       "parent": "3321460",
       "store_visible": false,
       "metadata_file": "3321460/DLCs/4193060.json"
+    },
+    "4208220": {
+      "appid": "4208220",
+      "name": "Crusader Kings III: Subscription",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4208220/2c0c8ffd33d5cbf9580093a21cb0c0a401379c9e/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4208220.json",
+      "metadata_status": "appinfo"
+    },
+    "4232860": {
+      "appid": "4232860",
+      "name": "Crusader Kings III Creator Pack: East Asian Wonders",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232860/8864394144445b6e0f725d8df51ee3b59affc7e6/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232860.json",
+      "metadata_status": "appinfo"
+    },
+    "4232870": {
+      "appid": "4232870",
+      "name": "Crusader Kings III Creator Pack: Celestial Court Attire",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232870/2f7b929c504b7fc8fc914858ccee059fd805bd29/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232870.json",
+      "metadata_status": "appinfo"
+    },
+    "4232880": {
+      "appid": "4232880",
+      "name": "Crusader Kings III: Chapter V",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232880/9cf9b8230636ba0280b3b215713c37c00f9303ed/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232880.json",
+      "metadata_status": "appinfo"
+    },
+    "4232890": {
+      "appid": "4232890",
+      "name": "Crusader Kings III: Symbols of Authority",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232890/c25edd3832aba9340cf9978cdee73ecd5fc9467f/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232890.json",
+      "metadata_status": "appinfo"
+    },
+    "4232900": {
+      "appid": "4232900",
+      "name": "Crusader Kings III: By God Alone",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232900/6920b9bfbaf5a45bb20c35870da518aa9b7b2ba8/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232900.json",
+      "metadata_status": "appinfo"
+    },
+    "4232910": {
+      "appid": "4232910",
+      "name": "Crusader Kings III: Silk & Silver",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4232910/cc86db7eb82ed26c62277261fc21f2892d5a5659/header.jpg",
+      "parent": "1158310",
+      "store_visible": false,
+      "metadata_file": "1158310/DLCs/4232910.json",
+      "metadata_status": "appinfo"
     },
     "4235250": {
       "appid": "4235250",
@@ -7664,6 +8036,14 @@
       "discovered": 2,
       "stored": 2,
       "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1158310": {
+      "discovered": 37,
+      "stored": 37,
+      "full_appinfo": 36,
       "steam_store": 0,
       "parent_appinfo": 1,
       "missing_files": []

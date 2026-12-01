@@ -70,6 +70,115 @@
     "added_ts": 1796092451
   },
   {
+    "id": "game-1158310",
+    "appid": 1158310,
+    "name": "Crusader Kings III",
+    "developer": "Paradox Development Studio",
+    "publisher": "Paradox Interactive",
+    "installdir": "Crusader Kings III",
+    "launch_exes": [
+      "launcher/dowser.exe",
+      "dowser.exe",
+      "launcher/dowser",
+      "dowser"
+    ],
+    "launch_exe": "launcher/dowser.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26785313",
+    "has_metadata": true,
+    "depot_base": 1158312,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1158310/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26785313",
+        "branch": "public",
+        "label": "Public - Build 26785313 (11/19/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228981",
+          "228988",
+          "228989",
+          "1158311",
+          "1158312",
+          "1158313",
+          "1158314",
+          "1158315",
+          "1158316",
+          "1158317",
+          "1296730",
+          "1296731",
+          "1303182",
+          "1303183",
+          "1303184",
+          "2114760",
+          "2311920",
+          "2311930",
+          "2313540",
+          "2313541",
+          "2671030",
+          "2671040",
+          "2671060",
+          "2671070",
+          "2671080",
+          "3077630",
+          "3275760",
+          "3315500",
+          "3315510",
+          "3315520",
+          "3315530",
+          "3315540",
+          "3315550",
+          "3315560",
+          "3315570",
+          "3315580",
+          "3315590",
+          "4232860",
+          "4232870",
+          "4232890",
+          "4232900",
+          "4232910"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796128965
+  },
+  {
     "id": "game-1172710",
     "appid": 1172710,
     "name": "Dune: Awakening",

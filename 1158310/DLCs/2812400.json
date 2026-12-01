@@ -1,0 +1,27 @@
+{
+  "_change_number": 22230323,
+  "_missing_token": false,
+  "_sha": "1afabc9b3af80b7b5f3b80fafd15315a3ade56ac",
+  "_size": 430,
+  "appid": "2812400",
+  "common": {
+    "gameid": "2812400",
+    "name": "Crusader Kings III: Chapter III",
+    "osarch": "",
+    "osextended": "macos64",
+    "oslist": "windows,macos,linux",
+    "parent": "1158310",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "9",
+      "1": "122",
+      "2": "599"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1158310",
+    "mustownapptopurchase": "1158310"
+  }
+}
