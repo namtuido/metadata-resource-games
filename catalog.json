@@ -1,5 +1,75 @@
 [
   {
+    "id": "game-105600",
+    "appid": 105600,
+    "name": "Terraria",
+    "developer": "Re-Logic",
+    "publisher": "Re-Logic",
+    "installdir": "Terraria",
+    "launch_exes": [
+      "Terraria.exe",
+      "Terraria.app/Contents/MacOS/Terraria",
+      "Terraria"
+    ],
+    "launch_exe": "Terraria.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26902183",
+    "has_metadata": true,
+    "depot_base": 105601,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26902183",
+        "branch": "public",
+        "label": "Public - Build 26902183 (11/25/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "105601",
+          "105602",
+          "105603"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796092451
+  },
+  {
     "id": "game-1172710",
     "appid": 1172710,
     "name": "Dune: Awakening",

@@ -1,0 +1,20 @@
+{
+  "_change_number": 40088738,
+  "_missing_token": false,
+  "_sha": "fb6bddbeebd9e828b2a98633350e585c96b80cc3",
+  "_size": 311,
+  "appid": "4922500",
+  "common": {
+    "gameid": "4922500",
+    "name": "Terraria - Collector's Edition",
+    "parent": "105600",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "105600",
+    "mustownapptopurchase": "105600"
+  }
+}
