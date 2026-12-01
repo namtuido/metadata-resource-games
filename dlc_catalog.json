@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796125310,
-  "total_games": 67,
-  "total_dlcs": 823,
+  "updated_at": 1796127566,
+  "total_games": 68,
+  "total_dlcs": 825,
   "games": {
     "105600": [
       "4922500"
@@ -701,6 +701,10 @@
       "4760160",
       "4760170",
       "4760190"
+    ],
+    "3751260": [
+      "4417540",
+      "4417550"
     ],
     "3751950": [
       "4496490",
@@ -6644,6 +6648,24 @@
       "metadata_file": "3669870/DLCs/4403940.json",
       "metadata_status": "appinfo"
     },
+    "4417540": {
+      "appid": "4417540",
+      "name": "AppID 4417540",
+      "image": "",
+      "parent": "3751260",
+      "store_visible": false,
+      "metadata_file": "3751260/DLCs/4417540.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "4417550": {
+      "appid": "4417550",
+      "name": "The Blood of Dawnwalker - Eclipse Edition Content",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4417550/4bd746a8d728255ef3eb5435f067e2f3c6b9a26c/header.jpg",
+      "parent": "3751260",
+      "store_visible": false,
+      "metadata_file": "3751260/DLCs/4417550.json",
+      "metadata_status": "appinfo"
+    },
     "4439240": {
       "appid": "4439240",
       "name": "Forza Horizon 6 Expansion 1",
@@ -7636,6 +7658,14 @@
       "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3751260": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }

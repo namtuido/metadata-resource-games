@@ -8975,6 +8975,77 @@
     "added_ts": 1796033982
   },
   {
+    "id": "game-3751260",
+    "appid": 3751260,
+    "name": "The Blood of Dawnwalker",
+    "developer": "Rebel Wolves",
+    "publisher": "Bandai Namco Entertainment",
+    "installdir": "The Blood of Dawnwalker",
+    "launch_exes": [
+      "Dawnwalker\\Binaries\\Win64\\Dawnwalker.exe",
+      "Dawnwalker.exe",
+      "Dawnwalker\\Binaries\\Win64\\Dawnwalker-Win64-Test.exe",
+      "Dawnwalker-Win64-Test.exe",
+      "Dawnwalker\\Binaries\\Win64\\Dawnwalker-Win64-Shipping.exe",
+      "Dawnwalker-Win64-Shipping.exe"
+    ],
+    "launch_exe": "Dawnwalker\\Binaries\\Win64\\Dawnwalker.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26580083",
+    "has_metadata": true,
+    "depot_base": 3751261,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3751260/82769ab631e6e68b4a38bbba9fb5b74eb0d7db8d/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3751260/a7062f3b59d491c2678e3fd7ce2672858e480641/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26580083",
+        "branch": "public",
+        "label": "Public - Build 26580083 (11/11/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "3751261"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796127546
+  },
+  {
     "id": "game-3751950",
     "appid": 3751950,
     "name": "Assassin's Creed Black Flag Resynced",
