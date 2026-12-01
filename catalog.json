@@ -1387,6 +1387,71 @@
     "added_ts": 1791742130
   },
   {
+    "id": "game-1323320",
+    "appid": 1323320,
+    "name": "Terraria: Otherworld Official Soundtrack",
+    "developer": "Re-Logic",
+    "publisher": "Re-Logic",
+    "installdir": "Terraria Otherworld Official Soundtrack",
+    "launch_exes": [],
+    "launch_exe": "",
+    "launch_exe_after_fix": "",
+    "build_id": "5265542",
+    "has_metadata": true,
+    "depot_base": 1323321,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1323320/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1323320/header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "5265542",
+        "branch": "public",
+        "label": "Public - Build 5265542 (07/08/2020)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1323321",
+          "1323322"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796093521
+  },
+  {
     "id": "game-1328660",
     "appid": 1328660,
     "name": "Need for Speed™ Hot Pursuit Remastered",
