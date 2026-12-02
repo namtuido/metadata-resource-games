@@ -2,6 +2,29 @@
   "_lastChecked": 1793724232,
   "_history": [
     {
+      "buildId": "26910878",
+      "branch": "public Celebrate the Horizon Holidays in Japan",
+      "timeUpdated": 1795576840,
+      "firstSeen": 1796180558,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "2483191": {
+          "gid": "3334381779090923429",
+          "size": 171318968476,
+          "download": 153671979456
+        }
+      }
+    },
+    {
       "buildId": "26422872",
       "branch": "public No title",
       "timeUpdated": 1793764402,
