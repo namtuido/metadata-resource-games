@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796180635,
-  "total_games": 70,
-  "total_dlcs": 893,
+  "updated_at": 1796182411,
+  "total_games": 71,
+  "total_dlcs": 896,
   "games": {
     "105600": [
       "4922500"
@@ -933,6 +933,11 @@
       "951666",
       "951667",
       "951668"
+    ],
+    "592580": [
+      "631040",
+      "631041",
+      "688230"
     ],
     "624090": [
       "711730"
@@ -1908,6 +1913,24 @@
       "store_visible": false,
       "metadata_file": "381210/DLCs/627510.json"
     },
+    "631040": {
+      "appid": "631040",
+      "name": "AppID 631040",
+      "image": "",
+      "parent": "592580",
+      "store_visible": false,
+      "metadata_file": "592580/DLCs/631040.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "631041": {
+      "appid": "631041",
+      "name": "AppID 631041",
+      "image": "",
+      "parent": "592580",
+      "store_visible": false,
+      "metadata_file": "592580/DLCs/631041.json",
+      "metadata_status": "parent_appinfo"
+    },
     "639710": {
       "appid": "639710",
       "name": "AppID 639710",
@@ -1931,6 +1954,15 @@
       "parent": "460920",
       "store_visible": false,
       "metadata_file": "460920/DLCs/686890.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "688230": {
+      "appid": "688230",
+      "name": "AppID 688230",
+      "image": "",
+      "parent": "592580",
+      "store_visible": false,
+      "metadata_file": "592580/DLCs/688230.json",
       "metadata_status": "parent_appinfo"
     },
     "700280": {
@@ -8414,6 +8446,14 @@
       "full_appinfo": 38,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "592580": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 3,
       "missing_files": []
     }
   }
