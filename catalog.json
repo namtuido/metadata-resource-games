@@ -8968,6 +8968,73 @@
     "added_ts": 1791629710
   },
   {
+    "id": "game-3601810",
+    "appid": 3601810,
+    "name": "Clear the Snow",
+    "developer": "Garden of Dreams",
+    "publisher": "Garden of Dreams",
+    "installdir": "Clear the Snow",
+    "launch_exes": [
+      "ClearTheSnow.exe"
+    ],
+    "launch_exe": "ClearTheSnow.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27101875",
+    "has_metadata": true,
+    "depot_base": 3601811,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3601810/aef61b2c2726264b1cd499be94b5f016239656db/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3601810/d97374a718738b9825bdfa971b37fca1c3a7227c/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27101875",
+        "branch": "public",
+        "label": "Public - Build 27101875 (12/03/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3601811"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796271240
+  },
+  {
     "id": "game-3669870",
     "appid": 3669870,
     "name": "CONTROL Resonant",

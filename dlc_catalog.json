@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796182411,
-  "total_games": 71,
-  "total_dlcs": 896,
+  "updated_at": 1796271251,
+  "total_games": 72,
+  "total_dlcs": 897,
   "games": {
     "105600": [
       "4922500"
@@ -733,6 +733,9 @@
       "4637610",
       "4637620",
       "4637630"
+    ],
+    "3601810": [
+      "5610160"
     ],
     "3669870": [
       "4403940",
@@ -8365,6 +8368,15 @@
       "parent": "2828710",
       "store_visible": false,
       "metadata_file": "2828710/DLCs/5250300.json"
+    },
+    "5610160": {
+      "appid": "5610160",
+      "name": "Clear The Snow - Supporter Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5610160/d785e0da37e8671a13b428b15267c18acedd10cc/header.jpg",
+      "parent": "3601810",
+      "store_visible": false,
+      "metadata_file": "3601810/DLCs/5610160.json",
+      "metadata_status": "appinfo"
     }
   },
   "coverage": {
@@ -8454,6 +8466,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 3,
+      "missing_files": []
+    },
+    "3601810": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
