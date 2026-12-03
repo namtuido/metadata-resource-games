@@ -16011,6 +16011,72 @@
     "added_ts": 1794154836
   },
   {
+    "id": "game-881020",
+    "appid": 881020,
+    "name": "Granblue Fantasy: Relink",
+    "developer": "Cygames, Inc.",
+    "publisher": "Cygames, Inc.",
+    "installdir": "Granblue Fantasy Relink",
+    "launch_exes": [
+      "granblue_fantasy_relink.exe"
+    ],
+    "launch_exe": "granblue_fantasy_relink.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26700131",
+    "has_metadata": true,
+    "depot_base": 881021,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/881020/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/881020/6a15f25d43136a5c787cb24752edfbda35c68f7d/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26700131",
+        "branch": "public",
+        "label": "Public - Build 26700131 (11/16/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "881021"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796297214
+  },
+  {
     "id": "game-883710",
     "appid": 883710,
     "name": "Resident Evil 2",

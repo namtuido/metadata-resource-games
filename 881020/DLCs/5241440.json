@@ -1,0 +1,156 @@
+{
+  "_change_number": 41783342,
+  "_missing_token": false,
+  "_sha": "7c12179e8e649860b08ee2eca020031d3cce53fe",
+  "_size": 4441,
+  "appid": "5241440",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Cygames, Inc.",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Cygames, Inc.",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_18": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_38": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_59": "1",
+      "category_60": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "controller_support": "partial",
+    "gameid": "5241440",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "947c50412a52377428729600658808b4f58bc072/header.jpg"
+    },
+    "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Narmaya",
+    "name_localized": {
+      "brazilian": "Traje de personagem de Granblue Fantasy: Relink - Endless Ragnarok: Narmaya",
+      "danish": "Granblue Fantasy: Relink – Endless Ragnarok-figurdragt. Narmaya",
+      "dutch": "Granblue Fantasy: Relink - Endless Ragnarok-personage-outfit: Narmaya",
+      "english": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Narmaya",
+      "finnish": "Granblue Fantasy: Relink – Endless Ragnarok -hahmoulkoasu: Narmaya",
+      "french": "Granblue Fantasy: Relink - Endless Ragnarok - Tenue de personnage : Narmeya",
+      "german": "Granblue Fantasy: Relink - Endless Ragnarok Outfit: Narumea",
+      "italian": "Granblue Fantasy: Relink - Endless Ragnarok Skin di Narmaya",
+      "japanese": "GRANBLUE FANTASY: Relink - Endless Ragnarok キャラクタースキン「ナルメア」",
+      "koreana": "Granblue Fantasy: Relink - Endless Ragnarok 캐릭터 스킨 '나루메아'",
+      "latam": "Atuendo de personaje de Granblue Fantasy: Relink - Endless Ragnarok: Narmaya",
+      "norwegian": "Granblue Fantasy: Relink – Endless Ragnarok-figurantrekk: Narmaya",
+      "polish": "Granblue Fantasy: Relink – Endless Ragnarok – strój postaci: Narmaya",
+      "portuguese": "Granblue Fantasy: Relink – Endless Ragnarok – fato de personagem: Narmaya",
+      "schinese": "碧蓝幻想Relink 无尽黄昏 角色皮肤“娜露梅”",
+      "spanish": "Granblue Fantasy: Relink - Endless Ragnarok - Aspecto de personaje: Narmaya",
+      "swedish": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Narmaya",
+      "tchinese": "碧藍幻想Relink 無盡黃昏 角色造型「娜魯梅亞」",
+      "turkish": "Granblue Fantasy: Relink -Endless Ragnarok Karakter Kıyafeti: Narmaya",
+      "ukrainian": "Granblue Fantasy: Relink — Endless Ragnarok (вбрання для персонажа: Narmaya)"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "881020",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "95",
+    "review_score": "7",
+    "small_capsule": {
+      "english": "392da345e24e465dcdb75a89375a3186816ed1ef/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1796263140",
+    "store_asset_mtime": "1795770966",
+    "store_screenshot": "0470414ec3fb2a62af6cf054c4cd4d45ebd26e51/ss_0470414ec3fb2a62af6cf054c4cd4d45ebd26e51.jpg",
+    "store_tags": {
+      "0": "4231",
+      "1": "4085",
+      "10": "6730",
+      "11": "10695",
+      "12": "1697",
+      "13": "4182",
+      "14": "7208",
+      "15": "4747",
+      "16": "4726",
+      "17": "1754",
+      "18": "5350",
+      "19": "9551",
+      "2": "4434",
+      "3": "3843",
+      "4": "19",
+      "5": "1646",
+      "6": "1742",
+      "7": "3859",
+      "8": "1684",
+      "9": "122"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Cygames, Inc.",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "881020",
+    "homepage": "https://relink-ragnarok.granbluefantasy.com/ja/",
+    "mustownapptopurchase": "881020",
+    "publisher": "Cygames, Inc."
+  }
+}

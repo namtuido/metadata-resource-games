@@ -1,0 +1,43 @@
+{
+  "_change_number": 38525937,
+  "_missing_token": false,
+  "_sha": "40569c3a4b2bd7f44c79105716331651856b1958",
+  "_size": 2591,
+  "appid": "4528190",
+  "common": {
+    "gameid": "4528190",
+    "name": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+    "name_localized": {
+      "brazilian": "Granblue Fantasy: Relink - Endless Ragnarok — Pacote de Selos Dano Suplementar V e Elemental de Guerra",
+      "danish": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "dutch": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "english": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "finnish": "Granblue Fantasy: Relink – Endless Ragnarok Supplementary Damage V & War Elemental ‑sinettisetti",
+      "french": "Granblue Fantasy: Relink - Endless Ragnarok - Set de sceaux Dégâts supplémentaires V et Faveur guerrière",
+      "german": "Granblue Fantasy: Relink - Endless Ragnarok - Siegelpack (Zusätzlicher Schaden V & Kriegs-Elementar) ",
+      "italian": "Granblue Fantasy: Relink - Endless Ragnarok: set di sigilli (Danni supplementari V ed Elementale della guerra)",
+      "japanese": "GRANBLUE FANTASY: Relink - Endless Ragnarok 追撃V・有利属性変換ジーンセット",
+      "koreana": "Granblue Fantasy: Relink - Endless Ragnarok 추가 대미지 V 및 유리 속성 변환 진 세트",
+      "latam": "Granblue Fantasy: Relink - Conjunto de insignias Supplementary Damage V y War Elemental de Endless Ragnarok",
+      "norwegian": "Granblue Fantasy: Relink – Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "polish": "Granblue Fantasy: Relink – Endless Ragnarok: zestaw pieczęci Supplementary Damage V i War Elemental",
+      "portuguese": "Granblue Fantasy: Relink – Endless Ragnarok: conjunto de insígnias Supplementary Damage V e War Elemental",
+      "schinese": "碧蓝幻想Relink 无尽黄昏 追击Ⅴ&属性克制转换因子套装",
+      "spanish": "Granblue Fantasy: Relink - Endless Ragnarok - Set de insignias: Daño adicional V y Baza elemental",
+      "swedish": "Granblue Fantasy: Relink – Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "tchinese": "碧藍幻想Relink 無盡黃昏 追擊V‧有利屬性轉換因子組合包",
+      "turkish": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V ve War Elemental Sigil Seti"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "881020",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "881020",
+    "mustownapptopurchase": "881020"
+  }
+}

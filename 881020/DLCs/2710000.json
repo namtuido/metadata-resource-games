@@ -1,0 +1,26 @@
+{
+  "_change_number": 25272186,
+  "_missing_token": false,
+  "_sha": "c08e3277ac2a43b54d81e430745f26ad55ea45c1",
+  "_size": 402,
+  "appid": "2710000",
+  "common": {
+    "gameid": "2710000",
+    "name": "Granblue Fantasy: Relink - DayOneDLC",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "881020",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "122"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "881020",
+    "mustownapptopurchase": "881020"
+  }
+}

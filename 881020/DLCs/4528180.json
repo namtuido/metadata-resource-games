@@ -1,0 +1,44 @@
+{
+  "_change_number": 37120483,
+  "_missing_token": false,
+  "_sha": "88276dc31aa186a907d49cb7035386b5e135968a",
+  "_size": 2440,
+  "appid": "4528180",
+  "common": {
+    "gameid": "4528180",
+    "name": "Granblue Fantasy: Relink - Endless Ragnarok Guts III & Autorevive III Sigil Set",
+    "name_localized": {
+      "brazilian": "Granblue Fantasy: Relink - Endless Ragnarok — Pacote de Selos Coragem III e Autorreanimação III",
+      "danish": "Granblue Fantasy: Relink - Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "dutch": "Granblue Fantasy: Relink - Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "english": "Granblue Fantasy: Relink - Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "finnish": "Granblue Fantasy: Relink – Endless Ragnarok Guts III & Autorevive III ‑sinettisetti",
+      "french": "Granblue Fantasy: Relink - Endless Ragnarok - Set de sceaux Pugnacité III et Auto-réanimation III",
+      "german": "Granblue Fantasy: Relink - Endless Ragnarok - Siegelpack (Mumm III & Autom. Wiederbeleben III) ",
+      "italian": "Granblue Fantasy: Relink - Endless Ragnarok: set di sigilli (Coraggio III e Autorianimazione III)",
+      "japanese": "GRANBLUE FANTASY: Relink - Endless Ragnarok ガッツIII・自動復活IIIジーンセット",
+      "koreana": "Granblue Fantasy: Relink - Endless Ragnarok 근성 III 및 자동 부활 III 진 세트",
+      "latam": "Granblue Fantasy: Relink - Conjunto de insignias Guts III y Autorevive III de Endless Ragnarok",
+      "norwegian": "Granblue Fantasy: Relink – Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "polish": "Granblue Fantasy: Relink – Endless Ragnarok: zestaw pieczęci Guts III i Autorevive III",
+      "portuguese": "Granblue Fantasy: Relink – Endless Ragnarok: conjunto de insígnias Guts III e Autorevive III",
+      "schinese": "碧蓝幻想Relink 无尽黄昏 豪胆Ⅲ&自动复活Ⅲ因子套装",
+      "spanish": "Granblue Fantasy: Relink - Endless Ragnarok - Set de insignias: Último estertor III y Revivir automáticamente III",
+      "swedish": "Granblue Fantasy: Relink – Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "tchinese": "碧藍幻想Relink 無盡黃昏 堅毅III・自動復活III因子組合包",
+      "turkish": "Granblue Fantasy: Relink - Endless Ragnarok Guts III ve Autorevive III Sigil Seti"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "881020",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "881020",
+    "mustownapptopurchase": "881020"
+  }
+}

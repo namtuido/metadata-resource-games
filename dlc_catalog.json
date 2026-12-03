@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796287186,
-  "total_games": 74,
-  "total_dlcs": 901,
+  "updated_at": 1796297229,
+  "total_games": 75,
+  "total_dlcs": 939,
   "games": {
     "105600": [
       "4922500"
@@ -1016,6 +1016,46 @@
       "3279970",
       "1144647",
       "3841290"
+    ],
+    "881020": [
+      "2183570",
+      "2694640",
+      "2694650",
+      "2694660",
+      "2694670",
+      "2710000",
+      "2782160",
+      "2782170",
+      "2782180",
+      "2782190",
+      "2782200",
+      "2799840",
+      "2799850",
+      "2853950",
+      "2853960",
+      "2853970",
+      "2853980",
+      "2853990",
+      "2854000",
+      "2854010",
+      "2854020",
+      "2944840",
+      "2944850",
+      "2944860",
+      "2944870",
+      "2944880",
+      "2944890",
+      "2944900",
+      "3839790",
+      "4306890",
+      "4528180",
+      "4528190",
+      "4528200",
+      "4528540",
+      "4579010",
+      "4579020",
+      "5241440",
+      "5268800"
     ],
     "883710": [
       "920560",
@@ -4783,6 +4823,15 @@
       "store_visible": false,
       "metadata_file": "851850/DLCs/2163850.json"
     },
+    "2183570": {
+      "appid": "2183570",
+      "name": "Granblue Fantasy: Relink - Color Pack 1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183570/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2183570.json",
+      "metadata_status": "appinfo"
+    },
     "2184790": {
       "appid": "2184790",
       "name": "HITMAN WOA - Street Art Pack",
@@ -5464,6 +5513,42 @@
       "store_visible": false,
       "metadata_file": "2161700/DLCs/2689210.json"
     },
+    "2694640": {
+      "appid": "2694640",
+      "name": "Granblue Fantasy: Relink - Color Pack 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694640/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2694640.json",
+      "metadata_status": "appinfo"
+    },
+    "2694650": {
+      "appid": "2694650",
+      "name": "Granblue Fantasy: Relink - Color Pack 3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694650/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2694650.json",
+      "metadata_status": "appinfo"
+    },
+    "2694660": {
+      "appid": "2694660",
+      "name": "Granblue Fantasy: Relink - Starter Items Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694660/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2694660.json",
+      "metadata_status": "appinfo"
+    },
+    "2694670": {
+      "appid": "2694670",
+      "name": "Granblue Fantasy: Relink - Sword of the False Apocalypse",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694670/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2694670.json",
+      "metadata_status": "appinfo"
+    },
     "2694820": {
       "appid": "2694820",
       "name": "Dragon's Dogma 2: Wakestone - Restore the dead to life! (B)",
@@ -5495,6 +5580,15 @@
       "parent": "2054970",
       "store_visible": false,
       "metadata_file": "2054970/DLCs/2694850.json"
+    },
+    "2710000": {
+      "appid": "2710000",
+      "name": "Granblue Fantasy: Relink - DayOneDLC",
+      "image": "",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2710000.json",
+      "metadata_status": "appinfo"
     },
     "2738880": {
       "appid": "2738880",
@@ -5624,6 +5718,69 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "2782160": {
+      "appid": "2782160",
+      "name": "Granblue Fantasy: Relink - Emote Expansion Set: Let's Chat",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2782160/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2782160.json",
+      "metadata_status": "appinfo"
+    },
+    "2782170": {
+      "appid": "2782170",
+      "name": "Granblue Fantasy: Relink - Self-Improvement Pack 1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2782170/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2782170.json",
+      "metadata_status": "appinfo"
+    },
+    "2782180": {
+      "appid": "2782180",
+      "name": "Granblue Fantasy: Relink - Sigil Upgrade Items Pack 1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2782180/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2782180.json",
+      "metadata_status": "appinfo"
+    },
+    "2782190": {
+      "appid": "2782190",
+      "name": "Granblue Fantasy: Relink - Weapon Uncap Items Pack 1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2782190/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2782190.json",
+      "metadata_status": "appinfo"
+    },
+    "2782200": {
+      "appid": "2782200",
+      "name": "Granblue Fantasy: Relink - Weapon Upgrade Items Pack 1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2782200/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2782200.json",
+      "metadata_status": "appinfo"
+    },
+    "2799840": {
+      "appid": "2799840",
+      "name": "Granblue Fantasy: Relink - Color Pack 1/2/3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799840/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2799840.json",
+      "metadata_status": "appinfo"
+    },
+    "2799850": {
+      "appid": "2799850",
+      "name": "Granblue Fantasy: Relink - Upgrade pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799850/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2799850.json",
+      "metadata_status": "appinfo"
+    },
     "2812400": {
       "appid": "2812400",
       "name": "Crusader Kings III: Chapter III",
@@ -5649,6 +5806,78 @@
       "store_visible": false,
       "metadata_file": "1659040/DLCs/2828470.json"
     },
+    "2853950": {
+      "appid": "2853950",
+      "name": "Granblue Fantasy: Relink - Character Expansion Set: Seofon",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853950/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2853950.json",
+      "metadata_status": "appinfo"
+    },
+    "2853960": {
+      "appid": "2853960",
+      "name": "Granblue Fantasy: Relink - Character Expansion Set: Tweyen",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853960/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2853960.json",
+      "metadata_status": "appinfo"
+    },
+    "2853970": {
+      "appid": "2853970",
+      "name": "Granblue Fantasy: Relink - Color Pack 4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853970/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2853970.json",
+      "metadata_status": "appinfo"
+    },
+    "2853980": {
+      "appid": "2853980",
+      "name": "Granblue Fantasy: Relink - Emote Expansion Set: I Work Out",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853980/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2853980.json",
+      "metadata_status": "appinfo"
+    },
+    "2853990": {
+      "appid": "2853990",
+      "name": "Granblue Fantasy: Relink - Self-Improvement Pack 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2853990/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2853990.json",
+      "metadata_status": "appinfo"
+    },
+    "2854000": {
+      "appid": "2854000",
+      "name": "Granblue Fantasy: Relink - Weapon Uncap Items Pack 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2854000/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2854000.json",
+      "metadata_status": "appinfo"
+    },
+    "2854010": {
+      "appid": "2854010",
+      "name": "Granblue Fantasy: Relink - Weapon Upgrade Items Pack 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2854010/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2854010.json",
+      "metadata_status": "appinfo"
+    },
+    "2854020": {
+      "appid": "2854020",
+      "name": "Granblue Fantasy: Relink - Sigil Upgrade Items Pack 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2854020/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2854020.json",
+      "metadata_status": "appinfo"
+    },
     "2868420": {
       "appid": "2868420",
       "name": "Forza Horizon 5 Acceleration Car Pack",
@@ -5664,6 +5893,69 @@
       "parent": "1551360",
       "store_visible": false,
       "metadata_file": "1551360/DLCs/2894270.json"
+    },
+    "2944840": {
+      "appid": "2944840",
+      "name": "Granblue Fantasy: Relink - Character Expansion Set: Sandalphon",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944840/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944840.json",
+      "metadata_status": "appinfo"
+    },
+    "2944850": {
+      "appid": "2944850",
+      "name": "Granblue Fantasy: Relink - Color Pack 5",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944850/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944850.json",
+      "metadata_status": "appinfo"
+    },
+    "2944860": {
+      "appid": "2944860",
+      "name": "Granblue Fantasy: Relink - Emote Expansion Set: Grab Bag",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944860/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944860.json",
+      "metadata_status": "appinfo"
+    },
+    "2944870": {
+      "appid": "2944870",
+      "name": "Granblue Fantasy: Relink - Self-Improvement Pack 3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944870/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944870.json",
+      "metadata_status": "appinfo"
+    },
+    "2944880": {
+      "appid": "2944880",
+      "name": "Granblue Fantasy: Relink - Weapon Uncap Items Pack 3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944880/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944880.json",
+      "metadata_status": "appinfo"
+    },
+    "2944890": {
+      "appid": "2944890",
+      "name": "Granblue Fantasy: Relink - Weapon Upgrade Items Pack 3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944890/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944890.json",
+      "metadata_status": "appinfo"
+    },
+    "2944900": {
+      "appid": "2944900",
+      "name": "Granblue Fantasy: Relink - Sigil Upgrade Items Pack 3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2944900/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/2944900.json",
+      "metadata_status": "appinfo"
     },
     "2951540": {
       "appid": "2951540",
@@ -6483,6 +6775,15 @@
       "parent": "1172710",
       "store_visible": false,
       "metadata_file": "1172710/DLCs/3796170.json",
+      "metadata_status": "appinfo"
+    },
+    "3839790": {
+      "appid": "3839790",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Standard Edition)",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3839790/b503541d57a9cb8f2b4af8b11f2d458a4e601e7e/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/3839790.json",
       "metadata_status": "appinfo"
     },
     "3841290": {
@@ -7318,6 +7619,15 @@
       "store_visible": false,
       "metadata_file": "2288340/DLCs/4249300.json"
     },
+    "4306890": {
+      "appid": "4306890",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Upgrade Kit (Special Edition)",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4306890/a558cc704e2fedc385785e8a65c98a7845c29b1e/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4306890.json",
+      "metadata_status": "appinfo"
+    },
     "4314910": {
       "appid": "4314910",
       "name": "EA SPORTS FC™ 27 - FC Points",
@@ -7878,6 +8188,42 @@
       "store_visible": false,
       "metadata_file": "3768760/DLCs/4521840.json"
     },
+    "4528180": {
+      "appid": "4528180",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Guts III & Autorevive III Sigil Set",
+      "image": "",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4528180.json",
+      "metadata_status": "appinfo"
+    },
+    "4528190": {
+      "appid": "4528190",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Supplementary Damage V & War Elemental Sigil Set",
+      "image": "",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4528190.json",
+      "metadata_status": "appinfo"
+    },
+    "4528200": {
+      "appid": "4528200",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Extra Items Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4528200/c7e9644dc038abfac4056ab6adc03be187653a67/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4528200.json",
+      "metadata_status": "appinfo"
+    },
+    "4528540": {
+      "appid": "4528540",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Special Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4528540/f34657b4b3e7b38fd937980e1838a3e7b99dbd03/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4528540.json",
+      "metadata_status": "appinfo"
+    },
     "4542910": {
       "appid": "4542910",
       "name": "HITMAN WOA - World Champions Pack",
@@ -7918,6 +8264,24 @@
       "parent": "4080220",
       "store_visible": false,
       "metadata_file": "4080220/DLCs/4574040.json",
+      "metadata_status": "appinfo"
+    },
+    "4579010": {
+      "appid": "4579010",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Expansion Set: Fraux",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4579010/d7a6239eee1db97c6d846b927b577ed7d8a14b92/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4579010.json",
+      "metadata_status": "appinfo"
+    },
+    "4579020": {
+      "appid": "4579020",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Expansion Set: Fediel",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4579020/18c3fd8e064e8ac8a8c922ece402e06908912a4d/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/4579020.json",
       "metadata_status": "appinfo"
     },
     "4601250": {
@@ -8399,6 +8763,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "5241440": {
+      "appid": "5241440",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Narmaya",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5241440/947c50412a52377428729600658808b4f58bc072/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/5241440.json",
+      "metadata_status": "appinfo"
+    },
     "5250300": {
       "appid": "5250300",
       "name": "Valor Mortis Deluxe Upgrade",
@@ -8406,6 +8779,15 @@
       "parent": "2828710",
       "store_visible": false,
       "metadata_file": "2828710/DLCs/5250300.json"
+    },
+    "5268800": {
+      "appid": "5268800",
+      "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Seofon",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5268800/16cd3d01ea4b3be3243938426236a0254ceca736/header.jpg",
+      "parent": "881020",
+      "store_visible": false,
+      "metadata_file": "881020/DLCs/5268800.json",
+      "metadata_status": "appinfo"
     },
     "5610160": {
       "appid": "5610160",
@@ -8543,6 +8925,14 @@
       "discovered": 1,
       "stored": 1,
       "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "881020": {
+      "discovered": 38,
+      "stored": 38,
+      "full_appinfo": 38,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
