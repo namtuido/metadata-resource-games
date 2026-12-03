@@ -1,0 +1,22 @@
+{
+  "appid": "43163",
+  "parent": "43160",
+  "name": "",
+  "parent_depots": {
+    "43163": {
+      "dlcappid": "43163",
+      "manifests": {
+        "public": {
+          "download": "30",
+          "gid": "26228404254479279",
+          "size": "6183226"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "43160/43160.json"
+  }
+}

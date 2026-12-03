@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796297229,
-  "total_games": 75,
-  "total_dlcs": 939,
+  "updated_at": 1796320940,
+  "total_games": 76,
+  "total_dlcs": 951,
   "games": {
     "105600": [
       "4922500"
@@ -912,6 +912,20 @@
     "42680": [
       "42729"
     ],
+    "43160": [
+      "43163",
+      "222801",
+      "222802",
+      "222803",
+      "222804",
+      "222805",
+      "222806",
+      "222807",
+      "238340",
+      "239180",
+      "239181",
+      "239182"
+    ],
     "460920": [
       "556390",
       "556391",
@@ -1102,6 +1116,114 @@
       "store_visible": false,
       "metadata_file": "42680/DLCs/42729.json",
       "metadata_status": "appinfo"
+    },
+    "43163": {
+      "appid": "43163",
+      "name": "AppID 43163",
+      "image": "",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/43163.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "222801": {
+      "appid": "222801",
+      "name": "Metro: Last Light - Ranger Mode",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222801/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222801.json",
+      "metadata_status": "appinfo"
+    },
+    "222802": {
+      "appid": "222802",
+      "name": "Metro: Last Light - RPK",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222802/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222802.json",
+      "metadata_status": "appinfo"
+    },
+    "222803": {
+      "appid": "222803",
+      "name": "AppID 222803",
+      "image": "",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222803.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "222804": {
+      "appid": "222804",
+      "name": "Metro: Last Light - Factions DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222804/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222804.json",
+      "metadata_status": "appinfo"
+    },
+    "222805": {
+      "appid": "222805",
+      "name": "Metro: Last Light - Tower Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222805/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222805.json",
+      "metadata_status": "appinfo"
+    },
+    "222806": {
+      "appid": "222806",
+      "name": "Metro: Last Light - Developer DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222806/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222806.json",
+      "metadata_status": "appinfo"
+    },
+    "222807": {
+      "appid": "222807",
+      "name": "Metro: Last Light - Chronicles Pack DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222807/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/222807.json",
+      "metadata_status": "appinfo"
+    },
+    "238340": {
+      "appid": "238340",
+      "name": "Metro: Last Light Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238340/header.jpg",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/238340.json",
+      "metadata_status": "appinfo"
+    },
+    "239180": {
+      "appid": "239180",
+      "name": "AppID 239180",
+      "image": "",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/239180.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "239181": {
+      "appid": "239181",
+      "name": "AppID 239181",
+      "image": "",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/239181.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "239182": {
+      "appid": "239182",
+      "name": "AppID 239182",
+      "image": "",
+      "parent": "43160",
+      "store_visible": false,
+      "metadata_file": "43160/DLCs/239182.json",
+      "metadata_status": "parent_appinfo"
     },
     "313100": {
       "appid": "313100",
@@ -8935,6 +9057,14 @@
       "full_appinfo": 38,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "43160": {
+      "discovered": 12,
+      "stored": 12,
+      "full_appinfo": 7,
+      "steam_store": 0,
+      "parent_appinfo": 5,
       "missing_files": []
     }
   }
