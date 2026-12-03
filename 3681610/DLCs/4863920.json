@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660290,
+  "_missing_token": false,
+  "_sha": "c22629f2f719713d02c72561cf5e9959647b965b",
+  "_size": 1389,
+  "appid": "4863920",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863920",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Eggsoskeleton-Man Egg",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Eggsoskeleton-Man Egg",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - œuf de télévisœuf",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Super-Ei-Ei",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Uovo di Telerobot",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - てれびあんのタマゴ",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 텔레비앙의 알",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Huevo de telehuevo",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 电视蛋的蛋",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - huevo de telehuevo",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 電視蛋的蛋"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

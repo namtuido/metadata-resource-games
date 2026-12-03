@@ -9330,6 +9330,74 @@
     "added_ts": 1796125298
   },
   {
+    "id": "game-3681610",
+    "appid": 3681610,
+    "name": "DRAGON QUEST MONSTERS: The Withered World",
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "installdir": "DRAGON QUEST MONSTERS ４",
+    "launch_exes": [
+      "DragonQuestMonsters4.exe",
+      "Blossom.exe"
+    ],
+    "launch_exe": "DragonQuestMonsters4.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26482399",
+    "has_metadata": true,
+    "depot_base": 3681611,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3681610/d0f5e0517afa8452bf58113ffca8cdebc16fd58c/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26482399",
+        "branch": "public Out Now!",
+        "label": "Public - Build 26482399 (11/06/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3681611"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796322771
+  },
+  {
     "id": "game-3717340",
     "appid": 3717340,
     "name": "Yakuza Kiwami 2",

@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660215,
+  "_missing_token": false,
+  "_sha": "d9b6577db0ecdd6f46589c938cc568891aa02fb7",
+  "_size": 1432,
+  "appid": "4863780",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863780",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Wrangler's Bundle",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Wrangler's Bundle",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Lot Suite de l'aventure",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Abenteuer-Fortsetzungsset",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set \"L'Avventura Continua\"",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - 冒険の続きセット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 이어지는 모험 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Lote de aventura retomada",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 接续冒险套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote de aventura retomada",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 接續冒險套組"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

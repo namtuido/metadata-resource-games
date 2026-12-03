@@ -1,0 +1,144 @@
+{
+  "_change_number": 41796825,
+  "_missing_token": false,
+  "_sha": "689d0e8c1d69a7c7a8a618b2b932412a6016c5b1",
+  "_size": 4595,
+  "appid": "4445090",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Square Enix",
+        "type": "developer"
+      },
+      "1": {
+        "name": "TOSE CO., LTD.",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "3": {
+        "name": "Dragon Quest",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_27": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "gameid": "4445090",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "6ad29e0f71f8b1abe5768bb1717b1c87e7a58d0d/header.jpg",
+      "french": "2fdeaecae7f564ffece61f79e1feb710eb7ad7dd/header_french.jpg",
+      "german": "12be6c43bfecfe3f7bc99e6efa5117400b788a80/header_german.jpg",
+      "italian": "70b7a51ec80e36225dbcd51739dba935d2cb417b/header_italian.jpg",
+      "japanese": "d6f78deb6bc827913d16e53020097effdeac5a63/header_japanese.jpg",
+      "koreana": "6dad986424bd9804cd4a91603b59ea511d8927ed/header_koreana.jpg",
+      "latam": "70c4e39e132e0b72789882fe230128b53c67c272/header_latam.jpg",
+      "schinese": "43028d6d6de97b74a836f33428b21d32ecebdf5c/header_schinese.jpg",
+      "spanish": "70c4e39e132e0b72789882fe230128b53c67c272/header_spanish.jpg",
+      "tchinese": "07ff845cab13042045467d46dcb8c7aa2a203fc4/header_tchinese.jpg"
+    },
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Metallic Ring",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Metallic Ring",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - L'anneau métallisant",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Metallisator",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Anello elettrolucente",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - メタル変化リング",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 메탈 변화의 링",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Anillo transformetal",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 金属变化戒指",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Anillo transformetal",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 金屬變化戒指"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "8ffc631c613208f0746ef4ecb5e3e05484bb07b2/capsule_231x87.jpg",
+      "french": "068a580789102776d15f1b855cf0fa8068067c0a/capsule_231x87_french.jpg",
+      "german": "2f16334c485c0f38360fbd26c91b6042975ce6e8/capsule_231x87_german.jpg",
+      "italian": "6a3f8367b189bcc3fa535bb337bd7a77fcf6b731/capsule_231x87_italian.jpg",
+      "japanese": "d88eda43690f8af331f91cafd9118ac3346895b2/capsule_231x87_japanese.jpg",
+      "koreana": "367341c85b608e9f388c76d78f9ac524c4822be2/capsule_231x87_koreana.jpg",
+      "latam": "6aaebd60251446a2a7696563ac6977603f778f6d/capsule_231x87_latam.jpg",
+      "schinese": "80d6879c82729263eb8e974cc90ef432296f5be0/capsule_231x87_schinese.jpg",
+      "spanish": "6aaebd60251446a2a7696563ac6977603f778f6d/capsule_231x87_spanish.jpg",
+      "tchinese": "d4fef4ea503d87bc066743a4440212330a16e04d/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1796317633",
+    "store_asset_mtime": "1783068400",
+    "store_screenshot": "a5c12b35c50665bb5870a5ee6d342580b013c6c1/ss_a5c12b35c50665bb5870a5ee6d342580b013c6c1.jpg",
+    "store_tags": {
+      "0": "122",
+      "1": "19",
+      "2": "21",
+      "3": "4434",
+      "4": "4182"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Square Enix",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610",
+    "publisher": "Square Enix"
+  }
+}

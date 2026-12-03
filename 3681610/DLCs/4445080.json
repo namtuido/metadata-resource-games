@@ -1,0 +1,144 @@
+{
+  "_change_number": 41796825,
+  "_missing_token": false,
+  "_sha": "051f6def42ddbce2b1bef974235d01003f44a967",
+  "_size": 4670,
+  "appid": "4445080",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Square Enix",
+        "type": "developer"
+      },
+      "1": {
+        "name": "TOSE CO., LTD.",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "3": {
+        "name": "Dragon Quest",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_27": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "gameid": "4445080",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "f7c8a05a2dae5277cc573094378ec654330f49c2/header.jpg",
+      "french": "8df042df2ef96560f78ab612ecfe055e3631ba3e/header_french.jpg",
+      "german": "a844666f503a8c9033a46071911b45109f35d203/header_german.jpg",
+      "italian": "980c71deda29337ce50d5c9dcdf87497adef4309/header_italian.jpg",
+      "japanese": "ec9656d57e540cae09502f8f629bba54c2a5294f/header_japanese.jpg",
+      "koreana": "c214bc668a1f42e52e17a7eb1053b0b21233a633/header_koreana.jpg",
+      "latam": "1dc3a7498b4796698db6b5fc8b29bd4d5f9513a5/header_latam.jpg",
+      "schinese": "4554ec30cf0093306d44f4999df84e8591583b99/header_schinese.jpg",
+      "spanish": "1dc3a7498b4796698db6b5fc8b29bd4d5f9513a5/header_spanish.jpg",
+      "tchinese": "3f1107738d1bd7bb844874dd47cee9135c0eaebf/header_tchinese.jpg"
+    },
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Scout Run VIP Card",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Scout Run VIP Card",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Carte V.I.P. du Parc safari",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Safaripark-VIP-Ausweis",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Parco reclutamenti V.I.P.",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - スカウトパークVIPカード",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 스카우트 파크 VIP 카드",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Carné prémium del Parque safari",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 驯服公园VIP卡",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Carné prémium del Parque safari",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 馴服公園VIP卡"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "348ac34e44124f25d3823a20092985d6deb6c629/capsule_231x87.jpg",
+      "french": "71f181f145801074554396d63704d37d3f6a668c/capsule_231x87_french.jpg",
+      "german": "c27c45b6a73aaca8a04fde2b5f9f5794526c4d5d/capsule_231x87_german.jpg",
+      "italian": "c3e12c60e5cdeff138c163467293a08a3eb38a75/capsule_231x87_italian.jpg",
+      "japanese": "6acc5a8ce2caf5aeffbaef69955572c55877ea95/capsule_231x87_japanese.jpg",
+      "koreana": "838f13b3e74819721aa3f789c38f4f0a334f93e8/capsule_231x87_koreana.jpg",
+      "latam": "11b144b2e0e1662af0ad63c65c9f100d13baae44/capsule_231x87_latam.jpg",
+      "schinese": "e8877f4707569f5910063cdda8b8e2d5b9a1170b/capsule_231x87_schinese.jpg",
+      "spanish": "11b144b2e0e1662af0ad63c65c9f100d13baae44/capsule_231x87_spanish.jpg",
+      "tchinese": "b5b540b9171f712cd7d177633e56931252f439b7/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1796317566",
+    "store_asset_mtime": "1783068485",
+    "store_screenshot": "f8f4da6546920420c31d11468ba0494c291edbd1/ss_f8f4da6546920420c31d11468ba0494c291edbd1.jpg",
+    "store_tags": {
+      "0": "122",
+      "1": "19",
+      "2": "21",
+      "3": "4434",
+      "4": "4182"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Square Enix",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610",
+    "publisher": "Square Enix"
+  }
+}

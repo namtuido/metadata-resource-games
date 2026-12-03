@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660292,
+  "_missing_token": false,
+  "_sha": "37d7b28e9cb292638ca6c59665188dfeeabaaaff",
+  "_size": 1406,
+  "appid": "4863930",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863930",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - V. Great Drackyma Egg",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - V. Great Drackyma Egg",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - œuf de vampivol V",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Jumbo-Drakomic-Ei",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Uovo di Ridrago",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - Vジャンキーマのタマゴ",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - V 점키마 알",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Huevo de gran otacanino",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - ＶＪ奇玛的蛋",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - huevo de gran otacanino",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - ＶＪ奇瑪的蛋"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

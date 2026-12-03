@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660276,
+  "_missing_token": false,
+  "_sha": "b1715f3c0610cfbf19e487ac9ed0533ba3d5dc76",
+  "_size": 1417,
+  "appid": "4863890",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863890",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Soda Fiend Egg",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Soda Fiend Egg",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - œuf de diablotin sodavore",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Saftbold-Ei",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Uovo di Bollzebù",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - やみつきサタンのタマゴ",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 크레이브 사탄의 알",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Huevo de diablillo culpable",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 上瘾撒旦的蛋",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - huevo de diablillo culpable",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 上癮撒旦的蛋"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

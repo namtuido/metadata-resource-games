@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660225,
+  "_missing_token": false,
+  "_sha": "e2eb86143d812d6a7ca0db01bbe9528a0f60d18b",
+  "_size": 1464,
+  "appid": "4863790",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863790",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Prince's Present",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Prince's Present",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - lot Cadeau princier",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Prinzliches Präsent",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - regalo di un principe",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - 某国王子からのプレゼント",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 어느 왕자가 보낸 선물",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Regalo del príncipe de un reino lejano",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 某国王子的赠礼",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Regalo del príncipe de un reino lejano",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 某國王子的贈禮"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

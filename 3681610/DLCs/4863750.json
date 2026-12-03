@@ -1,0 +1,33 @@
+{
+  "_change_number": 41660164,
+  "_missing_token": false,
+  "_sha": "7775810b509ccb6e4f141c72d0a6c95d676281f7",
+  "_size": 1368,
+  "appid": "4863750",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863750",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Fledgling Fighter Set",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Fledgling Fighter Set",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - lot Guerrier débutant",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Kämpferinnen-Anfängerset",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set Apprendista Cavaliere",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - みならい戦士セット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 견습 전사 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Lote de aprendizaje de lucha",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 见习战士套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote de aprendizaje de lucha",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 見習戰士套組"
+    },
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

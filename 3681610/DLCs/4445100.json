@@ -1,0 +1,144 @@
+{
+  "_change_number": 41796825,
+  "_missing_token": false,
+  "_sha": "7eb1b7cde6e2bd1b5e806d352bbbd17602fb52e1",
+  "_size": 4642,
+  "appid": "4445100",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Square Enix",
+        "type": "developer"
+      },
+      "1": {
+        "name": "TOSE CO., LTD.",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "3": {
+        "name": "Dragon Quest",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_27": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "gameid": "4445100",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "a14969b7d0e04ed69b47f1cf344412f5ed253a6a/header.jpg",
+      "french": "88dd41d51d35323e3d368c48ea4efc6c9ae279aa/header_french.jpg",
+      "german": "f15df7051a8848dba0e7b81656c56e621df8a04d/header_german.jpg",
+      "italian": "8d60a831eec401e429a6b4c0f38e450563e7bf1c/header_italian.jpg",
+      "japanese": "8e88dd4f415cc91434b3e794b12f51e2bdf30daa/header_japanese.jpg",
+      "koreana": "a0ad184e35850203a4fffdb3aeca1958c974e192/header_koreana.jpg",
+      "latam": "721515c03fcd0a169b079dcd447cdbc3cc51c684/header_latam.jpg",
+      "schinese": "bfe7995ea2ee907bd8d6bdfac8460b327b8d28fb/header_schinese.jpg",
+      "spanish": "721515c03fcd0a169b079dcd447cdbc3cc51c684/header_spanish.jpg",
+      "tchinese": "92695bbdbf216b247f48d9748237af9cef55a8f1/header_tchinese.jpg"
+    },
+    "name": "DRAGON QUEST MONSTERS: The Withered World - The Mega Mole Hole",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - The Mega Mole Hole",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Le Super Tauppidum",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Der Mega-Maulwurfbau",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Tana delle Talpe Deluxe",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - 真・追憶のモグダンジョン",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 진 추억의 두더지 던전",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - La Topera Limonera",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 真回忆的鼹鼠迷宫",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - La Topera Limonera",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 真追憶的鼴鼠迷宮"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "766ae348f534993d55d35dbfae8d20767381c1a5/capsule_231x87.jpg",
+      "french": "b7ab43917ce44a317770ccf584ebba45d9e1438e/capsule_231x87_french.jpg",
+      "german": "97f96cb76a7c647d79eba2636a91f343f1d73535/capsule_231x87_german.jpg",
+      "italian": "0e15f4423ca47614a35c8a32fd908b7cdc9923c1/capsule_231x87_italian.jpg",
+      "japanese": "739fc2ecf65d9043adb4780ff565cb4fe6cb3211/capsule_231x87_japanese.jpg",
+      "koreana": "2e631e48a93fccabed5c88d80ca23cdeaec7d579/capsule_231x87_koreana.jpg",
+      "latam": "438d5b8267e48d94a3a9e46f55cc6d6a5d641855/capsule_231x87_latam.jpg",
+      "schinese": "85a074fe806ee63ee320c5e546edc1f19aa1d1ce/capsule_231x87_schinese.jpg",
+      "spanish": "438d5b8267e48d94a3a9e46f55cc6d6a5d641855/capsule_231x87_spanish.jpg",
+      "tchinese": "516abe665172c14f2812df7117dd73fa5f5881ea/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1796317350",
+    "store_asset_mtime": "1782892418",
+    "store_screenshot": "728aa80b100c10a95eda034495ea6da0a9cc0d57/ss_728aa80b100c10a95eda034495ea6da0a9cc0d57.jpg",
+    "store_tags": {
+      "0": "122",
+      "1": "19",
+      "2": "21",
+      "3": "4434",
+      "4": "4182"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Square Enix",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610",
+    "publisher": "Square Enix"
+  }
+}

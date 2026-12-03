@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660204,
+  "_missing_token": false,
+  "_sha": "1e6252c45cb1aae8f2ad06e26946d4a458a6744e",
+  "_size": 1411,
+  "appid": "4863770",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863770",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Party Power-Up Pack",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Party Power-Up Pack",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - lot Équipe améliorée",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Gruppenverstärker-Set",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set Supergruppo",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - パーティ強化セット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 파티 강화 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Party Power-Up Pack",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 强化队伍套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote de refuerzo de grupo",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 強化隊伍套組"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

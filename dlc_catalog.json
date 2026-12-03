@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796320940,
-  "total_games": 76,
-  "total_dlcs": 951,
+  "updated_at": 1796322787,
+  "total_games": 77,
+  "total_dlcs": 970,
   "games": {
     "105600": [
       "4922500"
@@ -748,6 +748,27 @@
       "4760160",
       "4760170",
       "4760190"
+    ],
+    "3681610": [
+      "4445050",
+      "4445080",
+      "4445090",
+      "4445100",
+      "4863750",
+      "4863770",
+      "4863780",
+      "4863790",
+      "4863880",
+      "4863890",
+      "4863900",
+      "4863910",
+      "4863920",
+      "4863930",
+      "4863940",
+      "4863950",
+      "4863960",
+      "4863970",
+      "4863980"
     ],
     "3751260": [
       "4417540",
@@ -8007,6 +8028,42 @@
       "metadata_file": "2483190/DLCs/4444150.json",
       "metadata_status": "appinfo"
     },
+    "4445050": {
+      "appid": "4445050",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Monster Marathons",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4445050/8c67e28e5b26034ec24ea4cfde65c8d029b7e57e/header.jpg",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4445050.json",
+      "metadata_status": "appinfo"
+    },
+    "4445080": {
+      "appid": "4445080",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Scout Run VIP Card",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4445080/f7c8a05a2dae5277cc573094378ec654330f49c2/header.jpg",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4445080.json",
+      "metadata_status": "appinfo"
+    },
+    "4445090": {
+      "appid": "4445090",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Metallic Ring",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4445090/6ad29e0f71f8b1abe5768bb1717b1c87e7a58d0d/header.jpg",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4445090.json",
+      "metadata_status": "appinfo"
+    },
+    "4445100": {
+      "appid": "4445100",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - The Mega Mole Hole",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4445100/a14969b7d0e04ed69b47f1cf344412f5ed253a6a/header.jpg",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4445100.json",
+      "metadata_status": "appinfo"
+    },
     "4458650": {
       "appid": "4458650",
       "name": "EA SPORTS FC™ 27",
@@ -8625,6 +8682,141 @@
       "metadata_file": "1172710/DLCs/4857580.json",
       "metadata_status": "appinfo"
     },
+    "4863750": {
+      "appid": "4863750",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Fledgling Fighter Set",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863750.json",
+      "metadata_status": "appinfo"
+    },
+    "4863770": {
+      "appid": "4863770",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Party Power-Up Pack",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863770.json",
+      "metadata_status": "appinfo"
+    },
+    "4863780": {
+      "appid": "4863780",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Wrangler's Bundle",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863780.json",
+      "metadata_status": "appinfo"
+    },
+    "4863790": {
+      "appid": "4863790",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Prince's Present",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863790.json",
+      "metadata_status": "appinfo"
+    },
+    "4863880": {
+      "appid": "4863880",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - King Guzzle Slime Egg",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863880.json",
+      "metadata_status": "appinfo"
+    },
+    "4863890": {
+      "appid": "4863890",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Soda Fiend Egg",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863890.json",
+      "metadata_status": "appinfo"
+    },
+    "4863900": {
+      "appid": "4863900",
+      "name": "AppID 4863900",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863900.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "4863910": {
+      "appid": "4863910",
+      "name": "AppID 4863910",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863910.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "4863920": {
+      "appid": "4863920",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Eggsoskeleton-Man Egg",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863920.json",
+      "metadata_status": "appinfo"
+    },
+    "4863930": {
+      "appid": "4863930",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - V. Great Drackyma Egg",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863930.json",
+      "metadata_status": "appinfo"
+    },
+    "4863940": {
+      "appid": "4863940",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Family Knight Egg",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863940.json",
+      "metadata_status": "appinfo"
+    },
+    "4863950": {
+      "appid": "4863950",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Adventure Starter Set",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863950.json",
+      "metadata_status": "appinfo"
+    },
+    "4863960": {
+      "appid": "4863960",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Way of the Wrangler",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863960.json",
+      "metadata_status": "appinfo"
+    },
+    "4863970": {
+      "appid": "4863970",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - Hearty Meat Set",
+      "image": "",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863970.json",
+      "metadata_status": "appinfo"
+    },
+    "4863980": {
+      "appid": "4863980",
+      "name": "DRAGON QUEST MONSTERS: The Withered World - DLC 4-ITEM SET",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4863980/cfeea6fc8178ffa606b8d87d33f480547c42997b/header.jpg",
+      "parent": "3681610",
+      "store_visible": false,
+      "metadata_file": "3681610/DLCs/4863980.json",
+      "metadata_status": "appinfo"
+    },
     "4872930": {
       "appid": "4872930",
       "name": "Assassin's Creed Black Flag Resynced - Standard Edition - PREVIEW - Ubisoft Activation",
@@ -9065,6 +9257,14 @@
       "full_appinfo": 7,
       "steam_store": 0,
       "parent_appinfo": 5,
+      "missing_files": []
+    },
+    "3681610": {
+      "discovered": 19,
+      "stored": 19,
+      "full_appinfo": 17,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }

@@ -1,0 +1,37 @@
+{
+  "_change_number": 41796830,
+  "_missing_token": false,
+  "_sha": "361d96a46063c0d2e2533fcf3e62dc82430e06db",
+  "_size": 1482,
+  "appid": "4863950",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863950",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Adventure Starter Set",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Adventure Starter Set",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Lot démarrage d'aventure",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Abenteuer-Starthilfe-Set",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set Partenza Avventurosa",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - 冒険スタートダッシュセット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 모험 스타트 대시 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Lote: «Aventura a paso ligero»",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 冒险启程支援套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote: «Aventura a paso ligero»",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 冒險啟程支援套組"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

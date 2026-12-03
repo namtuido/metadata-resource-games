@@ -1,0 +1,37 @@
+{
+  "_change_number": 41795275,
+  "_missing_token": false,
+  "_sha": "1d59bb686a586ddb5508468adc66a04f4a085af4",
+  "_size": 1416,
+  "appid": "4863970",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863970",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Hearty Meat Set",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Hearty Meat Set",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Lot viande à gogo",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Leckerli-Set",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set Abbuffata di Carne",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - もりもりおにくセット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 쑥쑥 고기 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Lote: «Carne a dos carrillos»",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 豪华肉类套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote: «Carne a dos carrillos»",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 豪華肉類套組"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

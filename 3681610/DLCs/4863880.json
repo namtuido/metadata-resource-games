@@ -1,0 +1,37 @@
+{
+  "_change_number": 41660236,
+  "_missing_token": false,
+  "_sha": "d2d415396bde51f90b114d0b5ae805512ba1ce4d",
+  "_size": 1469,
+  "appid": "4863880",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863880",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - King Guzzle Slime Egg",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - King Guzzle Slime Egg",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - œuf de gluanbulle gazéifié",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Sprudelschleimkönig-Ei",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Uovo di Re frizzante",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - ギルティバブルのタマゴ",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 길티 버블의 알",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Huevo de burbujilimo rey fresco",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 罪恶泡沫史莱姆的蛋",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - huevo de burbujilimo rey fresco",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 罪惡泡沫史萊姆的蛋"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

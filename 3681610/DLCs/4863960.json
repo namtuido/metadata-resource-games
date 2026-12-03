@@ -1,0 +1,37 @@
+{
+  "_change_number": 41795268,
+  "_missing_token": false,
+  "_sha": "788e20bef6b69635bf5be44be19e053c8d432e7c",
+  "_size": 1445,
+  "appid": "4863960",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4863960",
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Way of the Wrangler",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Way of the Wrangler",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - La Maîtrise du meneur de monstres",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Der Weg des Monsterzähmers",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Via dei domamostri",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - モンスターマスターへの道",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 몬스터 마스터의 길",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Senda de la doma",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 通往怪物大师之路",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Senda de la doma",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 通往怪物大師之路"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610"
+  }
+}

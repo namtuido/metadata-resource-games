@@ -1,0 +1,156 @@
+{
+  "_change_number": 41796200,
+  "_missing_token": false,
+  "_sha": "67dc30899a896f8c7c820abf2f910cce7d7b6bed",
+  "_size": 4905,
+  "appid": "4863980",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Square Enix",
+        "type": "developer"
+      },
+      "1": {
+        "name": "TOSE CO., LTD.",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "3": {
+        "name": "Dragon Quest",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_18": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_60": "1",
+      "category_62": "1",
+      "category_68": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_79": "1",
+      "category_80": "1",
+      "category_9": "1"
+    },
+    "controller_support": "partial",
+    "exfgls": "7",
+    "gameid": "4863980",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "cfeea6fc8178ffa606b8d87d33f480547c42997b/header.jpg",
+      "french": "fd4002e429481f1b5bb0c5555636f2e3c4ad6624/header_french.jpg",
+      "german": "dc5ac6cb01dca0a12c1cbec0aeba484158ce3115/header_german.jpg",
+      "italian": "17dc95b600ffd0c2513a8619d0c318d9460d7c5b/header_italian.jpg",
+      "japanese": "4e9f45b20dd903732e413cd0886d0198de0dbdbd/header_japanese.jpg",
+      "koreana": "b3342b53a10ca64ecade9e0298a5533ec60d9a22/header_koreana.jpg",
+      "latam": "7e56e3f9ca21ffbcd2ba06ab8cd01e15baa914d3/header_latam.jpg",
+      "schinese": "26a39d225ce08f7c7ebe9ec1c38f94e9d53f7d90/header_schinese.jpg",
+      "spanish": "7e56e3f9ca21ffbcd2ba06ab8cd01e15baa914d3/header_spanish.jpg",
+      "tchinese": "f80616b29d764926988143a6a5d274a90072e9ca/header_tchinese.jpg"
+    },
+    "name": "DRAGON QUEST MONSTERS: The Withered World - DLC 4-ITEM SET",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - DLC 4-ITEM SET",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Lot de 4 contenus téléchargeables additionnels",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Vierteiliges DLC-Set",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Set Quattro Bonus",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - 追加DLC４点セット",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 추가 DLC 4종 세트",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - DLC 4-ITEM SET",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 追加DLC四合一套装",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Lote de 4 DLC",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 追加DLC四合一套組"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "fd0548d31b6ac4095cab693a72caadb5e9d7aef7/capsule_231x87.jpg",
+      "french": "ac989095967de537327495f9aa25929a65d4be19/capsule_231x87_french.jpg",
+      "german": "ce6f912180589f3bd6e206d94e769cb245db7ba6/capsule_231x87_german.jpg",
+      "italian": "8602e36ff54a6b92ad898dbd05ca8793a5de30f7/capsule_231x87_italian.jpg",
+      "japanese": "522c3338c37c61b16ef1dcd4e15b9906834a7cd0/capsule_231x87_japanese.jpg",
+      "koreana": "ec8f952d1412a59194b5ed7d6ae22c411305d22d/capsule_231x87_koreana.jpg",
+      "latam": "dff987000c5359fafc7a668f3ceedf13e5839806/capsule_231x87_latam.jpg",
+      "schinese": "0926f5b6e04beaeb666dd235e2ce3b2652d55bea/capsule_231x87_schinese.jpg",
+      "spanish": "dff987000c5359fafc7a668f3ceedf13e5839806/capsule_231x87_spanish.jpg",
+      "tchinese": "17f6209f32b87d61fbd4ee8e0b0b55e42239f7e8/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1796317669",
+    "store_asset_mtime": "1783475793",
+    "store_screenshot": "728aa80b100c10a95eda034495ea6da0a9cc0d57/ss_728aa80b100c10a95eda034495ea6da0a9cc0d57.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Square Enix",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610",
+    "publisher": "Square Enix"
+  }
+}

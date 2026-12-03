@@ -1,0 +1,144 @@
+{
+  "_change_number": 41796825,
+  "_missing_token": false,
+  "_sha": "a78054e3875a6a7e491ba9bf0e35f55d33f751f6",
+  "_size": 4595,
+  "appid": "4445050",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Square Enix",
+        "type": "developer"
+      },
+      "1": {
+        "name": "TOSE CO., LTD.",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "3": {
+        "name": "Dragon Quest",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_27": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "gameid": "4445050",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "8c67e28e5b26034ec24ea4cfde65c8d029b7e57e/header.jpg",
+      "french": "4708ed1947143eff3603d2a0c163a4a1399fc024/header_french.jpg",
+      "german": "b5b058bba1e4cacd6b2b53a1d0bf942db50a69e1/header_german.jpg",
+      "italian": "a5820905ee057b61aabe76794c24899b5b883026/header_italian.jpg",
+      "japanese": "46d8c413cca7e82aab9a90486c7c4dcbe986b251/header_japanese.jpg",
+      "koreana": "840960e3d120fcf24eab3317c1e684f6ee134513/header_koreana.jpg",
+      "latam": "f9ab88e15c0712d6decd0b5bb7f7a6191ecc3521/header_latam.jpg",
+      "schinese": "2528a6e55264c58ff9473ce71f9b6cd68a5584ca/header_schinese.jpg",
+      "spanish": "f9ab88e15c0712d6decd0b5bb7f7a6191ecc3521/header_spanish.jpg",
+      "tchinese": "bd0e21860d6c5c2315026dff44adf1a8e916e550/header_tchinese.jpg"
+    },
+    "name": "DRAGON QUEST MONSTERS: The Withered World - Monster Marathons",
+    "name_localized": {
+      "english": "DRAGON QUEST MONSTERS: The Withered World - Monster Marathons",
+      "french": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri - Exploramonstres",
+      "german": "DRAGON QUEST MONSTERS: Die welkende Welt - Monster-Marathon",
+      "italian": "DRAGON QUEST MONSTERS: Il regno sfiorito - Mostri esploratori",
+      "japanese": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ - モンスター探検隊",
+      "koreana": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 - 몬스터 탐험대",
+      "latam": "DRAGON QUEST MONSTERS: El reino marchito - Expedición monstruosa",
+      "schinese": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉 - 怪物探险队",
+      "spanish": "DRAGON QUEST MONSTERS: El reino marchito - Expedición monstruosa",
+      "tchinese": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 - 怪物探險隊"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3681610",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "1c81f2f9ede516a49ec722a518f03a3eaa952f5f/capsule_231x87.jpg",
+      "french": "056f1d18afaeea311856d607fba103c99f9b0607/capsule_231x87_french.jpg",
+      "german": "999b93ee4bfb0c1cd230f84264b9f9fe25140675/capsule_231x87_german.jpg",
+      "italian": "4b5ed88453fd9fd6ff6a8b6f2e5a18c87b0a6518/capsule_231x87_italian.jpg",
+      "japanese": "76fd33f24c532fa9f11e2512958f5669282ac3ff/capsule_231x87_japanese.jpg",
+      "koreana": "2db897cbfe80131e9659a099d819b1e92b004413/capsule_231x87_koreana.jpg",
+      "latam": "034f0c14f7703049b93ec408cd4c1c66a28400b2/capsule_231x87_latam.jpg",
+      "schinese": "82b57a8f6eba6d89e14985a0c8aecb6c7c78792d/capsule_231x87_schinese.jpg",
+      "spanish": "034f0c14f7703049b93ec408cd4c1c66a28400b2/capsule_231x87_spanish.jpg",
+      "tchinese": "d0d3cc44a07fcb298ff1027208a80e25ed7bae6f/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1796317461",
+    "store_asset_mtime": "1782892327",
+    "store_screenshot": "d7d6960d792e755c8b29d6bee58c343926f5171a/ss_d7d6960d792e755c8b29d6bee58c343926f5171a.jpg",
+    "store_tags": {
+      "0": "122",
+      "1": "19",
+      "2": "21",
+      "3": "4434",
+      "4": "4182"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Square Enix",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3681610",
+    "mustownapptopurchase": "3681610",
+    "publisher": "Square Enix"
+  }
+}
