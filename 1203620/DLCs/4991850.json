@@ -1,0 +1,23 @@
+{
+  "_change_number": 40753932,
+  "_missing_token": false,
+  "_sha": "69cfcdde4498dd28c96835db5a07e7c41eb109b8",
+  "_size": 373,
+  "appid": "4991850",
+  "common": {
+    "gameid": "4991850",
+    "name": "Enshrouded - First Flameborn Reward Pack",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1203620",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1203620",
+    "mustownapptopurchase": "1203620"
+  }
+}

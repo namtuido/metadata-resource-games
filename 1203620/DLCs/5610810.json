@@ -1,0 +1,125 @@
+{
+  "_change_number": 41756046,
+  "_missing_token": false,
+  "_sha": "7952577d3faad23b8a09c91409d1bfdaaeb2b2d1",
+  "_size": 2365,
+  "appid": "5610810",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Keen Games GmbH",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_38": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_62": "1",
+      "category_64": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_78": "1",
+      "category_9": "1"
+    },
+    "controller_support": "full",
+    "gameid": "5610810",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "23",
+      "3": "3"
+    },
+    "header_image": {
+      "english": "27a18bbafc691f2e409d968ad9cbb9e8d6018f79/header.jpg"
+    },
+    "name": "Enshrouded - Winter Hearth Pack",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1203620",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "95",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "d69b579340301dafc7a7a4de227fe6d0db1958cb/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1796119676",
+    "store_asset_mtime": "1796223551",
+    "store_screenshot": "e39312a48ddab2f233f852a3adf80a6cb36a5bc5/ss_e39312a48ddab2f233f852a3adf80a6cb36a5bc5.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122",
+      "3": "492"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
+      "english": {
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "german": {
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "polish": {
+        "supported": "true"
+      },
+      "russian": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      },
+      "thai": {
+        "supported": "true"
+      },
+      "turkish": {
+        "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Keen Games GmbH",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1203620",
+    "homepage": "https://www.enshrouded.com",
+    "mustownapptopurchase": "1203620"
+  }
+}

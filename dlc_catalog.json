@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796271251,
-  "total_games": 72,
-  "total_dlcs": 897,
+  "updated_at": 1796276496,
+  "total_games": 73,
+  "total_dlcs": 900,
   "games": {
     "105600": [
       "4922500"
@@ -71,6 +71,11 @@
       "1456363",
       "1731080",
       "1731081"
+    ],
+    "1203620": [
+      "4951850",
+      "4991850",
+      "5610810"
     ],
     "1222680": [
       "1251050",
@@ -8242,6 +8247,15 @@
       "metadata_file": "2483190/DLCs/4949540.json",
       "metadata_status": "appinfo"
     },
+    "4951850": {
+      "appid": "4951850",
+      "name": "Enshrouded - Deluxe Upgrade Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4951850/17ddc902daac47ce8e3257eb4763bd3ba05ca476/header.jpg",
+      "parent": "1203620",
+      "store_visible": false,
+      "metadata_file": "1203620/DLCs/4951850.json",
+      "metadata_status": "appinfo"
+    },
     "4973150": {
       "appid": "4973150",
       "name": "Madden NFL 27 Press Offer Edition Key",
@@ -8249,6 +8263,15 @@
       "parent": "3940610",
       "store_visible": false,
       "metadata_file": "3940610/DLCs/4973150.json"
+    },
+    "4991850": {
+      "appid": "4991850",
+      "name": "Enshrouded - First Flameborn Reward Pack",
+      "image": "",
+      "parent": "1203620",
+      "store_visible": false,
+      "metadata_file": "1203620/DLCs/4991850.json",
+      "metadata_status": "appinfo"
     },
     "5001840": {
       "appid": "5001840",
@@ -8377,6 +8400,15 @@
       "store_visible": false,
       "metadata_file": "3601810/DLCs/5610160.json",
       "metadata_status": "appinfo"
+    },
+    "5610810": {
+      "appid": "5610810",
+      "name": "Enshrouded - Winter Hearth Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5610810/27a18bbafc691f2e409d968ad9cbb9e8d6018f79/header.jpg",
+      "parent": "1203620",
+      "store_visible": false,
+      "metadata_file": "1203620/DLCs/5610810.json",
+      "metadata_status": "appinfo"
     }
   },
   "coverage": {
@@ -8472,6 +8504,14 @@
       "discovered": 1,
       "stored": 1,
       "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1203620": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

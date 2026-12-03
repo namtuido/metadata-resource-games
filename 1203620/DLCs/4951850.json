@@ -1,0 +1,145 @@
+{
+  "_change_number": 40352193,
+  "_missing_token": false,
+  "_sha": "e3461dbf9b8f3f3ba59ca0e334b494cd569a1d5d",
+  "_size": 2705,
+  "appid": "4951850",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Keen Games GmbH",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Keen Games GmbH",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_38": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_62": "1",
+      "category_64": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_78": "1",
+      "category_9": "1"
+    },
+    "controller_support": "full",
+    "gameid": "4951850",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "23",
+      "3": "3"
+    },
+    "header_image": {
+      "english": "17ddc902daac47ce8e3257eb4763bd3ba05ca476/header.jpg"
+    },
+    "name": "Enshrouded - Deluxe Upgrade Pack",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1203620",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "96",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "c3a3f5f1b70ba7e01a78d7aa0c6883ed99ddfad9/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1792076743",
+    "store_asset_mtime": "1793028066",
+    "store_screenshot": "b7286d33aa17602f45a0cdf1224cb607b4ca04a1/ss_b7286d33aa17602f45a0cdf1224cb607b4ca04a1.jpg",
+    "store_tags": {
+      "0": "1695",
+      "1": "1662",
+      "10": "4231",
+      "11": "1684",
+      "12": "4182",
+      "13": "3810",
+      "14": "4747",
+      "15": "6730",
+      "16": "493",
+      "17": "19",
+      "18": "4191",
+      "19": "492",
+      "2": "7332",
+      "3": "3859",
+      "4": "3843",
+      "5": "1702",
+      "6": "122",
+      "7": "21",
+      "8": "3834",
+      "9": "1643"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
+      "english": {
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "german": {
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "polish": {
+        "supported": "true"
+      },
+      "russian": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      },
+      "thai": {
+        "supported": "true"
+      },
+      "turkish": {
+        "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Keen Games GmbH",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1203620",
+    "homepage": "https://www.enshrouded.com",
+    "mustownapptopurchase": "1203620",
+    "publisher": "Keen Games GmbH"
+  }
+}
