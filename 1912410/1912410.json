@@ -2,8 +2,31 @@
   "_lastChecked": 1793260704,
   "_history": [
     {
+      "buildId": "26808837",
+      "branch": "public 🔥The Humblers Awaken - Release and Changelog",
+      "timeUpdated": 1795170642,
+      "firstSeen": 1796278377,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "1912411": {
+          "gid": "3568095713829792394",
+          "size": 11498272924,
+          "download": 11091839008
+        }
+      }
+    },
+    {
       "buildId": "25910487",
-      "branch": "public",
+      "branch": "public Minecraft Dungeons II 1.1.3.0 Hotfix",
       "timeUpdated": 1792655930,
       "firstSeen": 1793260704,
       "manifests": {
@@ -26,7 +49,7 @@
     },
     {
       "buildId": "25647713",
-      "branch": "public",
+      "branch": "public New Update: Steam Deck Playable",
       "timeUpdated": 1790842895,
       "firstSeen": 1793260723,
       "manifests": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796276496,
+  "updated_at": 1796278455,
   "total_games": 73,
   "total_dlcs": 900,
   "games": {
@@ -7350,18 +7350,20 @@
     "4340010": {
       "appid": "4340010",
       "name": "Minecraft Dungeons II Soul Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4340010/header.jpg",
+      "image": "",
       "parent": "1912410",
       "store_visible": false,
-      "metadata_file": "1912410/DLCs/4340010.json"
+      "metadata_file": "1912410/DLCs/4340010.json",
+      "metadata_status": "appinfo"
     },
     "4340020": {
       "appid": "4340020",
       "name": "Minecraft Dungeons II Hero Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4340020/header.jpg",
+      "image": "",
       "parent": "1912410",
       "store_visible": false,
-      "metadata_file": "1912410/DLCs/4340020.json"
+      "metadata_file": "1912410/DLCs/4340020.json",
+      "metadata_status": "appinfo"
     },
     "4403940": {
       "appid": "4403940",
@@ -8374,7 +8376,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5167410/1d3e64cc7849dcc1519c7fef1ef223d984760b49/header.jpg",
       "parent": "1912410",
       "store_visible": false,
-      "metadata_file": "1912410/DLCs/5167410.json"
+      "metadata_file": "1912410/DLCs/5167410.json",
+      "metadata_status": "appinfo"
     },
     "5184170": {
       "appid": "5184170",
@@ -8509,6 +8512,14 @@
       "missing_files": []
     },
     "1203620": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1912410": {
       "discovered": 3,
       "stored": 3,
       "full_appinfo": 3,
