@@ -13868,6 +13868,72 @@
     "added_ts": 1796287175
   },
   {
+    "id": "game-4304060",
+    "appid": 4304060,
+    "name": "SONIC PICO PARK",
+    "developer": "TECOPARK",
+    "publisher": "PICO PARK Inc.",
+    "installdir": "sonic_pico_park",
+    "launch_exes": [
+      "sonic_pico_park.exe",
+      "sonic_pico_park.app"
+    ],
+    "launch_exe": "sonic_pico_park.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26663894",
+    "has_metadata": true,
+    "depot_base": 4304061,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4304060/bb9207a141d3dc5430d14058d64f1a54c264a676/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4304060/193353d185ee1af3d51068346d9d1a32e81e8ec5/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26663894",
+        "branch": "public",
+        "label": "Public - Build 26663894 (11/13/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "4304061"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796319570
+  },
+  {
     "id": "game-4312190",
     "appid": 4312190,
     "name": "CRACK",
