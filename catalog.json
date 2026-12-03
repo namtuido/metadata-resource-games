@@ -1,5 +1,118 @@
 [
   {
+    "id": "game-1049410",
+    "appid": 1049410,
+    "name": "Superliminal",
+    "developer": "Pillow Castle",
+    "publisher": "Pillow Castle",
+    "installdir": "Superliminal",
+    "launch_exes": [
+      "SuperliminalSteam.exe",
+      "Superliminal.app",
+      "Superliminal"
+    ],
+    "launch_exe": "SuperliminalSteam.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "10651429",
+    "has_metadata": true,
+    "depot_base": 1049411,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1049410/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1049410/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "10651429",
+        "branch": "public",
+        "label": "Public - Build 10651429 (02/28/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1049411",
+          "1049412",
+          "1049413"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "5952707",
+        "branch": "superliminal-previous-patch",
+        "label": "Build 5952707 (12/11/2020)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "1049411",
+          "1049412",
+          "1049413"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "5785867",
+        "branch": "superliminal-launch-version",
+        "label": "Build 5785867 (11/05/2020)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "1049411",
+          "1049412",
+          "1049413"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796272383
+  },
+  {
     "id": "game-105600",
     "appid": 105600,
     "name": "Terraria",
