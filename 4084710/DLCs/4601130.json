@@ -1,0 +1,29 @@
+{
+  "_change_number": 41792975,
+  "_missing_token": false,
+  "_sha": "25285b1b8efde81be1461ae824b336c640f0906e",
+  "_size": 594,
+  "appid": "4601130",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4601130",
+    "name": "Rayman Legends Retold - Standard Edition - Ubisoft Connect Activation",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "4084710",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "4084710",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_change_number": 41792979,
+  "_missing_token": false,
+  "_sha": "112a0e09088c07149d0dbfab8e57fcb375327a3f",
+  "_size": 592,
+  "appid": "4601140",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4601140",
+    "name": "Rayman Legends Retold - Deluxe Edition - Ubisoft Connect Activation",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "4084710",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "4084710",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "_change_number": 41796128,
+  "_missing_token": false,
+  "_sha": "ade20d35fcbb5c1ec840839a8153d4c96f81323e",
+  "_size": 4440,
+  "appid": "5220710",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Ubisoft",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Ubisoft",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_24": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_37": "1",
+      "category_39": "1",
+      "category_44": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_60": "1",
+      "category_65": "1",
+      "category_74": "1",
+      "category_79": "1",
+      "category_80": "1",
+      "category_9": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "5220710",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "4"
+    },
+    "header_image": {
+      "english": "123ba8fa9fb8ca487e2dc5f4f484ab87ec41fd81/header.jpg"
+    },
+    "name": "Rayman Legends Retold - Deluxe Upgrade",
+    "name_localized": {
+      "brazilian": "Rayman Legends Retold - Melhoria Deluxe",
+      "danish": "Rayman Legends Retold - Deluxe Upgrade",
+      "dutch": "Rayman Legends Retold - Deluxe Upgrade",
+      "english": "Rayman Legends Retold - Deluxe Upgrade",
+      "finnish": "Rayman Legends Retold – Deluxe Upgrade",
+      "french": "Rayman Legends Retold - Upgrade Deluxe",
+      "german": "Rayman Legends Retold – Deluxe Upgrade",
+      "italian": "Rayman Legends Retold - Aggiornamento Deluxe",
+      "japanese": "レイマン レジェンド リトールド - デラックスアップグレード",
+      "koreana": "레이맨 레전드 리톨드 - 디럭스 에디션",
+      "latam": "Rayman Legends Retold: Deluxe Upgrade",
+      "norwegian": "Rayman Legends Retold – Deluxe Upgrade",
+      "polish": "Rayman Legends Retold - Rozszerzenie Deluxe",
+      "portuguese": "Rayman Legends Retold - Melhoria Deluxe",
+      "russian": "Rayman Legends Retold – улучшение Deluxe",
+      "schinese": "《雷曼：传奇再叙》- 豪华升级",
+      "spanish": "Rayman Legends Retold: Deluxe Upgrade",
+      "swedish": "Rayman Legends Retold – Deluxe-uppgradering",
+      "tchinese": "《雷射超人：傳奇重述》豪華升級版",
+      "thai": "Rayman Legends Retold - ดีลักซ์อัปเกรด",
+      "turkish": "Rayman Legends Retold - Lüks Sürüm Yükseltmesi",
+      "ukrainian": "Rayman Legends Retold - Deluxe Upgrade"
+    },
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "4084710",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "e153e29ef728a3cf603f0f991af59878d6ac6daf/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1796313667",
+    "store_asset_mtime": "1796033249",
+    "store_screenshot": "baccc886d8b32263641b478a848466a4b488cddb/ss_baccc886d8b32263641b478a848466a4b488cddb.jpg",
+    "store_tags": {
+      "0": "4106",
+      "1": "1625",
+      "10": "4305",
+      "11": "5350",
+      "12": "4195",
+      "13": "1752",
+      "14": "3834",
+      "15": "5652",
+      "16": "1773",
+      "17": "4182",
+      "18": "4136",
+      "19": "7178",
+      "2": "3798",
+      "3": "3841",
+      "4": "1734",
+      "5": "5379",
+      "6": "1685",
+      "7": "19",
+      "8": "21",
+      "9": "4840"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "dutch": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Ubisoft",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "4084710",
+    "homepage": "https://raymanlegendsretold.com/",
+    "legacykeylinkedexternally": "1",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "2",
+    "publisher": "Ubisoft"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_change_number": 41792982,
+  "_missing_token": false,
+  "_sha": "32e0942d67b3ac8a97b02ce63c951fcde6cc48a3",
+  "_size": 517,
+  "appid": "5777650",
+  "common": {
+    "exfgls": "9",
+    "gameid": "5777650",
+    "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation",
+    "parent": "4084710",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "4084710",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

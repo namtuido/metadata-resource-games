@@ -1,0 +1,28 @@
+{
+  "_change_number": 41644255,
+  "_missing_token": false,
+  "_sha": "b17051ea2a8ac2baa350d07dad497657f9be3faa",
+  "_size": 573,
+  "appid": "4601210",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4601210",
+    "name": "Rayman Legends Retold - Standard Edition - Prepurchase - Ubisoft Activation",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "4084710",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "4084710",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

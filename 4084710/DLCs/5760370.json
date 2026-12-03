@@ -1,0 +1,29 @@
+{
+  "_change_number": 41644360,
+  "_missing_token": false,
+  "_sha": "2275fdd04d5bd0a883f805121eab039c36ad625d",
+  "_size": 577,
+  "appid": "5760370",
+  "common": {
+    "exfgls": "9",
+    "gameid": "5760370",
+    "name": "Rayman Origins Enhanced - Ubisoft Connect Activation",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "4084710",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "4084710",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "4084710",
+    "proofofpurchaseticketrevision": "2"
+  }
+}

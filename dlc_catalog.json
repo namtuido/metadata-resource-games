@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796322787,
-  "total_games": 77,
-  "total_dlcs": 970,
+  "updated_at": 1796325991,
+  "total_games": 78,
+  "total_dlcs": 977,
   "games": {
     "105600": [
       "4922500"
@@ -925,6 +925,15 @@
       "4574040",
       "4636910",
       "4917970"
+    ],
+    "4084710": [
+      "4601130",
+      "4601140",
+      "4601210",
+      "4601220",
+      "5220710",
+      "5760370",
+      "5777650"
     ],
     "4115450": [
       "5041150",
@@ -8463,6 +8472,42 @@
       "metadata_file": "881020/DLCs/4579020.json",
       "metadata_status": "appinfo"
     },
+    "4601130": {
+      "appid": "4601130",
+      "name": "Rayman Legends Retold - Standard Edition - Ubisoft Connect Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/4601130.json",
+      "metadata_status": "appinfo"
+    },
+    "4601140": {
+      "appid": "4601140",
+      "name": "Rayman Legends Retold - Deluxe Edition - Ubisoft Connect Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/4601140.json",
+      "metadata_status": "appinfo"
+    },
+    "4601210": {
+      "appid": "4601210",
+      "name": "Rayman Legends Retold - Standard Edition - Prepurchase - Ubisoft Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/4601210.json",
+      "metadata_status": "appinfo"
+    },
+    "4601220": {
+      "appid": "4601220",
+      "name": "Rayman Legends Retold - Deluxe Edition - Prepurchase - Ubisoft Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/4601220.json",
+      "metadata_status": "appinfo"
+    },
     "4601250": {
       "appid": "4601250",
       "name": "007 First Light - Diamond in the Rough (Outfit)",
@@ -9077,6 +9122,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "5220710": {
+      "appid": "5220710",
+      "name": "Rayman Legends Retold - Deluxe Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5220710/123ba8fa9fb8ca487e2dc5f4f484ab87ec41fd81/header.jpg",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/5220710.json",
+      "metadata_status": "appinfo"
+    },
     "5241440": {
       "appid": "5241440",
       "name": "Granblue Fantasy: Relink - Endless Ragnarok Character Outfit: Narmaya",
@@ -9119,6 +9173,24 @@
       "parent": "1203620",
       "store_visible": false,
       "metadata_file": "1203620/DLCs/5610810.json",
+      "metadata_status": "appinfo"
+    },
+    "5760370": {
+      "appid": "5760370",
+      "name": "Rayman Origins Enhanced - Ubisoft Connect Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/5760370.json",
+      "metadata_status": "appinfo"
+    },
+    "5777650": {
+      "appid": "5777650",
+      "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation",
+      "image": "",
+      "parent": "4084710",
+      "store_visible": false,
+      "metadata_file": "4084710/DLCs/5777650.json",
       "metadata_status": "appinfo"
     }
   },
@@ -9265,6 +9337,14 @@
       "full_appinfo": 17,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "4084710": {
+      "discovered": 7,
+      "stored": 7,
+      "full_appinfo": 7,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
