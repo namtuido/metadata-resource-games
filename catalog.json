@@ -522,7 +522,7 @@
     ],
     "launch_exe": "enshrouded.exe",
     "launch_exe_after_fix": "",
-    "build_id": "27063612",
+    "build_id": "27093864",
     "has_metadata": true,
     "depot_base": 1203621,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1203620/0f641453e3418029205a49c1960e5ae5cb1ce382/library_capsule.jpg",
@@ -532,11 +532,33 @@
     ],
     "versions": [
       {
-        "id": "27063612",
-        "branch": "public Changelog for Hotfix #6: v1.0.2.2",
-        "label": "Public - Build 27063612 (12/01/2026)",
+        "id": "27093864",
+        "branch": "public Changelog for Hotfix #7: v1.0.2.3",
+        "label": "Public - Build 27093864 (12/03/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "1203621",
+          "4951850"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "27063612",
+        "branch": "public Changelog for Hotfix #6: v1.0.2.2",
+        "label": "Build 27063612 (12/01/2026)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "1203621",

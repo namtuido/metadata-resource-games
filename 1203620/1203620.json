@@ -2,6 +2,29 @@
   "_lastChecked": 1796276248,
   "_history": [
     {
+      "buildId": "27093864",
+      "branch": "public Changelog for Hotfix #7: v1.0.2.3",
+      "timeUpdated": 1796231551,
+      "firstSeen": 1796312094,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "1203621": {
+          "gid": "4264237336256337659",
+          "size": 52662624608,
+          "download": 31526043648
+        },
+        "4951850": {
+          "gid": "6070696831490683402",
+          "size": 136550465,
+          "download": 109904512
+        }
+      }
+    },
+    {
       "buildId": "27063612",
       "branch": "public Changelog for Hotfix #6: v1.0.2.2",
       "timeUpdated": 1796139648,
