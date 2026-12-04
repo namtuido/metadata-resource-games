@@ -7734,6 +7734,106 @@
     "added_ts": 1791647757
   },
   {
+    "id": "game-323190",
+    "appid": 323190,
+    "name": "Frostpunk",
+    "developer": "11 bit studios",
+    "publisher": "11 bit studios",
+    "installdir": "Frostpunk",
+    "launch_exes": [
+      "Frostpunk.exe",
+      "Frostpunk.app"
+    ],
+    "launch_exe": "Frostpunk.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "20303936",
+    "has_metadata": true,
+    "depot_base": 323191,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "20303936",
+        "branch": "public Small Update",
+        "label": "Public - Build 20303936 (10/08/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228985",
+          "228986",
+          "228988",
+          "229006",
+          "323191",
+          "323192",
+          "323193",
+          "323195",
+          "323197",
+          "323198",
+          "323199",
+          "323200",
+          "323201",
+          "1103840"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          },
+          {
+            "id": 323193,
+            "key": "lang:polish",
+            "lang": "polish",
+            "label": "Polski (Polish)",
+            "source": "depot"
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      },
+      {
+        "id": 323193,
+        "key": "lang:polish",
+        "lang": "polish",
+        "label": "Polski (Polish)",
+        "source": "depot"
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      },
+      {
+        "id": 323193,
+        "key": "lang:polish",
+        "lang": "polish",
+        "label": "Polski (Polish)",
+        "source": "depot"
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796372886
+  },
+  {
     "id": "game-3240220",
     "appid": 3240220,
     "name": "Grand Theft Auto V Enhanced",
