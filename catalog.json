@@ -183,6 +183,74 @@
     "added_ts": 1796092451
   },
   {
+    "id": "game-1113000",
+    "appid": 1113000,
+    "name": "Persona 4 Golden",
+    "developer": "ATLUS",
+    "publisher": "SEGA",
+    "installdir": "Persona 4 Golden",
+    "launch_exes": [
+      "P4G.exe"
+    ],
+    "launch_exe": "P4G.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "10836033",
+    "has_metadata": true,
+    "depot_base": 1113001,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1113000/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "10836033",
+        "branch": "public Persona 4 Golden Ver. 1.05",
+        "label": "Public - Build 10836033 (03/23/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228986",
+          "228990",
+          "1113001",
+          "1113002"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796370372
+  },
+  {
     "id": "game-1158310",
     "appid": 1158310,
     "name": "Crusader Kings III",
@@ -13596,6 +13664,20 @@
       }
     ],
     "json_rev": 1,
+    "launcher_note": {
+      "summary": "Lưu ý bản fix Hypervisor",
+      "intro": "Nếu như mọi người áp dụng bản fix hypervisor, hãy lưu ý trước khi chơi:",
+      "sections": [
+        {
+          "title": "HƯỚNG DẪN CHẠY GAME VỚI BẢN FIX HYPERVISOR",
+          "items": [
+            "Hãy đảm bảo chạy game qua RaymanLegendsRetold.exe.",
+            "Xóa 2 file Steam64.dll và steam_api64.dll.",
+            "Chơi game vui vẻ!"
+          ]
+        }
+      ]
+    },
     "added_ts": 1796325981
   },
   {
