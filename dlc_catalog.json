@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796371869,
-  "total_games": 79,
-  "total_dlcs": 980,
+  "updated_at": 1796372896,
+  "total_games": 80,
+  "total_dlcs": 984,
   "games": {
     "105600": [
       "4922500"
@@ -698,6 +698,12 @@
     "3219030": [
       "4515760",
       "4515770"
+    ],
+    "323190": [
+      "1103840",
+      "1125020",
+      "1146960",
+      "1147010"
     ],
     "3274580": [
       "3749050",
@@ -2734,6 +2740,24 @@
       "store_visible": false,
       "metadata_file": "779340/DLCs/1102310.json"
     },
+    "1103840": {
+      "appid": "1103840",
+      "name": "Frostpunk: Digital Artbook",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1103840/header.jpg",
+      "parent": "323190",
+      "store_visible": false,
+      "metadata_file": "323190/DLCs/1103840.json",
+      "metadata_status": "appinfo"
+    },
+    "1125020": {
+      "appid": "1125020",
+      "name": "Frostpunk: The Rifts",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1125020/header.jpg",
+      "parent": "323190",
+      "store_visible": false,
+      "metadata_file": "323190/DLCs/1125020.json",
+      "metadata_status": "appinfo"
+    },
     "1135280": {
       "appid": "1135280",
       "name": "Dead by Daylight - Stranger Things Chapter",
@@ -2829,6 +2853,24 @@
       "parent": "851850",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1146960": {
+      "appid": "1146960",
+      "name": "Frostpunk: The Last Autumn",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1146960/header.jpg",
+      "parent": "323190",
+      "store_visible": false,
+      "metadata_file": "323190/DLCs/1146960.json",
+      "metadata_status": "appinfo"
+    },
+    "1147010": {
+      "appid": "1147010",
+      "name": "Frostpunk: On The Edge",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1147010/header.jpg",
+      "parent": "323190",
+      "store_visible": false,
+      "metadata_file": "323190/DLCs/1147010.json",
+      "metadata_status": "appinfo"
     },
     "1154760": {
       "appid": "1154760",
@@ -9383,6 +9425,14 @@
       "discovered": 3,
       "stored": 3,
       "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "323190": {
+      "discovered": 4,
+      "stored": 4,
+      "full_appinfo": 4,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
