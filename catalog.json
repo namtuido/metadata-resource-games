@@ -6519,7 +6519,7 @@
     "versions": [
       {
         "id": "26162904",
-        "branch": "public",
+        "branch": "public METRO Redux Next-Gen Update Hotfix",
         "label": "Public - Build 26162904 (10/23/2026)",
         "is_ready": true,
         "is_recommended": true,
