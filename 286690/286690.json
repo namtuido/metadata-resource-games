@@ -1,11 +1,11 @@
 {
-  "_lastChecked": 1792689362,
+  "_lastChecked": 1796372232,
   "_history": [
     {
       "buildId": "26162904",
-      "branch": "public",
+      "branch": "public METRO Redux Next-Gen Update Hotfix",
       "timeUpdated": 1792753587,
-      "firstSeen": 1792989518,
+      "firstSeen": 1796372332,
       "manifests": {
         "228983": {
           "gid": "8124929965194586177",
@@ -50,9 +50,9 @@
       }
     }
   ],
-  "_change_number": 40132721,
+  "_change_number": 41021782,
   "_missing_token": false,
-  "_sha": "967f253fe90d61fffddedb61d7c34775a8e18ac3",
+  "_sha": "f9b8638541a7e96c388e1855a63831002870d98c",
   "_size": 10612,
   "appid": "286690",
   "common": {
@@ -460,9 +460,9 @@
           "size": "57370606"
         },
         "public": {
-          "download": "224314160",
-          "gid": "8051764295628878893",
-          "size": "364667742"
+          "download": "230758624",
+          "gid": "1072198453861655926",
+          "size": "364903846"
         }
       }
     },
@@ -510,9 +510,9 @@
         "timeupdated": "1558008037"
       },
       "public": {
-        "buildid": "26136606",
-        "timebuildupdated": "1792681082",
-        "timeupdated": "1792681082"
+        "buildid": "26162904",
+        "timebuildupdated": "1792766212",
+        "timeupdated": "1792766212"
       }
     },
     "overridescddb": "1",
