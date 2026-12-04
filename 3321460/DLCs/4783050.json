@@ -1,0 +1,19 @@
+{
+  "appid": "4783050",
+  "parent": "3321460",
+  "name": "",
+  "parent_depots": {
+    "4783050": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "4783050"
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "3321460/3321460.json"
+  }
+}

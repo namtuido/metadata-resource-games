@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796372896,
+  "updated_at": 1796385548,
   "total_games": 80,
   "total_dlcs": 984,
   "games": {
@@ -7610,15 +7610,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4024620/7e9fc119baa3f54b691738252590e43629d34f4f/header.jpg",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": "3321460/DLCs/4024620.json"
+      "metadata_file": "3321460/DLCs/4024620.json",
+      "metadata_status": "appinfo"
     },
     "4024630": {
       "appid": "4024630",
       "name": "Crimson Desert - Pre Order Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4024630/header.jpg",
+      "image": "",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": "3321460/DLCs/4024630.json"
+      "metadata_file": "3321460/DLCs/4024630.json",
+      "metadata_status": "appinfo"
     },
     "4053020": {
       "appid": "4053020",
@@ -7729,10 +7731,11 @@
     "4193060": {
       "appid": "4193060",
       "name": "Crimson Desert - Ultimate Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4193060/header.jpg",
+      "image": "",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": "3321460/DLCs/4193060.json"
+      "metadata_file": "3321460/DLCs/4193060.json",
+      "metadata_status": "appinfo"
     },
     "4208220": {
       "appid": "4208220",
@@ -8751,10 +8754,11 @@
     "4783050": {
       "appid": "4783050",
       "name": "AppID 4783050",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4783050/header.jpg",
+      "image": "",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "3321460/DLCs/4783050.json",
+      "metadata_status": "parent_appinfo"
     },
     "4797330": {
       "appid": "4797330",
@@ -9090,7 +9094,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5001840/ed9f91c5529b5e043f58b5fa99de414c3c007772/header.jpg",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": "3321460/DLCs/5001840.json"
+      "metadata_file": "3321460/DLCs/5001840.json",
+      "metadata_status": "appinfo"
     },
     "5004270": {
       "appid": "5004270",
@@ -9112,10 +9117,11 @@
     "5020770": {
       "appid": "5020770",
       "name": "Crimson Desert Enhanced: Charting the Unknown Pre-order Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5020770/header.jpg",
+      "image": "",
       "parent": "3321460",
       "store_visible": false,
-      "metadata_file": "3321460/DLCs/5020770.json"
+      "metadata_file": "3321460/DLCs/5020770.json",
+      "metadata_status": "appinfo"
     },
     "5040270": {
       "appid": "5040270",
@@ -9435,6 +9441,14 @@
       "full_appinfo": 4,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3321460": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
