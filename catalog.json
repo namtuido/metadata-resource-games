@@ -2099,6 +2099,78 @@
     "added_ts": 1791744034
   },
   {
+    "id": "game-1382330",
+    "appid": 1382330,
+    "name": "Persona 5 Strikers",
+    "developer": "ATLUS",
+    "publisher": "SEGA",
+    "installdir": "P5S",
+    "launch_exes": [
+      "game.exe",
+      "EXTRAS\\Persona 5 Strikers Bonus Content.exe",
+      "Persona 5 Strikers Bonus Content.exe"
+    ],
+    "launch_exe": "game.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "20427252",
+    "has_metadata": true,
+    "depot_base": 1382331,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1382330/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1382330/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "20427252",
+        "branch": "public Patch Update 10/29/2025 - Security Update",
+        "label": "Public - Build 20427252 (10/17/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228990",
+          "1382331",
+          "1382332",
+          "1482080",
+          "1482081"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796371860
+  },
+  {
     "id": "game-1413480",
     "appid": 1413480,
     "name": "Shin Megami Tensei III Nocturne HD Remaster",

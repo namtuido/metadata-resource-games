@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796325991,
-  "total_games": 78,
-  "total_dlcs": 977,
+  "updated_at": 1796371869,
+  "total_games": 79,
+  "total_dlcs": 980,
   "games": {
     "105600": [
       "4922500"
@@ -176,6 +176,11 @@
     ],
     "1328660": [
       "1378950"
+    ],
+    "1382330": [
+      "1482080",
+      "1482081",
+      "1523810"
     ],
     "1413480": [
       "1497870",
@@ -3713,6 +3718,24 @@
       "store_visible": false,
       "metadata_file": "381210/DLCs/1474030.json"
     },
+    "1482080": {
+      "appid": "1482080",
+      "name": "Persona 5 Strikers - Legacy BGM Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1482080/header.jpg",
+      "parent": "1382330",
+      "store_visible": false,
+      "metadata_file": "1382330/DLCs/1482080.json",
+      "metadata_status": "appinfo"
+    },
+    "1482081": {
+      "appid": "1482081",
+      "name": "Persona 5 Strikers - All-Out Attack Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1482081/header.jpg",
+      "parent": "1382330",
+      "store_visible": false,
+      "metadata_file": "1382330/DLCs/1482081.json",
+      "metadata_status": "appinfo"
+    },
     "1493250": {
       "appid": "1493250",
       "name": "Total War: THREE KINGDOMS - Fates Divided",
@@ -3752,6 +3775,15 @@
       "parent": "1413480",
       "store_visible": false,
       "metadata_file": "1413480/DLCs/1503720.json"
+    },
+    "1523810": {
+      "appid": "1523810",
+      "name": "Persona 5 Strikers - Bonus Content",
+      "image": "",
+      "parent": "1382330",
+      "store_visible": false,
+      "metadata_file": "1382330/DLCs/1523810.json",
+      "metadata_status": "appinfo"
     },
     "1527660": {
       "appid": "1527660",
@@ -9343,6 +9375,14 @@
       "discovered": 7,
       "stored": 7,
       "full_appinfo": 7,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1382330": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
