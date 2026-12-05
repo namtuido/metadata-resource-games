@@ -1,0 +1,15 @@
+{
+  "summary": "Lưu ý bản vá Online",
+  "intro": "Nếu như mọi người áp dụng bản vá online, hãy đảm bảo làm theo trình tự sau:",
+  "sections": [
+    {
+      "title": "Chạy Start Server.cmd"
+    },
+    {
+      "title": "Chạy tiếp PeacockPatcher.exe"
+    },
+    {
+      "title": "Cuối cùng là chạy Launcher.exe"
+    }
+  ]
+}
