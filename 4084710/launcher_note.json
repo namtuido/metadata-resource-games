@@ -1,0 +1,14 @@
+{
+  "summary": "Lưu ý bản fix Hypervisor",
+  "intro": "Nếu như mọi người áp dụng bản fix hypervisor, hãy lưu ý trước khi chơi:",
+  "sections": [
+    {
+      "title": "HƯỚNG DẪN CHẠY GAME VỚI BẢN FIX HYPERVISOR",
+      "items": [
+        "Hãy đảm bảo chạy game qua RaymanLegendsRetold.exe.",
+        "Xóa 2 file Steam64.dll và steam_api64.dll.",
+        "Chơi game vui vẻ!"
+      ]
+    }
+  ]
+}
