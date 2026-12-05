@@ -1,0 +1,22 @@
+{
+  "appid": "512031",
+  "parent": "289070",
+  "name": "",
+  "parent_depots": {
+    "512031": {
+      "dlcappid": "512031",
+      "manifests": {
+        "public": {
+          "download": "1091683616",
+          "gid": "935919882264911440",
+          "size": "1086447819"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "289070/289070.json"
+  }
+}

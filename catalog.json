@@ -2570,6 +2570,21 @@
       }
     ],
     "json_rev": 1,
+    "launcher_note": {
+      "summary": "Lưu ý bản vá Online",
+      "intro": "Nếu như mọi người áp dụng bản vá online, hãy đảm bảo làm theo trình tự sau:",
+      "sections": [
+        {
+          "title": "Chạy Start Server.cmd"
+        },
+        {
+          "title": "Chạy tiếp PeacockPatcher.exe"
+        },
+        {
+          "title": "Cuối cùng là chạy Launcher.exe"
+        }
+      ]
+    },
     "added_ts": 1791895916
   },
   {
@@ -6588,6 +6603,221 @@
     ],
     "json_rev": 1,
     "added_ts": 1792989545
+  },
+  {
+    "id": "game-289070",
+    "appid": 289070,
+    "name": "Sid Meier's Civilization VI",
+    "developer": "Firaxis Games",
+    "publisher": "2K",
+    "installdir": "Sid Meier's Civilization VI",
+    "launch_exes": [
+      "./Civ6",
+      "Civ6",
+      "Base/Binaries/Win64Portcullis/CivilizationVI.exe",
+      "CivilizationVI.exe",
+      "Civ6.app",
+      "Base/Binaries/Win64Portcullis/CivilizationVI_DX12.exe",
+      "CivilizationVI_DX12.exe",
+      "LaunchPad/LaunchPad.exe",
+      "LaunchPad.exe",
+      "2KLauncher\\LauncherPatcher.exe",
+      "LauncherPatcher.exe",
+      "Sid Meier's Civilization VI Age Rating DX11",
+      "Base/Binaries/Win64Steam/CivilizationVI_DX12.exe",
+      "Base/Binaries/Win64Steam/CivilizationVI.exe"
+    ],
+    "launch_exe": "./Civ6",
+    "launch_exe_after_fix": "",
+    "build_id": "26595377",
+    "has_metadata": true,
+    "depot_base": 289071,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26595377",
+        "branch": "public [Windows Only] Civilization VI Hotfix: November 2026",
+        "label": "Public - Build 26595377 (11/11/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228984",
+          "228986",
+          "228990",
+          "289071",
+          "289072",
+          "289085",
+          "289086",
+          "289089",
+          "512030",
+          "512031",
+          "512032",
+          "512033",
+          "512034",
+          "512035",
+          "533500",
+          "533501",
+          "533502",
+          "533503",
+          "533504",
+          "533505",
+          "533506",
+          "533507",
+          "533508",
+          "533509",
+          "533510",
+          "533511",
+          "533512",
+          "533513",
+          "533514",
+          "533515",
+          "533516",
+          "533517",
+          "533518",
+          "533519",
+          "645400",
+          "645401",
+          "645402",
+          "947510",
+          "947518",
+          "947519",
+          "1253991",
+          "1253992",
+          "1270541",
+          "1270542",
+          "1281821",
+          "1281822",
+          "1284471",
+          "1284472",
+          "1342011",
+          "1342012",
+          "1388851",
+          "1388852",
+          "1436951",
+          "1436952",
+          "1478301",
+          "1478302",
+          "2173133",
+          "2222605",
+          "2222606",
+          "2222607",
+          "2222608"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      },
+      {
+        "id": 289073,
+        "key": "lang:spanish",
+        "lang": "spanish",
+        "label": "Español (Spanish)",
+        "source": "depot"
+      },
+      {
+        "id": 289074,
+        "key": "lang:german",
+        "lang": "german",
+        "label": "Deutsch (German)",
+        "source": "depot"
+      },
+      {
+        "id": 289075,
+        "key": "lang:french",
+        "lang": "french",
+        "label": "Français (French)",
+        "source": "depot"
+      },
+      {
+        "id": 289076,
+        "key": "lang:italian",
+        "lang": "italian",
+        "label": "Italiano (Italian)",
+        "source": "depot"
+      },
+      {
+        "id": 289077,
+        "key": "lang:koreana",
+        "lang": "koreana",
+        "label": "한국어 (Korean)",
+        "source": "depot"
+      },
+      {
+        "id": 289078,
+        "key": "lang:schinese",
+        "lang": "schinese",
+        "label": "简体中文 (Simplified Chinese)",
+        "source": "depot"
+      },
+      {
+        "id": 289079,
+        "key": "lang:tchinese",
+        "lang": "tchinese",
+        "label": "繁體中文 (Traditional Chinese)",
+        "source": "depot"
+      },
+      {
+        "id": 289080,
+        "key": "lang:russian",
+        "lang": "russian",
+        "label": "Русский (Russian)",
+        "source": "depot"
+      },
+      {
+        "id": 289081,
+        "key": "lang:japanese",
+        "lang": "japanese",
+        "label": "日本語 (Japanese)",
+        "source": "depot"
+      },
+      {
+        "id": 289082,
+        "key": "lang:brazilian",
+        "lang": "brazilian",
+        "label": "Português (Brazilian)",
+        "source": "depot"
+      },
+      {
+        "id": 289083,
+        "key": "lang:polish",
+        "lang": "polish",
+        "label": "Polski (Polish)",
+        "source": "depot"
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796456338
   },
   {
     "id": "game-292030",
@@ -13927,6 +14157,20 @@
       }
     ],
     "json_rev": 1,
+    "launcher_note": {
+      "summary": "Lưu ý bản fix Hypervisor",
+      "intro": "Nếu như mọi người áp dụng bản fix hypervisor, hãy lưu ý trước khi chơi:",
+      "sections": [
+        {
+          "title": "HƯỚNG DẪN CHẠY GAME VỚI BẢN FIX HYPERVISOR",
+          "items": [
+            "Hãy đảm bảo chạy game qua RaymanLegendsRetold.exe.",
+            "Xóa 2 file Steam64.dll và steam_api64.dll.",
+            "Chơi game vui vẻ!"
+          ]
+        }
+      ]
+    },
     "added_ts": 1796325981
   },
   {

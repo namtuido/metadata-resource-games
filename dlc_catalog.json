@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796452308,
-  "total_games": 80,
-  "total_dlcs": 984,
+  "updated_at": 1796456359,
+  "total_games": 81,
+  "total_dlcs": 1013,
   "games": {
     "105600": [
       "4922500"
@@ -638,6 +638,37 @@
     ],
     "2828710": [
       "5250300"
+    ],
+    "289070": [
+      "512030",
+      "512031",
+      "512032",
+      "512033",
+      "512034",
+      "512035",
+      "521770",
+      "645400",
+      "645401",
+      "645402",
+      "947510",
+      "1253990",
+      "1270540",
+      "1281820",
+      "1284470",
+      "1308090",
+      "1342010",
+      "1388850",
+      "1436950",
+      "1478300",
+      "2158250",
+      "2173131",
+      "2222600",
+      "2222601",
+      "2222602",
+      "2222603",
+      "2222604",
+      "2297840",
+      "2173130"
     ],
     "292030": [
       "355880",
@@ -1818,6 +1849,60 @@
       "store_visible": false,
       "metadata_file": "381210/DLCs/509061.json"
     },
+    "512030": {
+      "appid": "512030",
+      "name": "Sid Meier's Civilization® VI: Aztec Civilization Pack",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512030.json",
+      "metadata_status": "appinfo"
+    },
+    "512031": {
+      "appid": "512031",
+      "name": "AppID 512031",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512031.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "512032": {
+      "appid": "512032",
+      "name": "Sid Meier's Civilization® VI: Vikings Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/512032/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512032.json",
+      "metadata_status": "appinfo"
+    },
+    "512033": {
+      "appid": "512033",
+      "name": "Sid Meier's Civilization® VI: Poland Civilization & Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/512033/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512033.json",
+      "metadata_status": "appinfo"
+    },
+    "512034": {
+      "appid": "512034",
+      "name": "Sid Meier's Civilization® VI: Australia Civilization & Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/512034/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512034.json",
+      "metadata_status": "appinfo"
+    },
+    "512035": {
+      "appid": "512035",
+      "name": "Sid Meier's Civilization® VI: Persia and Macedon Civilization & Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/512035/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/512035.json",
+      "metadata_status": "appinfo"
+    },
     "516780": {
       "appid": "516780",
       "name": "Dead by Daylight: The Trapper's Mask - Chuckles",
@@ -1825,6 +1910,15 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": "381210/DLCs/516780.json"
+    },
+    "521770": {
+      "appid": "521770",
+      "name": "Sid Meier's Civilization® VI: Digital Deluxe Extras",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/521770.json",
+      "metadata_status": "appinfo"
     },
     "528320": {
       "appid": "528320",
@@ -2161,6 +2255,33 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "645400": {
+      "appid": "645400",
+      "name": "Sid Meier's Civilization® VI: Nubia Civilization & Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/645400/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/645400.json",
+      "metadata_status": "appinfo"
+    },
+    "645401": {
+      "appid": "645401",
+      "name": "Sid Meier's Civilization® VI: Khmer and Indonesia Civilization & Scenario Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/645401/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/645401.json",
+      "metadata_status": "appinfo"
+    },
+    "645402": {
+      "appid": "645402",
+      "name": "Sid Meier's Civilization® VI: Rise and Fall",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/645402/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/645402.json",
+      "metadata_status": "appinfo"
     },
     "661770": {
       "appid": "661770",
@@ -2530,6 +2651,15 @@
       "parent": "817130",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "947510": {
+      "appid": "947510",
+      "name": "Sid Meier's Civilization® VI: Gathering Storm",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/947510/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/947510.json",
+      "metadata_status": "appinfo"
     },
     "951660": {
       "appid": "951660",
@@ -2928,6 +3058,24 @@
       "store_visible": false,
       "metadata_file": "1222680/DLCs/1251050.json"
     },
+    "1253990": {
+      "appid": "1253990",
+      "name": "Sid Meier's Civilization® VI: Maya & Gran Colombia Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1253990/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1253990.json",
+      "metadata_status": "appinfo"
+    },
+    "1270540": {
+      "appid": "1270540",
+      "name": "Sid Meier's Civilization® VI: Ethiopia Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270540/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1270540.json",
+      "metadata_status": "appinfo"
+    },
     "1275920": {
       "appid": "1275920",
       "name": "Football Manager 2021 In-game Editor",
@@ -2935,6 +3083,15 @@
       "parent": "1263850",
       "store_visible": false,
       "metadata_file": "1263850/DLCs/1275920.json"
+    },
+    "1281820": {
+      "appid": "1281820",
+      "name": "Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1281820/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1281820.json",
+      "metadata_status": "appinfo"
     },
     "1281880": {
       "appid": "1281880",
@@ -2959,6 +3116,15 @@
       "parent": "1222730",
       "store_visible": false,
       "metadata_file": "1222730/DLCs/1282990.json"
+    },
+    "1284470": {
+      "appid": "1284470",
+      "name": "Sid Meier's Civilization® VI: Byzantium & Gaul Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284470/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1284470.json",
+      "metadata_status": "appinfo"
     },
     "1290400": {
       "appid": "1290400",
@@ -3053,6 +3219,15 @@
       "metadata_file": "1158310/DLCs/1303184.json",
       "metadata_status": "appinfo"
     },
+    "1308090": {
+      "appid": "1308090",
+      "name": "Sid Meier's Civilization® VI: New Frontier Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1308090/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1308090.json",
+      "metadata_status": "appinfo"
+    },
     "1324970": {
       "appid": "1324970",
       "name": "Dead By Daylight - Silent Hill Chapter",
@@ -3132,6 +3307,15 @@
       "parent": "1313860",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1342010": {
+      "appid": "1342010",
+      "name": "Sid Meier's Civilization® VI: Catherine de Medici Persona Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1342010/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1342010.json",
+      "metadata_status": "appinfo"
     },
     "1342710": {
       "appid": "1342710",
@@ -3240,6 +3424,15 @@
       "metadata_file": "990080/DLCs/1386970.json",
       "metadata_status": "parent_appinfo"
     },
+    "1388850": {
+      "appid": "1388850",
+      "name": "Sid Meier's Civilization® VI: Babylon Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388850/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1388850.json",
+      "metadata_status": "appinfo"
+    },
     "1408020": {
       "appid": "1408020",
       "name": "Dead by Daylight - Descend Beyond chapter",
@@ -3255,6 +3448,15 @@
       "parent": "1263850",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1436950": {
+      "appid": "1436950",
+      "name": "Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1436950/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1436950.json",
+      "metadata_status": "appinfo"
     },
     "1443010": {
       "appid": "1443010",
@@ -3759,6 +3961,15 @@
       "parent": "381210",
       "store_visible": false,
       "metadata_file": "381210/DLCs/1474030.json"
+    },
+    "1478300": {
+      "appid": "1478300",
+      "name": "Sid Meier's Civilization® VI: Portugal Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478300/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/1478300.json",
+      "metadata_status": "appinfo"
     },
     "1482080": {
       "appid": "1482080",
@@ -5063,6 +5274,15 @@
       "store_visible": false,
       "metadata_file": "1939790/DLCs/2144710.json"
     },
+    "2158250": {
+      "appid": "2158250",
+      "name": "Sid Meier’s Civilization® VI: Leader Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2158250/header.jpg",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2158250.json",
+      "metadata_status": "appinfo"
+    },
     "2163850": {
       "appid": "2163850",
       "name": "DRAGON BALL Z: KAKAROT - BARDOCK - Alone Against Fate",
@@ -5070,6 +5290,24 @@
       "parent": "851850",
       "store_visible": false,
       "metadata_file": "851850/DLCs/2163850.json"
+    },
+    "2173130": {
+      "appid": "2173130",
+      "name": "AppID 2173130",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2173130.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "2173131": {
+      "appid": "2173131",
+      "name": "Great Negotiators",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2173131.json",
+      "metadata_status": "appinfo"
     },
     "2183570": {
       "appid": "2183570",
@@ -5258,6 +5496,51 @@
       "store_visible": false,
       "metadata_file": "2215260/DLCs/2221240.json"
     },
+    "2222600": {
+      "appid": "2222600",
+      "name": "Great Commanders",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2222600.json",
+      "metadata_status": "appinfo"
+    },
+    "2222601": {
+      "appid": "2222601",
+      "name": "Rulers of China",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2222601.json",
+      "metadata_status": "appinfo"
+    },
+    "2222602": {
+      "appid": "2222602",
+      "name": "Rulers of the Sahara",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2222602.json",
+      "metadata_status": "appinfo"
+    },
+    "2222603": {
+      "appid": "2222603",
+      "name": "Great Builders",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2222603.json",
+      "metadata_status": "appinfo"
+    },
+    "2222604": {
+      "appid": "2222604",
+      "name": "Rulers of England",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2222604.json",
+      "metadata_status": "appinfo"
+    },
     "2275550": {
       "appid": "2275550",
       "name": "DRAGON BALL Z: KAKAROT Season Pass 2",
@@ -5361,6 +5644,15 @@
       "parent": "1985820",
       "store_visible": false,
       "metadata_file": "1985820/DLCs/2296290.json"
+    },
+    "2297840": {
+      "appid": "2297840",
+      "name": "Julius Caesar",
+      "image": "",
+      "parent": "289070",
+      "store_visible": false,
+      "metadata_file": "289070/DLCs/2297840.json",
+      "metadata_status": "appinfo"
     },
     "2305250": {
       "appid": "2305250",
@@ -9494,6 +9786,14 @@
       "full_appinfo": 37,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "289070": {
+      "discovered": 29,
+      "stored": 29,
+      "full_appinfo": 27,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }
