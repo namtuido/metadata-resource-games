@@ -1,0 +1,31 @@
+{
+  "appid": "2173130",
+  "parent": "289070",
+  "name": "",
+  "parent_depots": {
+    "2173130": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "2173130"
+    },
+    "2173132": {
+      "config": {
+        "oslist": "macos"
+      },
+      "dlcappid": "2173130",
+      "manifests": {
+        "public": {
+          "download": "0",
+          "gid": "2629535923656469683",
+          "size": "0"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "289070/289070.json"
+  }
+}
