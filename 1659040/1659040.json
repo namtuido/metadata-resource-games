@@ -2,6 +2,24 @@
   "_lastChecked": 1791463204,
   "_history": [
     {
+      "buildId": "26758069",
+      "branch": "public",
+      "timeUpdated": 1795000421,
+      "firstSeen": 1796452264,
+      "manifests": {
+        "1659041": {
+          "gid": "7089081254931784928",
+          "size": 88516272984,
+          "download": 76012609584
+        },
+        "1659042": {
+          "gid": "247254213653953240",
+          "size": 81067376328,
+          "download": 67426896784
+        }
+      }
+    },
+    {
       "buildId": "26301025",
       "branch": "public",
       "timeUpdated": 1793286188,
@@ -21,7 +39,7 @@
     },
     {
       "buildId": "24833614",
-      "branch": "public",
+      "branch": "public The Herbalist ft. SNOOP DOGG is LIVE NOW",
       "timeUpdated": 1787207439,
       "firstSeen": 1791895896,
       "manifests": {
