@@ -2,8 +2,56 @@
   "_lastChecked": 1791627885,
   "_history": [
     {
+      "buildId": "26168151",
+      "branch": "public Notice: Game Update (Patch 1.6.0)",
+      "timeUpdated": 1792762599,
+      "firstSeen": 1796623015,
+      "manifests": {
+        "228988": {
+          "gid": "6645201662696499616",
+          "size": 29212173,
+          "download": 22411856
+        },
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "229007": {
+          "gid": "4477590687906973371",
+          "size": 117381405,
+          "download": 118846656
+        },
+        "1636441": {
+          "gid": "4760372773560134879",
+          "size": 75922696268,
+          "download": 57744407904
+        },
+        "4126670": {
+          "gid": "3039425646210736632",
+          "size": 31457241,
+          "download": 23598864
+        },
+        "4235620": {
+          "gid": "1453085193393980489",
+          "size": 62368873,
+          "download": 52661248
+        },
+        "4663210": {
+          "gid": "879371378507688417",
+          "size": 3012953716,
+          "download": 1179259040
+        }
+      }
+    },
+    {
       "buildId": "25697972",
-      "branch": "public",
+      "branch": "public Notice: Game Update (Patch 1.4.0)",
       "timeUpdated": 1790972120,
       "firstSeen": 1791628612,
       "manifests": {
@@ -384,28 +432,56 @@
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "22411856",
+          "gid": "6645201662696499616",
+          "size": "29212173"
+        }
+      }
     },
     "228989": {
       "config": {
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "25108528",
+          "gid": "5753583882400741046",
+          "size": "25674515"
+        }
+      }
     },
     "228990": {
       "config": {
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
     },
     "229007": {
       "config": {
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "118846656",
+          "gid": "4477590687906973371",
+          "size": "117381405"
+        }
+      }
     },
     "4126670": {
       "dlcappid": "4126670",

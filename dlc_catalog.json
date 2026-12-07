@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796456359,
+  "updated_at": 1796623055,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -8014,10 +8014,11 @@
     "4126670": {
       "appid": "4126670",
       "name": "SILENT HILL: Townfall – CRTV Style: Rusted",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4126670/header.jpg",
+      "image": "",
       "parent": "1636440",
       "store_visible": false,
-      "metadata_file": "1636440/DLCs/4126670.json"
+      "metadata_file": "1636440/DLCs/4126670.json",
+      "metadata_status": "appinfo"
     },
     "4146820": {
       "appid": "4146820",
@@ -8135,10 +8136,11 @@
     "4235620": {
       "appid": "4235620",
       "name": "SILENT HILL: Townfall – Simon's Outfit: Alternate",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4235620/header.jpg",
+      "image": "",
       "parent": "1636440",
       "store_visible": false,
-      "metadata_file": "1636440/DLCs/4235620.json"
+      "metadata_file": "1636440/DLCs/4235620.json",
+      "metadata_status": "appinfo"
     },
     "4240370": {
       "appid": "4240370",
@@ -8989,10 +8991,11 @@
     "4663210": {
       "appid": "4663210",
       "name": "SILENT HILL: Townfall - Bonus Application",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4663210/header.jpg",
+      "image": "",
       "parent": "1636440",
       "store_visible": false,
-      "metadata_file": "1636440/DLCs/4663210.json"
+      "metadata_file": "1636440/DLCs/4663210.json",
+      "metadata_status": "appinfo"
     },
     "4681420": {
       "appid": "4681420",
@@ -9794,6 +9797,14 @@
       "full_appinfo": 27,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "1636440": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
