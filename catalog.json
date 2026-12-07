@@ -2403,7 +2403,7 @@
     ],
     "launch_exe": "Townfall.exe",
     "launch_exe_after_fix": "",
-    "build_id": "25697972",
+    "build_id": "26168151",
     "has_metadata": true,
     "depot_base": 1636441,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1636440/cdad5ea5a7f19f1394a6393416c83720664ecf81/library_capsule.jpg",
@@ -2413,11 +2413,38 @@
     ],
     "versions": [
       {
-        "id": "25697972",
-        "branch": "public",
-        "label": "Public - Build 25697972 (10/03/2026)",
+        "id": "26168151",
+        "branch": "public Notice: Game Update (Patch 1.6.0)",
+        "label": "Public - Build 26168151 (10/23/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228989",
+          "228990",
+          "229007",
+          "1636441",
+          "4126670",
+          "4235620",
+          "4663210"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "25697972",
+        "branch": "public Notice: Game Update (Patch 1.4.0)",
+        "label": "Build 25697972 (10/03/2026)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228988",
           "228989",
