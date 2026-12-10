@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796623055,
+  "updated_at": 1796866016,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -8536,15 +8536,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496490/4e6d4aa1b8c102e9bf50b5719209e4649d53dbe1/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496490.json"
+      "metadata_file": "3751950/DLCs/4496490.json",
+      "metadata_status": "appinfo"
     },
     "4496500": {
       "appid": "4496500",
       "name": "Assassin's Creed Black Flag Resynced - Master Assassin Character Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496500/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496500.json"
+      "metadata_file": "3751950/DLCs/4496500.json",
+      "metadata_status": "appinfo"
     },
     "4496510": {
       "appid": "4496510",
@@ -8552,15 +8554,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496510/43f7e4c7acb811285be7171144be0e19fd38532d/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496510.json"
+      "metadata_file": "3751950/DLCs/4496510.json",
+      "metadata_status": "appinfo"
     },
     "4496520": {
       "appid": "4496520",
       "name": "Assassin's Creed Black Flag Resynced - Master Assassin Naval Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496520/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496520.json"
+      "metadata_file": "3751950/DLCs/4496520.json",
+      "metadata_status": "appinfo"
     },
     "4496530": {
       "appid": "4496530",
@@ -8568,15 +8572,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496530/594b4324c073a218b6ecbf767c974ccabb451a9e/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496530.json"
+      "metadata_file": "3751950/DLCs/4496530.json",
+      "metadata_status": "appinfo"
     },
     "4496540": {
       "appid": "4496540",
       "name": "Assassin's Creed Black Flag Resynced - Hellfire Character Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496540/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496540.json"
+      "metadata_file": "3751950/DLCs/4496540.json",
+      "metadata_status": "appinfo"
     },
     "4496550": {
       "appid": "4496550",
@@ -8584,15 +8590,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496550/9fe930d932e4cb9dae35de7d4427bf2d1faa91f4/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496550.json"
+      "metadata_file": "3751950/DLCs/4496550.json",
+      "metadata_status": "appinfo"
     },
     "4496560": {
       "appid": "4496560",
       "name": "Assassin's Creed Black Flag Resynced - Hellfire Naval Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496560/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496560.json"
+      "metadata_file": "3751950/DLCs/4496560.json",
+      "metadata_status": "appinfo"
     },
     "4496580": {
       "appid": "4496580",
@@ -8600,15 +8608,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496580/f70f1fdd2524b7311f1d25fb9c769a12f5b8c507/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496580.json"
+      "metadata_file": "3751950/DLCs/4496580.json",
+      "metadata_status": "appinfo"
     },
     "4496590": {
       "appid": "4496590",
       "name": "Assassin's Creed Black Flag Resynced - Sea Serpent Character Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496590/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496590.json"
+      "metadata_file": "3751950/DLCs/4496590.json",
+      "metadata_status": "appinfo"
     },
     "4496600": {
       "appid": "4496600",
@@ -8616,15 +8626,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496600/ce961b890fb74b088116c14a85bb094d3d1ed368/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496600.json"
+      "metadata_file": "3751950/DLCs/4496600.json",
+      "metadata_status": "appinfo"
     },
     "4496610": {
       "appid": "4496610",
       "name": "Assassin's Creed Black Flag Resynced - Sea Serpent Naval Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496610/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496610.json"
+      "metadata_file": "3751950/DLCs/4496610.json",
+      "metadata_status": "appinfo"
     },
     "4496620": {
       "appid": "4496620",
@@ -8632,15 +8644,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496620/54a3ebd23d973c5ce19e91c1a621e9e5fce9d603/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496620.json"
+      "metadata_file": "3751950/DLCs/4496620.json",
+      "metadata_status": "appinfo"
     },
     "4496630": {
       "appid": "4496630",
       "name": "Assassin's Creed Black Flag Resynced - Dragon Storm Character Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496630/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496630.json"
+      "metadata_file": "3751950/DLCs/4496630.json",
+      "metadata_status": "appinfo"
     },
     "4496640": {
       "appid": "4496640",
@@ -8648,15 +8662,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496640/c286e9e02ff52f154aa98e14140810aca782858c/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496640.json"
+      "metadata_file": "3751950/DLCs/4496640.json",
+      "metadata_status": "appinfo"
     },
     "4496650": {
       "appid": "4496650",
       "name": "Assassin's Creed Black Flag Resynced - Dragon Storm Naval Pack - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496650/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496650.json"
+      "metadata_file": "3751950/DLCs/4496650.json",
+      "metadata_status": "appinfo"
     },
     "4496660": {
       "appid": "4496660",
@@ -8664,31 +8680,35 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496660/e51e8985658cb55d65615a26bf3f9f5876fd8411/header.jpg",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496660.json"
+      "metadata_file": "3751950/DLCs/4496660.json",
+      "metadata_status": "appinfo"
     },
     "4496670": {
       "appid": "4496670",
       "name": "Assassin's Creed Black Flag Resynced - MAP PACK - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496670/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496670.json"
+      "metadata_file": "3751950/DLCs/4496670.json",
+      "metadata_status": "appinfo"
     },
     "4496720": {
       "appid": "4496720",
       "name": "Assassin's Creed Black Flag Resynced - Standard Edition - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496720/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496720.json"
+      "metadata_file": "3751950/DLCs/4496720.json",
+      "metadata_status": "appinfo"
     },
     "4496730": {
       "appid": "4496730",
       "name": "Assassin's Creed Black Flag Resynced - Deluxe Edition - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4496730/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4496730.json"
+      "metadata_file": "3751950/DLCs/4496730.json",
+      "metadata_status": "appinfo"
     },
     "4515760": {
       "appid": "4515760",
@@ -8709,18 +8729,20 @@
     "4519940": {
       "appid": "4519940",
       "name": "Assassin's Creed Black Flag Resynced - Standard Edition - Prepurchase - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4519940/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4519940.json"
+      "metadata_file": "3751950/DLCs/4519940.json",
+      "metadata_status": "appinfo"
     },
     "4519950": {
       "appid": "4519950",
       "name": "Assassin's Creed Black Flag Resynced - Deluxe Edition - Prepurchase - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4519950/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4519950.json"
+      "metadata_file": "3751950/DLCs/4519950.json",
+      "metadata_status": "appinfo"
     },
     "4520350": {
       "appid": "4520350",
@@ -9273,18 +9295,20 @@
     "4872930": {
       "appid": "4872930",
       "name": "Assassin's Creed Black Flag Resynced - Standard Edition - PREVIEW - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4872930/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4872930.json"
+      "metadata_file": "3751950/DLCs/4872930.json",
+      "metadata_status": "appinfo"
     },
     "4892480": {
       "appid": "4892480",
       "name": "Assassin's Creed Black Flag Resynced - Deluxe Edition - PREVIEW - Ubisoft Activation",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4892480/header.jpg",
+      "image": "",
       "parent": "3751950",
       "store_visible": false,
-      "metadata_file": "3751950/DLCs/4892480.json"
+      "metadata_file": "3751950/DLCs/4892480.json",
+      "metadata_status": "appinfo"
     },
     "4911210": {
       "appid": "4911210",
@@ -9803,6 +9827,14 @@
       "discovered": 3,
       "stored": 3,
       "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3751950": {
+      "discovered": 24,
+      "stored": 24,
+      "full_appinfo": 24,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
