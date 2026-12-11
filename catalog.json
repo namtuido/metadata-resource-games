@@ -11470,7 +11470,7 @@
     ],
     "launch_exe": "DeadByDaylight.exe",
     "launch_exe_after_fix": "",
-    "build_id": "25975710",
+    "build_id": "27131505",
     "has_metadata": true,
     "depot_base": 381211,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/381210/1b6ff94b7c05c205fbcbd2628f862a1469882f23/library_capsule.jpg",
@@ -11480,11 +11480,57 @@
     ],
     "versions": [
       {
-        "id": "25975710",
-        "branch": "public",
-        "label": "Public - Build 25975710 (10/16/2026)",
+        "id": "27131505",
+        "branch": "public v10.3.2 | Bugfix Patch",
+        "label": "Public - Build 27131505 (12/04/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "381211",
+          "381212"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "25975710",
+        "branch": "public v10.2.2 | Bugfix Patch",
+        "label": "Build 25975710 (10/16/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "381211",
+          "381212"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "11239367",
+        "branch": "public v6.7.2",
+        "label": "Build 11239367 (05/16/2023)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "228990",

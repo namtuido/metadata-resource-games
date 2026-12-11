@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796866016,
+  "updated_at": 1796959674,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -1820,18 +1820,20 @@
     "489980": {
       "appid": "489980",
       "name": "Dead by Daylight: Deluxe Edition",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489980/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/489980.json"
+      "metadata_file": "381210/DLCs/489980.json",
+      "metadata_status": "appinfo"
     },
     "492360": {
       "appid": "492360",
       "name": "Dead by Daylight: Digital Art Book",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/492360/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/492360.json"
+      "metadata_file": "381210/DLCs/492360.json",
+      "metadata_status": "appinfo"
     },
     "509060": {
       "appid": "509060",
@@ -1839,15 +1841,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/509060/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/509060.json"
+      "metadata_file": "381210/DLCs/509060.json",
+      "metadata_status": "appinfo"
     },
     "509061": {
       "appid": "509061",
       "name": "Dead by Daylight: Dweard + Sharp Mustache Jake",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/509061/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/509061.json"
+      "metadata_file": "381210/DLCs/509061.json",
+      "metadata_status": "appinfo"
     },
     "512030": {
       "appid": "512030",
@@ -1906,10 +1910,11 @@
     "516780": {
       "appid": "516780",
       "name": "Dead by Daylight: The Trapper's Mask - Chuckles",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/516780/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/516780.json"
+      "metadata_file": "381210/DLCs/516780.json",
+      "metadata_status": "appinfo"
     },
     "521770": {
       "appid": "521770",
@@ -1923,42 +1928,47 @@
     "528320": {
       "appid": "528320",
       "name": "AppID 528320",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/528320/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/528320.json",
+      "metadata_status": "parent_appinfo"
     },
     "528321": {
       "appid": "528321",
       "name": "AppID 528321",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/528321/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/528321.json",
+      "metadata_status": "parent_appinfo"
     },
     "528322": {
       "appid": "528322",
       "name": "AppID 528322",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/528322/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/528322.json",
+      "metadata_status": "parent_appinfo"
     },
     "528323": {
       "appid": "528323",
       "name": "AppID 528323",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/528323/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/528323.json",
+      "metadata_status": "parent_appinfo"
     },
     "528324": {
       "appid": "528324",
       "name": "AppID 528324",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/528324/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/528324.json",
+      "metadata_status": "parent_appinfo"
     },
     "530710": {
       "appid": "530710",
@@ -1966,7 +1976,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/530710/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/530710.json"
+      "metadata_file": "381210/DLCs/530710.json",
+      "metadata_status": "appinfo"
     },
     "530711": {
       "appid": "530711",
@@ -1974,63 +1985,71 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/530711/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/530711.json"
+      "metadata_file": "381210/DLCs/530711.json",
+      "metadata_status": "appinfo"
     },
     "534130": {
       "appid": "534130",
       "name": "AppID 534130",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534130/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/534130.json",
+      "metadata_status": "parent_appinfo"
     },
     "534131": {
       "appid": "534131",
       "name": "AppID 534131",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534131/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/534131.json",
+      "metadata_status": "parent_appinfo"
     },
     "554380": {
       "appid": "554380",
       "name": "Dead by Daylight - The Bloodstained Sack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/554380/header.jpg",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/554380/header.jpg?t=1713889093",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/554380.json",
+      "metadata_status": "steam_store"
     },
     "554381": {
       "appid": "554381",
-      "name": "AppID 554381",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/554381/header.jpg",
+      "name": "Dead by Daylight - Of Flesh and Mud Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/554381/header.jpg?t=1704719076",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/554381.json",
+      "metadata_status": "steam_store"
     },
     "556360": {
       "appid": "556360",
       "name": "AppID 556360",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556360/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/556360.json",
+      "metadata_status": "parent_appinfo"
     },
     "556370": {
       "appid": "556370",
       "name": "AppID 556370",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556370/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/556370.json",
+      "metadata_status": "parent_appinfo"
     },
     "556371": {
       "appid": "556371",
       "name": "AppID 556371",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/556371/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/556371.json",
+      "metadata_status": "parent_appinfo"
     },
     "556390": {
       "appid": "556390",
@@ -2062,10 +2081,11 @@
     "562130": {
       "appid": "562130",
       "name": "AppID 562130",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562130/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/562130.json",
+      "metadata_status": "parent_appinfo"
     },
     "562850": {
       "appid": "562850",
@@ -2151,18 +2171,20 @@
     "566500": {
       "appid": "566500",
       "name": "AppID 566500",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/566500/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/566500.json",
+      "metadata_status": "parent_appinfo"
     },
     "573240": {
       "appid": "573240",
       "name": "AppID 573240",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/573240/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/573240.json",
+      "metadata_status": "parent_appinfo"
     },
     "573940": {
       "appid": "573940",
@@ -2170,15 +2192,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/573940/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/573940.json"
+      "metadata_file": "381210/DLCs/573940.json",
+      "metadata_status": "appinfo"
     },
     "577900": {
       "appid": "577900",
       "name": "AppID 577900",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/577900/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/577900.json",
+      "metadata_status": "parent_appinfo"
     },
     "577901": {
       "appid": "577901",
@@ -2186,23 +2210,26 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/577901/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/577901.json"
+      "metadata_file": "381210/DLCs/577901.json",
+      "metadata_status": "appinfo"
     },
     "582600": {
       "appid": "582600",
-      "name": "Dead by Daylight - Spark of Madness",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582600/header.jpg",
+      "name": "Dead by Daylight - Spark of Madness Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582600/header.jpg?t=1704719183",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/582600.json",
+      "metadata_status": "steam_store"
     },
     "620230": {
       "appid": "620230",
       "name": "AppID 620230",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620230/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/620230.json",
+      "metadata_status": "parent_appinfo"
     },
     "623290": {
       "appid": "623290",
@@ -2228,7 +2255,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627510/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/627510.json"
+      "metadata_file": "381210/DLCs/627510.json",
+      "metadata_status": "appinfo"
     },
     "631040": {
       "appid": "631040",
@@ -2251,10 +2279,11 @@
     "639710": {
       "appid": "639710",
       "name": "AppID 639710",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/639710/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "381210/DLCs/639710.json",
+      "metadata_status": "parent_appinfo"
     },
     "645400": {
       "appid": "645400",
@@ -2289,7 +2318,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/661770/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/661770.json"
+      "metadata_file": "381210/DLCs/661770.json",
+      "metadata_status": "appinfo"
     },
     "686890": {
       "appid": "686890",
@@ -2315,7 +2345,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/700280/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/700280.json"
+      "metadata_file": "381210/DLCs/700280.json",
+      "metadata_status": "appinfo"
     },
     "700282": {
       "appid": "700282",
@@ -2323,7 +2354,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/700282/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/700282.json"
+      "metadata_file": "381210/DLCs/700282.json",
+      "metadata_status": "appinfo"
     },
     "711730": {
       "appid": "711730",
@@ -2336,10 +2368,11 @@
     "724650": {
       "appid": "724650",
       "name": "Dead by Daylight - Feng Golden Exclusive",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/724650/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/724650.json"
+      "metadata_file": "381210/DLCs/724650.json",
+      "metadata_status": "appinfo"
     },
     "729770": {
       "appid": "729770",
@@ -2407,10 +2440,11 @@
     "750380": {
       "appid": "750380",
       "name": "Dead by Daylight - David's Donkey Jacket",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750380/header.jpg",
+      "image": "",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/750380.json"
+      "metadata_file": "381210/DLCs/750380.json",
+      "metadata_status": "appinfo"
     },
     "750381": {
       "appid": "750381",
@@ -2418,7 +2452,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750381/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/750381.json"
+      "metadata_file": "381210/DLCs/750381.json",
+      "metadata_status": "appinfo"
     },
     "771300": {
       "appid": "771300",
@@ -2458,7 +2493,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/799200/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/799200.json"
+      "metadata_file": "381210/DLCs/799200.json",
+      "metadata_status": "appinfo"
     },
     "853360": {
       "appid": "853360",
@@ -2590,11 +2626,12 @@
     },
     "925750": {
       "appid": "925750",
-      "name": "Dead by Daylight - Shattered Bloodline",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/925750/header.jpg",
+      "name": "Dead by Daylight - Shattered Bloodline Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/925750/header.jpg?t=1704719411",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/925750.json",
+      "metadata_status": "steam_store"
     },
     "943830": {
       "appid": "943830",
@@ -2744,11 +2781,12 @@
     },
     "971790": {
       "appid": "971790",
-      "name": "Dead by Daylight - Darkness Among Us",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971790/header.jpg",
+      "name": "Dead by Daylight - Darkness Among Us Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971790/header.jpg?t=1704719479",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/971790.json",
+      "metadata_status": "steam_store"
     },
     "977610": {
       "appid": "977610",
@@ -2760,11 +2798,12 @@
     },
     "1009820": {
       "appid": "1009820",
-      "name": "Dead by Daylight - Demise of the Faithful chapter",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1009820/header.jpg",
+      "name": "Dead by Daylight - Demise of the Faithful Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1009820/header.jpg?t=1704719544",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/1009820.json",
+      "metadata_status": "steam_store"
     },
     "1009821": {
       "appid": "1009821",
@@ -2772,7 +2811,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1009821/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1009821.json"
+      "metadata_file": "381210/DLCs/1009821.json",
+      "metadata_status": "appinfo"
     },
     "1044400": {
       "appid": "1044400",
@@ -2860,7 +2900,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089270/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1089270.json"
+      "metadata_file": "381210/DLCs/1089270.json",
+      "metadata_status": "appinfo"
     },
     "1102310": {
       "appid": "1102310",
@@ -2894,7 +2935,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135280/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1135280.json"
+      "metadata_file": "381210/DLCs/1135280.json",
+      "metadata_status": "appinfo"
     },
     "1144580": {
       "appid": "1144580",
@@ -3024,7 +3066,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1199880/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1199880.json"
+      "metadata_file": "381210/DLCs/1199880.json",
+      "metadata_status": "appinfo"
     },
     "1209110": {
       "appid": "1209110",
@@ -3048,7 +3091,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1251000/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1251000.json"
+      "metadata_file": "381210/DLCs/1251000.json",
+      "metadata_status": "appinfo"
     },
     "1251050": {
       "appid": "1251050",
@@ -3234,7 +3278,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1324970/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1324970.json"
+      "metadata_file": "381210/DLCs/1324970.json",
+      "metadata_status": "appinfo"
     },
     "1324971": {
       "appid": "1324971",
@@ -3242,7 +3287,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1324971/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1324971.json"
+      "metadata_file": "381210/DLCs/1324971.json",
+      "metadata_status": "appinfo"
     },
     "1332680": {
       "appid": "1332680",
@@ -3435,11 +3481,12 @@
     },
     "1408020": {
       "appid": "1408020",
-      "name": "Dead by Daylight - Descend Beyond chapter",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1408020/header.jpg",
+      "name": "Dead by Daylight - Descend Beyond Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408020/header.jpg?t=1704719757",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/1408020.json",
+      "metadata_status": "steam_store"
     },
     "1435920": {
       "appid": "1435920",
@@ -3960,7 +4007,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1474030/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1474030.json"
+      "metadata_file": "381210/DLCs/1474030.json",
+      "metadata_status": "appinfo"
     },
     "1478300": {
       "appid": "1478300",
@@ -4073,10 +4121,11 @@
     "1557310": {
       "appid": "1557310",
       "name": "Dead by Daylight - All-Kill Chapter",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1557310/header.jpg",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557310/header.jpg?t=1704719885",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/1557310.json",
+      "metadata_status": "steam_store"
     },
     "1613280": {
       "appid": "1613280",
@@ -4132,7 +4181,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622940/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1622940.json"
+      "metadata_file": "381210/DLCs/1622940.json",
+      "metadata_status": "appinfo"
     },
     "1622941": {
       "appid": "1622941",
@@ -4140,7 +4190,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622941/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1622941.json"
+      "metadata_file": "381210/DLCs/1622941.json",
+      "metadata_status": "appinfo"
     },
     "1634040": {
       "appid": "1634040",
@@ -4148,7 +4199,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1634040/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1634040.json"
+      "metadata_file": "381210/DLCs/1634040.json",
+      "metadata_status": "appinfo"
     },
     "1648020": {
       "appid": "1648020",
@@ -4280,11 +4332,12 @@
     },
     "1734080": {
       "appid": "1734080",
-      "name": "Dead by Daylight - Hellraiser chapter",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1734080/header.jpg",
+      "name": "Dead by Daylight - Hellraiser Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1734080/header.jpg?t=1741131129",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/1734080.json",
+      "metadata_status": "steam_store"
     },
     "1760470": {
       "appid": "1760470",
@@ -4324,7 +4377,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1763310/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1763310.json"
+      "metadata_file": "381210/DLCs/1763310.json",
+      "metadata_status": "appinfo"
     },
     "1764060": {
       "appid": "1764060",
@@ -4400,11 +4454,12 @@
     },
     "1804690": {
       "appid": "1804690",
-      "name": "Dead by Daylight - Portrait of a Murder",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1804690/header.jpg",
+      "name": "Dead by Daylight - Portrait of a Murder Chapter",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1804690/header.jpg?t=1715705250",
       "parent": "381210",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "381210/DLCs/1804690.json",
+      "metadata_status": "steam_store"
     },
     "1812150": {
       "appid": "1812150",
@@ -4807,7 +4862,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1899750/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1899750.json"
+      "metadata_file": "381210/DLCs/1899750.json",
+      "metadata_status": "appinfo"
     },
     "1919260": {
       "appid": "1919260",
@@ -5007,7 +5063,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985790/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/1985790.json"
+      "metadata_file": "381210/DLCs/1985790.json",
+      "metadata_status": "appinfo"
     },
     "1996370": {
       "appid": "1996370",
@@ -5071,7 +5128,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2102730/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2102730.json"
+      "metadata_file": "381210/DLCs/2102730.json",
+      "metadata_status": "appinfo"
     },
     "2109300": {
       "appid": "2109300",
@@ -5414,7 +5472,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2198470/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2198470.json"
+      "metadata_file": "381210/DLCs/2198470.json",
+      "metadata_status": "appinfo"
     },
     "2199880": {
       "appid": "2199880",
@@ -5635,7 +5694,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2294610/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2294610.json"
+      "metadata_file": "381210/DLCs/2294610.json",
+      "metadata_status": "appinfo"
     },
     "2296290": {
       "appid": "2296290",
@@ -5768,7 +5828,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399750/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2399750.json"
+      "metadata_file": "381210/DLCs/2399750.json",
+      "metadata_status": "appinfo"
     },
     "2404090": {
       "appid": "2404090",
@@ -5784,7 +5845,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2405130/e488e12925d762d77271fe6cd6f399f5059e6d94/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2405130.json"
+      "metadata_file": "381210/DLCs/2405130.json",
+      "metadata_status": "appinfo"
     },
     "2405140": {
       "appid": "2405140",
@@ -5792,7 +5854,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2405140/33d670ffe71cbee194a060d9b54fcba6abd33f14/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2405140.json"
+      "metadata_file": "381210/DLCs/2405140.json",
+      "metadata_status": "appinfo"
     },
     "2440490": {
       "appid": "2440490",
@@ -5808,7 +5871,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2469400/header.jpg",
       "parent": "381210",
       "store_visible": false,
-      "metadata_file": "381210/DLCs/2469400.json"
+      "metadata_file": "381210/DLCs/2469400.json",
+      "metadata_status": "appinfo"
     },
     "2475260": {
       "appid": "2475260",
@@ -9837,6 +9901,14 @@
       "full_appinfo": 24,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "381210": {
+      "discovered": 64,
+      "stored": 64,
+      "full_appinfo": 38,
+      "steam_store": 10,
+      "parent_appinfo": 16,
       "missing_files": []
     }
   }
