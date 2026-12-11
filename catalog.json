@@ -11570,6 +11570,27 @@
       }
     ],
     "json_rev": 1,
+    "launcher_note": {
+      "summary": "Lưu ý bản fix Online-Fix (BuildID 11239367)",
+      "intro": "Áp dụng cho BuildID 11239367 với bản fix online-fix (lưu ý: đây chỉ là bản beta, có thể sẽ có bug):",
+      "sections": [
+        {
+          "title": "Tải Heavy Rain Demo (cần thiết cho private server)",
+          "links": [
+            {
+              "label": "Mở Heavy Rain trên Steam (tải bản Demo)",
+              "url": "https://store.steampowered.com/app/960910/Heavy_Rain/"
+            }
+          ]
+        },
+        {
+          "title": "Chạy StartDBD.bat",
+          "items": [
+            "Lưu ý: đây chỉ là bản beta, có thể sẽ có bug."
+          ]
+        }
+      ]
+    },
     "added_ts": 1793700218
   },
   {
