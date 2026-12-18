@@ -2,6 +2,24 @@
   "_lastChecked": 1792989967,
   "_history": [
     {
+      "buildId": "27503597",
+      "branch": "public",
+      "timeUpdated": 1797595714,
+      "firstSeen": 1797612242,
+      "manifests": {
+        "5335511": {
+          "gid": "3648885951326619089",
+          "size": 2169313283,
+          "download": 865661504
+        },
+        "5335512": {
+          "gid": "6142465907037187904",
+          "size": 1933916613,
+          "download": 771657376
+        }
+      }
+    },
+    {
       "buildId": "26203101",
       "branch": "public",
       "timeUpdated": 1792960964,
@@ -304,7 +322,16 @@
       }
     },
     "nocommonredists": "1",
-    "privatebranches": "1"
+    "privatebranches": "1",
+    "5335512": {
+      "manifests": {
+        "public": {
+          "download": "771657376",
+          "gid": "6142465907037187904",
+          "size": "1933916613"
+        }
+      }
+    }
   },
   "extended": {
     "developer": "DragDrop Games",

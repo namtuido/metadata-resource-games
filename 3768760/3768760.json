@@ -2,6 +2,24 @@
   "_lastChecked": 1791290250,
   "_history": [
     {
+      "buildId": "27382578",
+      "branch": "public Game Update 1.4.1",
+      "timeUpdated": 1797258403,
+      "firstSeen": 1797609204,
+      "manifests": {
+        "228989": {
+          "gid": "2779919052309208394",
+          "size": 25781643,
+          "download": 25230608
+        },
+        "3768761": {
+          "gid": "6621827400798965414",
+          "size": 57796299355,
+          "download": 53568311696
+        }
+      }
+    },
+    {
       "buildId": "26430236",
       "branch": "public No title",
       "timeUpdated": 1793792132,
