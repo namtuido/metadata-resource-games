@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796959674,
+  "updated_at": 1797609248,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -3159,7 +3159,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282990/header.jpg",
       "parent": "1222730",
       "store_visible": false,
-      "metadata_file": "1222730/DLCs/1282990.json"
+      "metadata_file": "1222730/DLCs/1282990.json",
+      "metadata_status": "appinfo"
     },
     "1284470": {
       "appid": "1284470",
@@ -7860,7 +7861,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950810/a82cef42f6c076ab775f0d9d5cd54aa59a947534/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950810.json"
+      "metadata_file": "3768760/DLCs/3950810.json",
+      "metadata_status": "appinfo"
     },
     "3950820": {
       "appid": "3950820",
@@ -7868,7 +7870,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950820/a8e84267a43169c0e6aa43985ee8384c6cd0fe42/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950820.json"
+      "metadata_file": "3768760/DLCs/3950820.json",
+      "metadata_status": "appinfo"
     },
     "3950830": {
       "appid": "3950830",
@@ -7876,7 +7879,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950830/a8a8e0316a9c10d5ac91981fb6438046d8455e83/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950830.json"
+      "metadata_file": "3768760/DLCs/3950830.json",
+      "metadata_status": "appinfo"
     },
     "3950850": {
       "appid": "3950850",
@@ -7884,7 +7888,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950850/15799713610a67c47999a29ff57661e37b714814/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950850.json"
+      "metadata_file": "3768760/DLCs/3950850.json",
+      "metadata_status": "appinfo"
     },
     "3950870": {
       "appid": "3950870",
@@ -7892,7 +7897,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950870/7cb950eb93cca464e528f8b60358c84b7f909eaf/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950870.json"
+      "metadata_file": "3768760/DLCs/3950870.json",
+      "metadata_status": "appinfo"
     },
     "3950880": {
       "appid": "3950880",
@@ -7900,7 +7906,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950880/a262b2aee186681d88e3b2f450afe30599282c7f/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950880.json"
+      "metadata_file": "3768760/DLCs/3950880.json",
+      "metadata_status": "appinfo"
     },
     "3950900": {
       "appid": "3950900",
@@ -7908,7 +7915,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950900/d5d958a2bc9782e3b50c936966cad5403b217ba3/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950900.json"
+      "metadata_file": "3768760/DLCs/3950900.json",
+      "metadata_status": "appinfo"
     },
     "3950910": {
       "appid": "3950910",
@@ -7916,7 +7924,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950910/f526a6afea6a1543362c479a4d18bf9319c23b7d/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950910.json"
+      "metadata_file": "3768760/DLCs/3950910.json",
+      "metadata_status": "appinfo"
     },
     "3950930": {
       "appid": "3950930",
@@ -7924,31 +7933,35 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3950930/a2ce368994c3c546ea09953e6479da22afc812b0/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3950930.json"
+      "metadata_file": "3768760/DLCs/3950930.json",
+      "metadata_status": "appinfo"
     },
     "3954230": {
       "appid": "3954230",
       "name": "007 First Light - Golden Gun (Weapon Skin)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3954230/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3954230.json"
+      "metadata_file": "3768760/DLCs/3954230.json",
+      "metadata_status": "appinfo"
     },
     "3954250": {
       "appid": "3954250",
       "name": "007 First Light - Obsidian Suit (Exclusive Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3954250/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3954250.json"
+      "metadata_file": "3768760/DLCs/3954250.json",
+      "metadata_status": "appinfo"
     },
     "3954260": {
       "appid": "3954260",
       "name": "007 First Light - Classic Tuxedo (Exclusive Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3954260/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3954260.json"
+      "metadata_file": "3768760/DLCs/3954260.json",
+      "metadata_status": "appinfo"
     },
     "3957470": {
       "appid": "3957470",
@@ -7965,7 +7978,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3986520/2e8cfb52e72dcb618e730260c7b4002e0f66bd95/header.jpg",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/3986520.json"
+      "metadata_file": "3768760/DLCs/3986520.json",
+      "metadata_status": "appinfo"
     },
     "3990800": {
       "appid": "3990800",
@@ -8829,42 +8843,47 @@
     "4521800": {
       "appid": "4521800",
       "name": "007 First Light - First Class (Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4521800/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4521800.json"
+      "metadata_file": "3768760/DLCs/4521800.json",
+      "metadata_status": "appinfo"
     },
     "4521810": {
       "appid": "4521810",
       "name": "007 First Light - Forest Operative (Exclusive Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4521810/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4521810.json"
+      "metadata_file": "3768760/DLCs/4521810.json",
+      "metadata_status": "appinfo"
     },
     "4521820": {
       "appid": "4521820",
       "name": "007 First Light - Observant Spy (Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4521820/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4521820.json"
+      "metadata_file": "3768760/DLCs/4521820.json",
+      "metadata_status": "appinfo"
     },
     "4521830": {
       "appid": "4521830",
       "name": "007 First Light - Leisure Beam (Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4521830/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4521830.json"
+      "metadata_file": "3768760/DLCs/4521830.json",
+      "metadata_status": "appinfo"
     },
     "4521840": {
       "appid": "4521840",
       "name": "007 First Light - One More (Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4521840/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4521840.json"
+      "metadata_file": "3768760/DLCs/4521840.json",
+      "metadata_status": "appinfo"
     },
     "4528180": {
       "appid": "4528180",
@@ -9002,10 +9021,11 @@
     "4601250": {
       "appid": "4601250",
       "name": "007 First Light - Diamond in the Rough (Outfit)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4601250/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4601250.json"
+      "metadata_file": "3768760/DLCs/4601250.json",
+      "metadata_status": "appinfo"
     },
     "4610350": {
       "appid": "4610350",
@@ -9028,10 +9048,11 @@
     "4626160": {
       "appid": "4626160",
       "name": "007 First Light - Standard",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4626160/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4626160.json"
+      "metadata_file": "3768760/DLCs/4626160.json",
+      "metadata_status": "appinfo"
     },
     "4636910": {
       "appid": "4636910",
@@ -9094,10 +9115,11 @@
     "4707780": {
       "appid": "4707780",
       "name": "007 First Light - 00 Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4707780/header.jpg",
+      "image": "",
       "parent": "3768760",
       "store_visible": false,
-      "metadata_file": "3768760/DLCs/4707780.json"
+      "metadata_file": "3768760/DLCs/4707780.json",
+      "metadata_status": "appinfo"
     },
     "4710940": {
       "appid": "4710940",
@@ -9909,6 +9931,22 @@
       "full_appinfo": 38,
       "steam_store": 10,
       "parent_appinfo": 16,
+      "missing_files": []
+    },
+    "1222730": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3768760": {
+      "discovered": 21,
+      "stored": 21,
+      "full_appinfo": 21,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
