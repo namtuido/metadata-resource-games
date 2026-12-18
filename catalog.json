@@ -1014,7 +1014,7 @@
     ],
     "launch_exe": "starwarssquadrons_launcher.exe",
     "launch_exe_after_fix": "",
-    "build_id": "8101433",
+    "build_id": "27245789",
     "has_metadata": true,
     "depot_base": 1222731,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1222730/library_600x900.jpg",
@@ -1024,11 +1024,32 @@
     ],
     "versions": [
       {
+        "id": "27245789",
+        "branch": "public",
+        "label": "Public - Build 27245789 (12/09/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "1222731"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "8101433",
         "branch": "public",
         "label": "Public - Build 8101433 (01/28/2022)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228988",
           "1222731"
@@ -11110,7 +11131,7 @@
     ],
     "launch_exe": "Retail/007FirstLight.exe",
     "launch_exe_after_fix": "",
-    "build_id": "26430236",
+    "build_id": "27382578",
     "has_metadata": true,
     "depot_base": 3768761,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3768760/1159a696d257cbeb3f4479be3466cfba2ae938a0/library_600x900.jpg",
@@ -11120,11 +11141,32 @@
     ],
     "versions": [
       {
-        "id": "26430236",
-        "branch": "public No title",
-        "label": "Public - Build 26430236 (11/04/2026)",
+        "id": "27382578",
+        "branch": "public Game Update 1.4.1",
+        "label": "Public - Build 27382578 (12/14/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "3768761"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "26430236",
+        "branch": "public No title",
+        "label": "Build 26430236 (11/04/2026)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "3768761"
@@ -15467,7 +15509,7 @@
     ],
     "launch_exe": "MoonSweepers.exe",
     "launch_exe_after_fix": "",
-    "build_id": "26203101",
+    "build_id": "27503597",
     "has_metadata": true,
     "depot_base": 5335511,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule.jpg",
@@ -15477,11 +15519,32 @@
     ],
     "versions": [
       {
+        "id": "27503597",
+        "branch": "public",
+        "label": "Public - Build 27503597 (12/18/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "5335511",
+          "5335512"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "26203101",
         "branch": "public",
         "label": "Public - Build 26203101 (10/26/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "5335511"
         ],
