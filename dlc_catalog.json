@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797609248,
+  "updated_at": 1797652464,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -7169,10 +7169,11 @@
     "3594180": {
       "appid": "3594180",
       "name": "AppID 3594180",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3594180/header.jpg",
+      "image": "",
       "parent": "2288340",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "2288340/DLCs/3594180.json",
+      "metadata_status": "parent_appinfo"
     },
     "3596810": {
       "appid": "3596810",
@@ -7303,10 +7304,11 @@
     "3635880": {
       "appid": "3635880",
       "name": "ACE COMBAT ZERO: THE BELKAN WAR (Steam Version)",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3635880/header.jpg",
+      "image": "",
       "parent": "2288340",
       "store_visible": false,
-      "metadata_file": "2288340/DLCs/3635880.json"
+      "metadata_file": "2288340/DLCs/3635880.json",
+      "metadata_status": "appinfo"
     },
     "3637850": {
       "appid": "3637850",
@@ -8234,15 +8236,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249280/d5cb730466e274186662933001a448685429a78a/header.jpg",
       "parent": "2288340",
       "store_visible": false,
-      "metadata_file": "2288340/DLCs/4249280.json"
+      "metadata_file": "2288340/DLCs/4249280.json",
+      "metadata_status": "appinfo"
     },
     "4249290": {
       "appid": "4249290",
       "name": "ACE COMBAT 8 - PREMIUM ACE PASS PLUS Voucher",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249290/header.jpg",
+      "image": "",
       "parent": "2288340",
       "store_visible": false,
-      "metadata_file": "2288340/DLCs/4249290.json"
+      "metadata_file": "2288340/DLCs/4249290.json",
+      "metadata_status": "appinfo"
     },
     "4249300": {
       "appid": "4249300",
@@ -8250,7 +8254,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249300/4eca5d8b70b99321aadf5d7f2667695ff070bea6/header.jpg",
       "parent": "2288340",
       "store_visible": false,
-      "metadata_file": "2288340/DLCs/4249300.json"
+      "metadata_file": "2288340/DLCs/4249300.json",
+      "metadata_status": "appinfo"
     },
     "4306890": {
       "appid": "4306890",
@@ -9947,6 +9952,14 @@
       "full_appinfo": 21,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2288340": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 4,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }

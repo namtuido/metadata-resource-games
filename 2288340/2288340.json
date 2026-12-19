@@ -2,10 +2,66 @@
   "_lastChecked": 1791290243,
   "_history": [
     {
+      "buildId": "27079173",
+      "branch": "public",
+      "timeUpdated": 1796187694,
+      "firstSeen": 1797652427,
+      "manifests": {
+        "228989": {
+          "gid": "2779919052309208394",
+          "size": 25781643,
+          "download": 25230608
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "2288341": {
+          "gid": "5939586911648743087",
+          "size": 127383111706,
+          "download": 126037742768
+        },
+        "3635880": {
+          "gid": "4345338250405797126",
+          "size": 3433238673,
+          "download": 3431637056
+        }
+      }
+    },
+    {
+      "buildId": "26581806",
+      "branch": "public",
+      "timeUpdated": 1794365471,
+      "firstSeen": 1797652427,
+      "manifests": {
+        "228989": {
+          "gid": "2779919052309208394",
+          "size": 25781643,
+          "download": 25230608
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "2288341": {
+          "gid": "7162974206582074897",
+          "size": 127381084216,
+          "download": 126036267504
+        },
+        "3635880": {
+          "gid": "4345338250405797126",
+          "size": 3433238673,
+          "download": 3431637056
+        }
+      }
+    },
+    {
       "buildId": "25201480",
       "branch": "public",
       "timeUpdated": 1788930414,
-      "firstSeen": 1791482148,
+      "firstSeen": 1797652427,
       "manifests": {
         "228989": {
           "gid": "5753583882400741046",
@@ -401,14 +457,28 @@
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "25108528",
+          "gid": "5753583882400741046",
+          "size": "25674515"
+        }
+      }
     },
     "228990": {
       "config": {
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
     },
     "3594180": {
       "dlcappid": "3594180",

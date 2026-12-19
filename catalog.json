@@ -5620,7 +5620,7 @@
     ],
     "launch_exe": "start_protected_game.exe",
     "launch_exe_after_fix": "",
-    "build_id": "25201480",
+    "build_id": "27079173",
     "has_metadata": true,
     "depot_base": 2288341,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2288340/a1fb5685d2c140309d5549af1ddc725a7114d889/library_capsule.jpg",
@@ -5630,11 +5630,57 @@
     ],
     "versions": [
       {
+        "id": "27079173",
+        "branch": "public",
+        "label": "Public - Build 27079173 (12/02/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2288341",
+          "3635880"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "26581806",
+        "branch": "public",
+        "label": "Public - Build 26581806 (11/11/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2288341",
+          "3635880"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "25201480",
         "branch": "public",
         "label": "Public - Build 25201480 (09/09/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "228990",
