@@ -10891,7 +10891,7 @@
     ],
     "launch_exe": "re9.exe",
     "launch_exe_after_fix": "",
-    "build_id": "23634047",
+    "build_id": "27285300",
     "has_metadata": true,
     "depot_base": 3764201,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule.jpg",
@@ -10901,11 +10901,49 @@
     ],
     "versions": [
       {
+        "id": "27285300",
+        "branch": "public",
+        "label": "Public - Build 27285300 (12/10/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "3764201",
+          "3764202",
+          "3764203",
+          "3764204",
+          "3764205",
+          "3764206",
+          "3990800",
+          "3990820",
+          "4460241",
+          "4460243",
+          "4460244"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          },
+          {
+            "id": 3764202,
+            "key": "lang:japanese",
+            "lang": "japanese",
+            "label": "日本語 (Japanese) (BIOHAZARD requiem)",
+            "source": "depot"
+          }
+        ]
+      },
+      {
         "id": "23634047",
         "branch": "public",
         "label": "Public - Build 23634047 (06/17/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "3764201",
@@ -10978,8 +11016,8 @@
       },
       {
         "id": "22472737",
-        "branch": "public",
-        "label": "Public - Build 22472737 (06/17/2026)",
+        "branch": "public Notice of Update Distribution",
+        "label": "Build 22472737 (06/17/2026)",
         "is_ready": true,
         "is_recommended": false,
         "manifest_depots": [
@@ -11092,8 +11130,8 @@
       },
       {
         "id": "21960597",
-        "branch": "public",
-        "label": "Public - Build 21960597 (06/17/2026)",
+        "branch": "public Release and preload notice",
+        "label": "Build 21960597 (06/17/2026)",
         "is_ready": true,
         "is_recommended": false,
         "manifest_depots": [

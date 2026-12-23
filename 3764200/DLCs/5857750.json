@@ -1,0 +1,178 @@
+{
+  "_lastChecked": 1798013539,
+  "_history": [],
+  "_change_number": 42580713,
+  "_missing_token": true,
+  "_sha": "9ea38f8944811c02447492f33157b95d709def6d",
+  "_size": 4348,
+  "appid": "5857750",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "CAPCOM Co., Ltd.",
+        "type": "developer"
+      },
+      "1": {
+        "name": "CAPCOM Co., Ltd.",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_13": "1",
+      "category_2": "1",
+      "category_28": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_62": "1"
+    },
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "controller_support": "full",
+    "exfgls": "8",
+    "gameid": "5857750",
+    "genres": {
+      "0": "1",
+      "1": "25"
+    },
+    "header_image": {
+      "english": "422372388c5d3e7c0ea21fc5cc05f1d761d65e28/header.jpg",
+      "japanese": "a86c97ea6988c37fffb8d1a0975e5e3d79b9481b/header_japanese.jpg",
+      "koreana": "a86c97ea6988c37fffb8d1a0975e5e3d79b9481b/header_koreana.jpg"
+    },
+    "name": "Resident Evil Requiem - Echoes of Spencer",
+    "name_localized": {
+      "brazilian": "Resident Evil Requiem - Ecos de Spencer",
+      "danish": "Resident Evil Requiem – Echoes of Spencer",
+      "dutch": "Resident Evil Requiem - Echoes of Spencer",
+      "finnish": "Resident Evil Requiem – Echoes of Spencer",
+      "french": "Resident Evil Requiem - Échos de Spencer",
+      "german": "Resident Evil Requiem – Echoes of Spencer",
+      "italian": "Resident Evil Requiem - Echi di Spencer",
+      "japanese": "BIOHAZARD requiem - Echoes of Spencer",
+      "koreana": "BIOHAZARD requiem - 에코즈 오브 스펜서",
+      "latam": "Resident Evil Requiem - Ecos de Spencer",
+      "norwegian": "Resident Evil Requiem – Echoes of Spencer",
+      "polish": "Resident Evil Requiem – Echa Spencera",
+      "portuguese": "Resident Evil Requiem – Echoes of Spencer",
+      "russian": "Resident Evil Requiem — «Эхо Спенсера»",
+      "schinese": "Resident Evil Requiem - 史班瑟的回响",
+      "spanish": "Resident Evil Requiem - Ecos de Spencer",
+      "swedish": "Resident Evil Requiem – Echoes of Spencer",
+      "tchinese": "Resident Evil Requiem 史班瑟的迴響",
+      "turkish": "Resident Evil Requiem - Echoes of Spencer",
+      "ukrainian": "Resident Evil Requiem — Echoes of Spencer"
+    },
+    "parent": "3764200",
+    "primary_genre": "1",
+    "releasestate": "prerelease",
+    "small_capsule": {
+      "english": "3d63bc848d6c0f4e86078e5aa2250312c8caa384/capsule_231x87.jpg",
+      "japanese": "01956229e54855c0346ba2452d2a2ec6bae1a82a/capsule_231x87_japanese.jpg",
+      "koreana": "01956229e54855c0346ba2452d2a2ec6bae1a82a/capsule_231x87_koreana.jpg"
+    },
+    "store_asset_mtime": "1797222557",
+    "store_screenshot": "609b86bc122840c18b0416798b812631a5e52813/ss_609b86bc122840c18b0416798b812631a5e52813.jpg",
+    "store_tags": {
+      "0": "3978",
+      "1": "1667",
+      "10": "4175",
+      "11": "1742",
+      "12": "4342",
+      "13": "4191",
+      "14": "7208",
+      "15": "4667",
+      "16": "3835",
+      "17": "6276",
+      "18": "5673",
+      "19": "4345",
+      "2": "1659",
+      "3": "19",
+      "4": "3814",
+      "5": "1663",
+      "6": "3839",
+      "7": "4182",
+      "8": "4106",
+      "9": "4145"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "public_only": "1"
+}

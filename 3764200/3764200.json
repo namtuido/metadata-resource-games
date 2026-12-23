@@ -2,6 +2,74 @@
   "_lastChecked": 1789819453,
   "_history": [
     {
+      "buildId": "27285300",
+      "branch": "public",
+      "timeUpdated": 1796899267,
+      "firstSeen": 1798013258,
+      "manifests": {
+        "228989": {
+          "gid": "2779919052309208394",
+          "size": 25781643,
+          "download": 25230608
+        },
+        "3764201": {
+          "gid": "2990234554016452841",
+          "size": 79384590628,
+          "download": 78360773568
+        },
+        "3764202": {
+          "gid": "1782915813675562857",
+          "size": 80923787406,
+          "download": 78415401440
+        },
+        "3764203": {
+          "gid": "1974145122919858392",
+          "size": 3672731288,
+          "download": 2925490240
+        },
+        "3764204": {
+          "gid": "1959294110474156159",
+          "size": 5101682796,
+          "download": 3016891024
+        },
+        "3764205": {
+          "gid": "4436866528626191669",
+          "size": 154141549,
+          "download": 154125248
+        },
+        "3764206": {
+          "gid": "136565968785594279",
+          "size": 988550892,
+          "download": 959898864
+        },
+        "3990800": {
+          "gid": "9181787779883827112",
+          "size": 154141549,
+          "download": 154125168
+        },
+        "3990820": {
+          "gid": "509708311968316285",
+          "size": 989393708,
+          "download": 960907760
+        },
+        "4460241": {
+          "gid": "4190523507411811525",
+          "size": 175065908,
+          "download": 158101936
+        },
+        "4460243": {
+          "gid": "6992659664139057986",
+          "size": 303659694,
+          "download": 233522944
+        },
+        "4460244": {
+          "gid": "5065662612253623127",
+          "size": 591535278,
+          "download": 588824496
+        }
+      }
+    },
+    {
       "buildId": "23634047",
       "branch": "public",
       "timeUpdated": 1781694751,
@@ -139,7 +207,7 @@
     },
     {
       "buildId": "22472737",
-      "branch": "public",
+      "branch": "public Notice of Update Distribution",
       "timeUpdated": 1781694751,
       "firstSeen": 1791569633,
       "manifests": {
@@ -343,7 +411,7 @@
     },
     {
       "buildId": "21960597",
-      "branch": "public",
+      "branch": "public Release and preload notice",
       "timeUpdated": 1781694751,
       "firstSeen": 1791569634,
       "manifests": {
@@ -761,7 +829,14 @@
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "25230608",
+          "gid": "2779919052309208394",
+          "size": "25781643"
+        }
+      }
     },
     "3764201": {
       "config": {
@@ -862,7 +937,34 @@
       }
     },
     "hasdepotsindlc": "0",
-    "privatebranches": "1"
+    "privatebranches": "1",
+    "4460241": {
+      "manifests": {
+        "public": {
+          "download": "158101936",
+          "gid": "4190523507411811525",
+          "size": "175065908"
+        }
+      }
+    },
+    "4460243": {
+      "manifests": {
+        "public": {
+          "download": "233522944",
+          "gid": "6992659664139057986",
+          "size": "303659694"
+        }
+      }
+    },
+    "4460244": {
+      "manifests": {
+        "public": {
+          "download": "588824496",
+          "gid": "5065662612253623127",
+          "size": "591535278"
+        }
+      }
+    }
   },
   "extended": {
     "additional_dependencies": {

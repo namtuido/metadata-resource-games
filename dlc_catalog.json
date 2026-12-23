@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797652464,
+  "updated_at": 1798013411,
   "total_games": 81,
   "total_dlcs": 1013,
   "games": {
@@ -844,6 +844,8 @@
     ],
     "3764200": [
       "3990800",
+      "5857780",
+      "5857750",
       "3990820"
     ],
     "3768760": [
@@ -7989,7 +7991,26 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3990800/9f05c4af67da067bfa4b0ccbceef1e20613a616e/header.jpg",
       "parent": "3764200",
       "store_visible": false,
-      "metadata_file": "3764200/DLCs/3990800.json"
+      "metadata_file": "3764200/DLCs/3990800.json",
+      "metadata_status": "appinfo"
+    },
+    "5857750": {
+      "appid": "5857750",
+      "name": "Resident Evil Requiem - Echoes of Spencer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5857750/422372388c5d3e7c0ea21fc5cc05f1d761d65e28/header.jpg",
+      "parent": "3764200",
+      "store_visible": false,
+      "metadata_file": "3764200/DLCs/5857750.json",
+      "metadata_status": "appinfo"
+    },
+    "5857780": {
+      "appid": "5857780",
+      "name": "Resident Evil Requiem - Anniversary Kit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5857780/6ec69b1edeaac9c7a0fed095fb133d26ca4c67d7/header.jpg?",
+      "parent": "3764200",
+      "store_visible": false,
+      "metadata_file": "3764200/DLCs/5857780.json",
+      "metadata_status": "appinfo"
     },
     "3990820": {
       "appid": "3990820",
@@ -7997,7 +8018,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3990820/4553312fa87839e8aeb481e6a157b3f9fcf02c3c/header.jpg",
       "parent": "3764200",
       "store_visible": false,
-      "metadata_file": "3764200/DLCs/3990820.json"
+      "metadata_file": "3764200/DLCs/3990820.json",
+      "metadata_status": "appinfo"
     },
     "3995580": {
       "appid": "3995580",
@@ -9960,6 +9982,14 @@
       "full_appinfo": 4,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "3764200": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
